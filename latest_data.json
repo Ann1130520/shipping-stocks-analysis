@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 23:23:48",
+  "last_updated": "2026-11-30 04:25:16",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
@@ -9,7 +9,7 @@
       "change_percent": -1.97,
       "high": 258.5,
       "low": 247.0,
-      "volume": 26698134,
+      "volume": 26707789,
       "status": "success",
       "technicals": {
         "ma5": 249.4,
@@ -30,7 +30,7 @@
       "change_percent": -1.6,
       "high": 57.0,
       "low": 55.0,
-      "volume": 10231376,
+      "volume": 10244486,
       "status": "success",
       "technicals": {
         "ma5": 55.66,
@@ -51,7 +51,7 @@
       "change_percent": -1.0,
       "high": 104.0,
       "low": 99.0,
-      "volume": 8065944,
+      "volume": 8075558,
       "status": "success",
       "technicals": {
         "ma5": 98.54,
@@ -74,7 +74,7 @@
       "change_percent": 1.63,
       "high": 2180.0,
       "low": 2135.0,
-      "volume": 38980378,
+      "volume": 39065491,
       "status": "success",
       "technicals": {
         "ma5": 2147.0,
@@ -95,7 +95,7 @@
       "change_percent": -0.48,
       "high": 93.0,
       "low": 91.6,
-      "volume": 110629107,
+      "volume": 111385656,
       "status": "success",
       "technicals": {
         "ma5": 91.65,
@@ -201,7 +201,7 @@
       "change_percent": -2.49,
       "high": 68.7,
       "low": 66.5,
-      "volume": 3614737,
+      "volume": 3615245,
       "status": "success"
     },
     "2637": {
@@ -212,7 +212,7 @@
       "change_percent": -1.68,
       "high": 90.1,
       "low": 87.9,
-      "volume": 979489,
+      "volume": 980189,
       "status": "success"
     },
     "2605": {
@@ -223,7 +223,7 @@
       "change_percent": -1.77,
       "high": 31.2,
       "low": 30.5,
-      "volume": 1232181,
+      "volume": 1233573,
       "status": "success"
     }
   },
@@ -6496,54 +6496,6 @@
   },
   "live_news": [
     {
-      "id": "live-2",
-      "title": "長榮海運內線交易案張國華、張國政移送北檢　保鑣與媒體爆肢體衝突",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyX3ZpUkQ3bW4wQWpYQ0JiRjUtTjNyUmtOd1lhTFF1cXh5aktaamNoNVJfT3lZdThlYjA5Um5LRkZJUExicFVRV9IBTEFVX3lxTE5oRW1vN3dObEo5TnZzWGtrTVF6RFYwTVlmd1QtbEVSN0NUbkN6WWZiNGJmMm5QbUNxeHlfV0g4ZW1NSTgzb2hubnN3anM?oc=5",
-      "pubDate": "2026-11-29 18:53",
-      "date": "2026-11-29 18:53",
-      "source": "三立新聞",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-55",
-      "title": "討論牆 | 端午後「全翻船」！貨櫃三雄爆量重挫 網友哭「被屈原抓下水」",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdTNzMWNaQ0I0ZERPWDlOSEtQekl5Y3VwVmJxeHBHR2s0ZC1JWFQ1ZHVNZldjVkIzMlZIYy0tcjlmZTFLenFWaXZqd21hSEZIbS04bnFJQ01BTk10RlBEbWJfaDdsWENWa0tiSlNTcFI2YVhPVl9SXw?oc=5",
-      "pubDate": "2026-11-29 06:49",
-      "date": "2026-11-29 06:49",
-      "source": "LINE TODAY",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-66",
-      "title": "討論牆 | SCFI連2黑 美東線挺盤、貨櫃三雄全走弱",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIcjU5Nm9Xem9DZnBzdDYteG9fd0c0Qi1WcGkzcWRJTGdUTnNIVnA3RkVEM2lKdG8yUl9TekozelR1LS1qSkxjMGZJczlKcmdxUHdiRE9xRkR2UHFkMWdoYkN5Z24?oc=5",
-      "pubDate": "2026-11-28 22:58",
-      "date": "2026-11-28 22:58",
-      "source": "LINE TODAY",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-14",
-      "title": "涉內線交易撈150億！長榮海運張國華1.2億交保　9被告複訊結果出爐",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Cc2J2RDBfMV9Od01maGxuVTdLaW5LWkRnV29leHBlb05MQlIzVklaQm9RdUtBUndQaDJHMEhLZEMwT1RsczF6a9IBTEFVX3lxTE04S2NkWFRUR3hsc05wRG5uVDFOOG5sdU5PaE5mYVFKREI5SDRseGRidlpqRXhzanF1dDBZN011SldmaGVBbzU3Vl9DMm8?oc=5",
-      "pubDate": "2026-11-28 21:56",
-      "date": "2026-11-28 21:56",
-      "source": "三立新聞",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
       "id": "live-16",
       "title": "SCFI顯示Q4至今指數高於Q3約8%　法人看好貨櫃船公司Q4獲利",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZjc4Yzl3aE5zWTh6cVdOcWdoU3pNVUFfUExMYWJaeEFCNm9ONzIzZGc0c1lXVllEWU5KU0FmR0REZUUtNjlaTnMtUmJidmM0ZmfSAVBBVV95cUxQMTNiQy1vRUo0UHNsU1dTRmdNOGNINHBKOHVWYTc2anp3bmN0YmVjOVhiRVNWTUlHbkR3ZjJybTlyc1V1N3FWekhTbktBbW5jcA?oc=5",
@@ -6556,7 +6508,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-9",
+      "id": "live-24",
+      "title": "地中海線運價八周來漲約三成、歐線持平　美線跌幅加大",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JTGNIUUg1TGVndEFqLUJyVExUZDl6aGVCbDVwV1VUVG9JSVhmWXU2LTVVU1FxeEVwWGNRY1RVRm1mZUZhbGhUcGFZRHNvOXVHT1HSAVBBVV95cUxOYUJUd3FnbEYzRDVXNER3SW5XN2tQSTVjN04weFBsck1PZ0tYNXVmQWl0czN3RFp6cVhnTDVBbnBPV1RFa0MxbkJTQmppQU82UQ?oc=5",
+      "pubDate": "2026-11-27 07:00",
+      "date": "2026-11-27 07:00",
+      "source": "ETtoday財經雲",
+      "sentiment": "bear",
+      "sentimentLabel": "偏空警訊",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-6",
       "title": "何欣純監督交通部 夫買陽明海運 藍：防火牆在哪？ | EBC 東森新聞",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51Q0dpME5iRTFCN2thM2FDRjE4cDhybUhFUFlLZmVYdUItRy1Vc1B0SE01c1BJMlZlTFJlOF81TmZtUkdnZUpHRkJpWVhIQ2NhT3JYN2ln?oc=5",
       "pubDate": "2026-11-26 21:20",
@@ -6568,7 +6532,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-13",
+      "id": "live-11",
       "title": "何欣純監督交通部 夫買陽明海運 藍：防火牆在哪？",
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQQk5jTW1WclFuRUo3clNKaTJPeXRjZlpyZ1A5azJ0dVFxZDlXSHRLUzRNVHpOSG1PQmx3QWg3amhqTDNEVHJMMmFreldRVWx6UVJ0RElFRGJZLVNFSUg1LUxIdmI1U3NLNDhHZm9MODR0cVJMSTFSMTF5UENQVVV2bTJQUE16blZ1YWNZbFF0SXlQX29ldzFISm1NTkVFLWloTF9RS1ZmdDltaGVhUTFVLUZ1NHlKTDM2YlFTWnNORHRsTXZ1VzlqYVVuSmlQS0ZsTUJtYlJmOTNqdFVwMDhsU2g3ZUFCWndkSzVFaFBaVDFjYUltREhka3VRb3dLbnRuTlFJV2U1ZHNjLXhaZFlsV0I2anMzTlo1TDFGLVhldkdfb3ZfRUZLZFVRVk55SEt4dnY3d0htUUdzVHEweThYUGVoOXBZOWc?oc=5",
       "pubDate": "2026-11-26 20:57",
@@ -6580,31 +6544,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-64",
-      "title": "2603 長榮 - 貨櫃三雄新戰局2》新船越造越多 運價卻有三大支撐 李 孟璇 ... - 股市爆料同學會",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lU0RKMldXaDdnZ0xDZHV2Z2Z0VUEzT0hyWEhEUVZzZlR5MlpVbjhGZE9wcE9YX2V1b2oyOG5aN3o0YnU2TnFqOHl6VElKbWJNdHlldU5UQXk?oc=5",
-      "pubDate": "2026-11-26 17:40",
-      "date": "2026-11-26 17:40",
-      "source": "CMoney",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-56",
-      "title": "2603 長榮 - 貨櫃三雄新戰局1》長榮穩坐獲利王 三雄賺錢能力差在哪？ 李 ... - 股市爆料同學會",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94Y0R4ZE9SMTY4NUN1TXFSZDNraU9tMTFueWQwUHc2M0V4LWZ6V0wtenNOZlVISVdnODRXakhtcXZRdE1MdHFDVjhNYmVTTm0tQjBLQkNab3k?oc=5",
-      "pubDate": "2026-11-26 17:39",
-      "date": "2026-11-26 17:39",
-      "source": "CMoney",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多利多",
-      "category": "corporate",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-7",
+      "id": "live-4",
       "title": "何欣純夫十年股票交易3206筆、累計8.3億柳采葳：何欣純監督交通部、夫買陽明海運「兩者之間的防火牆設在哪？」",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEaFVKUUlZdTBJb1BGZkxRdFR1RkhXQWtpYzlVZ1Y3aVFzYmZqWFpabzNnTi05bFVfa0NkNDcwdEQ5YWZfYU1POHMtWjREWlFVOHN6Nw?oc=5",
       "pubDate": "2026-11-26 14:07",
@@ -6616,7 +6556,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-6",
+      "id": "live-3",
       "title": "何欣純監督交通部、夫買陽明海運 柳采葳：兩人的防火牆在哪？",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqZTRSekxZam5xUm9QS0NIeFFIUk5rUDl6a0RrQ0FNdzV4NHVYR2RSeVFZUU5jY1plZHRjWHVqRnpSaldBMTdyanliOXlOOEtyUWNn?oc=5",
       "pubDate": "2026-11-26 13:05",
@@ -6628,7 +6568,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-5",
+      "id": "live-2",
       "title": "陽明海運推動永續榮獲TCSA海運業第一類白金級企業雙重肯定",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mMzctUzc1bXlvdjl5d2lDdHBKcjY3eXZVdnp2RjBaZ3NJR1FSWnJOQ3BHeExCQ0VrbU04NFNHeFV4QWRIY1ZXU0hLTXJGQ2JUdkE?oc=5",
       "pubDate": "2026-11-26 08:05",
@@ -6640,7 +6580,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-17",
+      "id": "live-18",
       "title": "【即時新聞】Freightos(CRGO)揭美西運費跌破8千美元！罷工危機解除致運價創8月來新低",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2hWQzJnS1lBZ0x3TGtua1Z6Wi1yQ0k5bWgyUW5GNldiY04tdFJCNC1nWEJMWXhVYmszb24tT3U5SGJUQ09hUGdzbWNaeWhlUU9mWWdJaEh3N3NER1gzWVBWM1EtREVROW1TU1lRdFpTMkVid09PUXBoT1lDTk1FNGluR3B2NzZTc1RlYXBIMzQ?oc=5",
       "pubDate": "2026-11-26 03:08",
@@ -6652,7 +6592,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-33",
+      "id": "live-14",
       "title": "陽明海運榮獲TCSA台灣企業永續獎雙獎",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNGo2WWEzTmpxRHlWdC11c3YzaVQta2IzS3hUaGlQWkVaQjhHYmdpYjN4XzFVTFFBSFRDMGVheWxzWmg5S1hGS2dvY2tpaGN4S0F4clNWejY3bE95N1hQWWlaVHFWb0ozT2RhM1Z1RWdMU1M3RmpCNFROOUlPTjNtMXhRRW1yb1lOR0dINnE5ek1OaG5EY2JzZzhEZ2N1VmRLUXpIN3RNMmtRME9kNUFtakZYMGlOM2hXc25vQWZhWlRIQ0JIOUJjTzdOay1XYlVlZDlLLW9hU3pjQnl3b29JV3Z2X0dRS21mcklDN1FKazljYUItU05PblpKdmFNS3Vzcmx5dlBhMjR3U0h1?oc=5",
       "pubDate": "2026-11-25 20:13",
@@ -6664,7 +6604,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-12",
+      "id": "live-5",
       "title": "陽明獲TCSA台灣企業永續獎雙獎　去年船隊碳強度較基準年降63%",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ILU02c2tIT1drQ1lmU0dfazJHOWdMUFNwT3VDZDdaZ3V2Q0VTY1dLRW1wVUhtbENLbF91T1IyRmhPUl9Ga3FleXJHalpFeW1qNUHSAVBBVV95cUxQWE1NQm9jMmtMdXQzZ2ZueV9NZWIybUxpa2FnNEZHZGRJQ200dzA1VnlUbV9YZVN4blJqRTUzNnl1NVVmLTcxcVB0R2h2RktQdw?oc=5",
       "pubDate": "2026-11-25 17:52",
@@ -6676,19 +6616,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-45",
-      "title": "八大官股》台股下跌1926點！官股大舉敲進台積電逾2.5萬張、聯電近1.5萬張，買賣超前10名一次看| 下班經濟學| 財經",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tOEJZR3doSWlrOWI5OVVrWkp1RzUtdWdkaktBNnBmaG5MWjFtYVlEb2dSMV95dlkwU0VMcDRUc2hyS3RZQ1NLamthY3U1dw?oc=5",
-      "pubDate": "2026-11-25 17:25",
-      "date": "2026-11-25 17:25",
-      "source": "Storm.mg",
-      "sentiment": "bear",
-      "sentimentLabel": "偏空警訊",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-42",
+      "id": "live-44",
       "title": "台股25日殺盤再現重挫1926點 萬海逆風航運股中唯一收漲",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Dc1ZsR3hLS0VoekdEckt6cDB5UEFwSTdYYkJOZlltV1BDS0JKTlE4U1I4U3l6TWQ0TlA3d2J2a0lxZDRxLWFlWFhQQlBIbE9meXBNcm5hX29LeDVJZ3A5V0tBTGtEY21XeGgtRy0tYw?oc=5",
       "pubDate": "2026-11-25 14:45",
@@ -6712,7 +6640,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-31",
+      "id": "live-32",
       "title": "【12:15 即時新聞】陽明(2609)盤中小漲守穩五字頭，市場關注海運景氣與法人動向",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZPWTlrQWplT2RnRko3UjZlc2cyZVZkd3BhYXlpWWVfeVM5Q3JONXJBclI3SEhtakZWZE42aFFZek1BTVlrNHJ6Z3BCTm9HOWF0aUFJQjE2eEphSXpHTU1PTVdUREdxXzZZYkY0WFJBdjZreVhOSk0zbklvSWlwWG9pQ1VjMnZrcGRPLVhB?oc=5",
       "pubDate": "2026-11-25 12:15",
@@ -6724,14 +6652,86 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-25",
-      "title": "全球10%運力消失、運價狂飆！大咖法人首選「1台廠」 年前旺季反彈在即",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdjNJdUpHNlNnZllvcXk0SDR0bEZZZUU1TEJIaEIwQnkyZ1MtY2Z5LVlDcS1xWXBqcjlIbmIxQVpMQ2VlZUdCTFNlaw?oc=5",
-      "pubDate": "2026-11-22 21:25",
-      "date": "2026-11-22 21:25",
-      "source": "FTNN新聞",
+      "id": "live-17",
+      "title": "MSC麥司克達飛三大歐洲航商十二月份推漲歐洲航線運價",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kSkQ5QjcwcFhkazFqVFp4aUF3czRnNzlTcWdjQ1lKcTdHMmFVODR1ZmdzSXg0VlV1dXRqb1ZEZkhtYXB1X010RnVNR1BSdk1oQ2t1dg?oc=5",
+      "pubDate": "2026-11-23 15:05",
+      "date": "2026-11-23 15:05",
+      "source": "航貿週刊",
       "sentiment": "bull",
       "sentimentLabel": "偏多利多",
+      "category": "alliances",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-31",
+      "title": "董事長的一句話／2027年航運市場恐震盪？陽明蔡豐明揭兩大變數：紅海復航、港口罷工牽動運價",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OYUlXVlpHcDZTSnJmd2tJbllwa1J4bmtZYVZtXzN6Y0VGQ1BkNXU0WFhXZGl6d1d2bXM2VkhEdWFWSjF5ajZ0RnN3TmFNU19KaXN4Si1QR3BhZDZQ0gFiQVVfeXFMTWVBNmJpV2pfd2IzaWNrZHVTWXpMbHkyaUtYRVBZYWZoWU5SaC1mRUszaWlQeHY5UjVHVG0xQ0hjLUtaLWZwdnRNOVk1dXJXQkpBb2tzeUtQMEhYM21BS3Z0a1E?oc=5",
+      "pubDate": "2026-11-22 09:00",
+      "date": "2026-11-22 09:00",
+      "source": "經濟日報",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "geopolitics",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-27",
+      "title": "貨櫃三雄新戰局1》長榮穩坐獲利王 三雄賺錢能力差在哪？",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPenRidFlHRkwxSTdtbS1IYnpWRFlYdWtMLU5BMHowUnJNcW9PeVRiWDJpYU5JTldWM0dZZ01oWHNGdVpJSkNLQ29tRDlpNkRESzVUT3ZGRU1SZGwxWEpBMWRhc0FtS0gyOHpFWUtmbGhZMWR4WXRjT2ZyUi1kcF9PZmlxVHFaQ0xqaW9kMl9hdXpmLWZoMGJyOU96YmVLb2RRMVJCZlNLUjVYcW9BQldqMmRYLXlTSnBWRV8zRlJHSEFvS18tSnhKM2prT2s5Nnk3dm1PaW5iQ0wxLWwwbjBrWS1oLUFXRDVFZHFkeDlZM3p1ak9ZaXVDU1RnQlpzRGoxN1B6ZmIxem1ZUl9WNnlsSGo2T01HeHdFelNGc3pfZ0VGbWhQanZDMWZDcHhTa0hwRlpaNk0yd21fbERmYWZMME5kNGR5akFXOG9GZnhWbE1wWXVSVGtMc2dpd1BNQWY1LTlQVWo3SW5Wd0U?oc=5",
+      "pubDate": "2026-11-22 06:00",
+      "date": "2026-11-22 06:00",
+      "source": "Yahoo新聞",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-19",
+      "title": "SCFI指數連三跌貨櫃三雄股價表現疲軟- 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVFBcWUxV2I5MTNjY0RjeUtBUnh3WUFWLXNyRXJncm9fQldQdlI0NTlZOUlSeWpiMDh2cGhndkFjZ083Zl81LUp1bVM4UVJZSmdRU0hTbGF1TnNiX19XUU5qVldZX2RTYXFxWFJnTXhiYVhxR2tYcGdodnNDNUJ4Tk1vVkhaaUkwcEE?oc=5",
+      "pubDate": "2026-11-21 12:08",
+      "date": "2026-11-21 12:08",
+      "source": "PChome Online 新聞",
+      "sentiment": "bear",
+      "sentimentLabel": "偏空警訊",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-10",
+      "title": "2603 長榮 - 股票配置長榮海運+ETF🚢📈💰💰💰 - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LelhKdWQ4R3NkSThydzBDM2Q2Y2M5dTlWU1Iyc2M4UEpNOVBldnR1TUtqMlVxQ1ZMWGhJNEg1UU9YcnoyZ1N6el9TRlpQXzBMT1BGQlBOSHE?oc=5",
+      "pubDate": "2026-11-19 23:23",
+      "date": "2026-11-19 23:23",
+      "source": "CMoney",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-1",
+      "title": "單季賺逾2股本！長榮海運第三季每股賺21.53元 年增114%",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNOHZMUjhtSTBsOHBmQ1V1N2liYkxvMUVNWHNuTHBqYjR4d05TZWJWbHEydW9vWmxaV0d2RUhoNjZhZHhvbDlrMnpfQWRiam1YTmNIUlo4QXlLZmpNSlg3MXptY1R0aTk4LWI5WEhxYUpwZFhEb1dQVXVJdXc5UmFBZXFlNU5OUDZLQTMyb3V6azJxRGhxT2pnbUtkN0FJdlB3UnB2YkxHeGhJWjdUTVhEN0NsNlZyREVaaDl3bWNxX3VUTzJQMDBMa1FLQzc0czFJTXBwS1RCV051MTFvOWxFcHRHQUg3ZG5PcHU4UlQ1VTJhdTVEbXhqTzBFc1VqcjNOdlN4bUZPUFd6dGdNOEt0Tng3TXZLaGdYWEZjRENrZXhJbFhtM0VJcUY1WmdYTjBKZmt3QkxXd3NhaGtVLVM3VzZrS2FmdVd3UHlyeFdaS1M0ZEx1NWxN?oc=5",
+      "pubDate": "2026-11-12 16:00",
+      "date": "2026-11-12 16:00",
+      "source": "Yahoo股市",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-52",
+      "title": "航運股被掛「景氣循環」標籤？萬海陳柏廷喊冤：哪個產業不是？",
+      "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPcWFZSlM5MTdfYUo0bDEtUVZ2T2tONldqQU5BV1k5VlJQVTFhM05DM0FOcG1FMHg1Nmd0ajNTVTJ4aWxUWUZiOGpNbDRWdnNPNlQwSHA2QlRGOWpGSU9xTlItblhqNU5aWldUZGhlVDdEY2dkem91MEZiSGY2NHdRSlZ4UTJ2UXEtejdhX2RSNTBLTHg4bUFZZEJXZklXQ3p1NWdEcHRHaXUzSzdyN3djakhxQVM4TkNndThJbTdsdERkTnVlVDVuUUhoU0E3Z0hnZU5NeFE3YnFvWFp5WXJ5dFJjNDZ6SU5yeHh4NHRoSzNjU3JoaXN1VTZOQWRrRzNDcmNJRUR4ZHh1ZTVNQ1JsaksyLVlWLXV0djRWZ3JlRmdNUG9oVlJjM2NlSjZ2TGh6TGxXVjZUUFZaWlA5Tm1mWDVKcEFNTm5oN2tRbFhYV0NHdmZWX2pzVWE1aTg0SGdON0pmX3B6RmtMbVFaZnVGRmZxeTQtSnRyOTdQRkViMlhmcTI4NlM4SWRhQ3lFbkV6bTZIRDVFMHB6eUNnaWhfc0htZm1PMDV4QnBJSTJMWXktVlhETFpN?oc=5",
+      "pubDate": "2026-11-12 16:00",
+      "date": "2026-11-12 16:00",
+      "source": "Yahoo股市",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
       "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     }
