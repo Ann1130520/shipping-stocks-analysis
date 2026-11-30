@@ -1,66 +1,66 @@
 {
-  "last_updated": "2026-11-30 17:37:29",
+  "last_updated": "2026-12-01 02:56:29",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
       "price": 254.5,
-      "prev_close": 249.0,
-      "change": 5.5,
-      "change_percent": 2.21,
+      "prev_close": 254.0,
+      "change": 0.5,
+      "change_percent": 0.2,
       "high": 254.5,
       "low": 248.0,
       "volume": 39483175,
       "status": "success",
       "technicals": {
-        "ma5": 253.4,
-        "ma20": 253.0,
-        "ma60": 248.63,
-        "ma240": 214.47,
-        "bias_20": 0.59,
-        "bias_60": 2.36,
-        "rsi14": 51.5,
+        "ma5": 249.4,
+        "ma20": 254.0,
+        "ma60": 248.36,
+        "ma240": 214.17,
+        "bias_20": 0.2,
+        "bias_60": 2.47,
+        "rsi14": 47.9,
         "trend": "多頭排列 (站上月線與季線)"
       }
     },
     "2609": {
       "symbol": "2609.TW",
       "price": 55.7,
-      "prev_close": 55.4,
-      "change": 0.3,
-      "change_percent": 0.54,
+      "prev_close": 56.3,
+      "change": -0.6,
+      "change_percent": -1.07,
       "high": 56.4,
       "low": 55.6,
       "volume": 12212110,
       "status": "success",
       "technicals": {
-        "ma5": 55.9,
-        "ma20": 57.97,
-        "ma60": 59.8,
-        "ma240": 54.89,
-        "bias_20": -3.92,
-        "bias_60": -6.86,
-        "rsi14": 41.6,
+        "ma5": 55.66,
+        "ma20": 58.39,
+        "ma60": 59.83,
+        "ma240": 54.88,
+        "bias_20": -4.61,
+        "bias_60": -6.9,
+        "rsi14": 40.5,
         "trend": "均線下方弱勢整理"
       }
     },
     "2615": {
       "symbol": "2615.TW",
       "price": 97.0,
-      "prev_close": 99.0,
-      "change": -2.0,
-      "change_percent": -2.02,
+      "prev_close": 100.0,
+      "change": -3.0,
+      "change_percent": -3.0,
       "high": 102.5,
       "low": 97.0,
       "volume": 38658645,
       "status": "success",
       "technicals": {
-        "ma5": 98.72,
-        "ma20": 105.53,
-        "ma60": 112.44,
-        "ma240": 89.29,
-        "bias_20": -8.08,
-        "bias_60": -13.73,
-        "rsi14": 36.8,
+        "ma5": 98.54,
+        "ma20": 106.66,
+        "ma60": 112.74,
+        "ma240": 89.22,
+        "bias_20": -9.06,
+        "bias_60": -13.96,
+        "rsi14": 38.8,
         "trend": "均線下方弱勢整理"
       }
     }
@@ -69,21 +69,21 @@
     "2330": {
       "symbol": "2330.TW",
       "price": 2280.0,
-      "prev_close": 2180.0,
-      "change": 100.0,
-      "change_percent": 4.59,
+      "prev_close": 2145.0,
+      "change": 135.0,
+      "change_percent": 6.29,
       "high": 2295.0,
       "low": 2205.0,
       "volume": 60053671,
       "status": "success",
       "technicals": {
-        "ma5": 2197.0,
-        "ma20": 2210.5,
-        "ma60": 2369.83,
-        "ma240": 2135.02,
-        "bias_20": 3.14,
-        "bias_60": -3.79,
-        "rsi14": 52.1,
+        "ma5": 2147.0,
+        "ma20": 2213.0,
+        "ma60": 2372.5,
+        "ma240": 2131.48,
+        "bias_20": 3.03,
+        "bias_60": -3.9,
+        "rsi14": 45.4,
         "trend": "短期轉強 (站上20MA月線)"
       }
     },
@@ -123,13 +123,13 @@
     },
     "us": {
       "symbol": "^GSPC",
-      "price": 7297.49,
-      "prev_close": 7182.78,
-      "change": 114.71,
-      "change_percent": 1.6,
-      "high": 7304.1,
-      "low": 7211.46,
-      "volume": 1715427000,
+      "price": 7351.43,
+      "prev_close": 7297.49,
+      "change": 53.94,
+      "change_percent": 0.74,
+      "high": 7368.68,
+      "low": 7304.94,
+      "volume": 1476833000,
       "status": "success"
     },
     "jp": {
@@ -145,12 +145,12 @@
     },
     "eu": {
       "symbol": "^STOXX50E",
-      "price": 6117.34,
+      "price": 6092.09,
       "prev_close": 6089.2,
-      "change": 28.14,
-      "change_percent": 0.46,
+      "change": 2.89,
+      "change_percent": 0.05,
       "high": 6152.93,
-      "low": 6112.77,
+      "low": 6092.09,
       "volume": 0,
       "status": "success"
     }
@@ -158,35 +158,35 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 91.68,
-      "prev_close": 90.84,
-      "change": 0.84,
-      "change_percent": 0.92,
-      "high": 92.39,
-      "low": 90.19,
-      "volume": 4719,
+      "price": 88.58,
+      "prev_close": 88.05,
+      "change": 0.53,
+      "change_percent": 0.6,
+      "high": 89.6,
+      "low": 87.44,
+      "volume": 25423,
       "status": "success"
     }
   },
   "macro_indicators": {
     "usdtwd": {
       "symbol": "USDTWD=X",
-      "price": 32.91,
+      "price": 32.84,
       "prev_close": 32.98,
-      "change": -0.07,
-      "change_percent": -0.21,
+      "change": -0.14,
+      "change_percent": -0.42,
       "high": 33.01,
-      "low": 32.9,
+      "low": 32.84,
       "volume": 0,
       "status": "success"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "price": 104.17,
+      "price": 104.46,
       "prev_close": 104.01,
-      "change": 0.16,
-      "change_percent": 0.15,
-      "high": 104.26,
+      "change": 0.45,
+      "change_percent": 0.43,
+      "high": 104.59,
       "low": 103.99,
       "volume": 0,
       "status": "success"
@@ -255,174 +255,89 @@
   },
   "institutional": {
     "0050": {
-      "date": "20261127",
-      "foreign_lots": 11484.0,
-      "trust_lots": 2150.0,
-      "dealer_lots": -2764.0,
-      "total_lots": 10870.0
-    },
-    "2615": {
-      "date": "20261127",
-      "foreign_lots": 248.6,
-      "trust_lots": -289.0,
-      "dealer_lots": 220.1,
-      "total_lots": 179.7
-    },
-    "2609": {
-      "date": "20261127",
-      "foreign_lots": -3109.4,
-      "trust_lots": 1473.0,
-      "dealer_lots": 21.6,
-      "total_lots": -1614.8
-    },
-    "2603": {
-      "date": "20261127",
-      "foreign_lots": 12914.1,
-      "trust_lots": -15513.0,
-      "dealer_lots": 175.7,
-      "total_lots": -2423.3
+      "date": "20261130",
+      "foreign_lots": 42643.2,
+      "trust_lots": 5617.0,
+      "dealer_lots": 12274.4,
+      "total_lots": 60534.6
     },
     "2330": {
-      "date": "20261127",
-      "foreign_lots": -8710.6,
-      "trust_lots": 912.1,
-      "dealer_lots": 592.4,
-      "total_lots": -7206.1
+      "date": "20261130",
+      "foreign_lots": 3663.8,
+      "trust_lots": 1241.7,
+      "dealer_lots": 145.3,
+      "total_lots": 5050.7
+    },
+    "2603": {
+      "date": "20261130",
+      "foreign_lots": 20910.9,
+      "trust_lots": -20320.0,
+      "dealer_lots": 160.8,
+      "total_lots": 751.7
+    },
+    "2609": {
+      "date": "20261130",
+      "foreign_lots": -250.3,
+      "trust_lots": -28.0,
+      "dealer_lots": -24.6,
+      "total_lots": -302.9
+    },
+    "2615": {
+      "date": "20261130",
+      "foreign_lots": -13405.1,
+      "trust_lots": -150.2,
+      "dealer_lots": 329.6,
+      "total_lots": -13225.7
     }
   },
   "institutional_3d": {
-    "2609": {
-      "foreign_lots_3d": 6778.0,
-      "trust_lots_3d": 1397.4,
-      "dealer_lots_3d": 250.2,
-      "total_lots_3d": 8425.5,
+    "0050": {
+      "foreign_lots_3d": 11484.0,
+      "trust_lots_3d": 2150.0,
+      "dealer_lots_3d": -2764.0,
+      "total_lots_3d": 10870.0,
       "dates": [
-        "20261117",
-        "20261125",
-        "20261127",
-        "20261130"
-      ]
-    },
-    "2603": {
-      "foreign_lots_3d": 43090.2,
-      "trust_lots_3d": -44152.7,
-      "dealer_lots_3d": 1222.0,
-      "total_lots_3d": 159.4,
-      "dates": [
-        "20261117",
-        "20261125",
-        "20261127",
-        "20261130"
+        "20261127"
       ]
     },
     "2615": {
-      "foreign_lots_3d": -4036.1,
-      "trust_lots_3d": -2370.2,
-      "dealer_lots_3d": 840.8,
-      "total_lots_3d": -5565.4,
+      "foreign_lots_3d": 248.6,
+      "trust_lots_3d": -289.0,
+      "dealer_lots_3d": 220.1,
+      "total_lots_3d": 179.7,
       "dates": [
-        "20261117",
-        "20261125",
-        "20261127",
-        "20261130"
+        "20261127"
+      ]
+    },
+    "2609": {
+      "foreign_lots_3d": -3109.4,
+      "trust_lots_3d": 1473.0,
+      "dealer_lots_3d": 21.6,
+      "total_lots_3d": -1614.8,
+      "dates": [
+        "20261127"
+      ]
+    },
+    "2603": {
+      "foreign_lots_3d": 12914.1,
+      "trust_lots_3d": -15513.0,
+      "dealer_lots_3d": 175.7,
+      "total_lots_3d": -2423.3,
+      "dates": [
+        "20261127"
       ]
     },
     "2330": {
-      "foreign_lots_3d": -46624.6,
-      "trust_lots_3d": 9220.6,
-      "dealer_lots_3d": 7124.2,
-      "total_lots_3d": -30279.8,
+      "foreign_lots_3d": -8710.6,
+      "trust_lots_3d": 912.1,
+      "dealer_lots_3d": 592.4,
+      "total_lots_3d": -7206.1,
       "dates": [
-        "20261117",
-        "20261125",
-        "20261127",
-        "20261130"
-      ]
-    },
-    "0050": {
-      "foreign_lots_3d": -118362.6,
-      "trust_lots_3d": 33452.0,
-      "dealer_lots_3d": -166445.2,
-      "total_lots_3d": -251355.8,
-      "dates": [
-        "20261117",
-        "20261125",
-        "20261127",
-        "20261130"
+        "20261127"
       ]
     }
   },
   "institutional_daily": [
-    {
-      "date": "20261117",
-      "data": {
-        "2609": {
-          "foreign_lots": 5413.0,
-          "trust_lots": -14.0,
-          "dealer_lots": 343.7,
-          "total_lots": 5742.7
-        },
-        "2603": {
-          "foreign_lots": -2199.5,
-          "trust_lots": 2601.7,
-          "dealer_lots": 448.0,
-          "total_lots": 850.2
-        },
-        "2615": {
-          "foreign_lots": -147.5,
-          "trust_lots": -1510.0,
-          "dealer_lots": 174.9,
-          "total_lots": -1482.6
-        },
-        "2330": {
-          "foreign_lots": -14606.1,
-          "trust_lots": 2275.4,
-          "dealer_lots": 6825.4,
-          "total_lots": -5505.3
-        },
-        "0050": {
-          "foreign_lots": -55584.4,
-          "trust_lots": 3165.0,
-          "dealer_lots": -131971.6,
-          "total_lots": -184391.0
-        }
-      }
-    },
-    {
-      "date": "20261125",
-      "data": {
-        "2615": {
-          "foreign_lots": 9267.9,
-          "trust_lots": -421.0,
-          "dealer_lots": 116.2,
-          "total_lots": 8963.2
-        },
-        "2609": {
-          "foreign_lots": 4724.7,
-          "trust_lots": -33.6,
-          "dealer_lots": -90.5,
-          "total_lots": 4600.5
-        },
-        "2603": {
-          "foreign_lots": 11464.7,
-          "trust_lots": -10921.4,
-          "dealer_lots": 437.5,
-          "total_lots": 980.8
-        },
-        "2330": {
-          "foreign_lots": -26971.7,
-          "trust_lots": 4791.4,
-          "dealer_lots": -438.9,
-          "total_lots": -22619.1
-        },
-        "0050": {
-          "foreign_lots": -116905.4,
-          "trust_lots": 22520.0,
-          "dealer_lots": -43984.0,
-          "total_lots": -138369.4
-        }
-      }
-    },
     {
       "date": "20261127",
       "data": {
@@ -457,45 +372,28 @@
           "total_lots": -7206.1
         }
       }
-    },
-    {
-      "date": "20261130",
-      "data": {
-        "0050": {
-          "foreign_lots": 42643.2,
-          "trust_lots": 5617.0,
-          "dealer_lots": 12274.4,
-          "total_lots": 60534.6
-        },
-        "2330": {
-          "foreign_lots": 3663.8,
-          "trust_lots": 1241.7,
-          "dealer_lots": 145.3,
-          "total_lots": 5050.7
-        },
-        "2603": {
-          "foreign_lots": 20910.9,
-          "trust_lots": -20320.0,
-          "dealer_lots": 160.8,
-          "total_lots": 751.7
-        },
-        "2609": {
-          "foreign_lots": -250.3,
-          "trust_lots": -28.0,
-          "dealer_lots": -24.6,
-          "total_lots": -302.9
-        },
-        "2615": {
-          "foreign_lots": -13405.1,
-          "trust_lots": -150.2,
-          "dealer_lots": 329.6,
-          "total_lots": -13225.7
-        }
-      }
     }
   ],
   "tech_charts": {
     "2603": [
+      {
+        "date": "2026-09-01",
+        "open": 231.5,
+        "high": 239.0,
+        "low": 231.0,
+        "close": 238.0,
+        "volume": 12420469,
+        "ma5": 233.3,
+        "ma20": 228.4,
+        "ma60": 209.85,
+        "bb_upper": 258.01,
+        "bb_lower": 198.79,
+        "k": 39.83,
+        "d": 51.34,
+        "macd_dif": 8.09,
+        "macd_dem": 8.81,
+        "macd_osc": -0.72
+      },
       {
         "date": "2026-09-02",
         "open": 237.0,
@@ -1557,27 +1455,27 @@
         "macd_dif": -1.25,
         "macd_dem": -0.55,
         "macd_osc": -0.7
-      },
-      {
-        "date": "2026-11-30",
-        "open": 249.0,
-        "high": 254.5,
-        "low": 248.0,
-        "close": 254.5,
-        "volume": 39483175,
-        "ma5": 253.4,
-        "ma20": 253.0,
-        "ma60": 248.63,
-        "bb_upper": 270.05,
-        "bb_lower": 235.95,
-        "k": 64.94,
-        "d": 56.42,
-        "macd_dif": -0.87,
-        "macd_dem": -0.61,
-        "macd_osc": -0.26
       }
     ],
     "2609": [
+      {
+        "date": "2026-09-01",
+        "open": 59.4,
+        "high": 60.5,
+        "low": 57.5,
+        "close": 57.6,
+        "volume": 49312998,
+        "ma5": 57.76,
+        "ma20": 56.05,
+        "ma60": 52.68,
+        "bb_upper": 65.31,
+        "bb_lower": 46.78,
+        "k": 33.29,
+        "d": 49.16,
+        "macd_dif": 2.0,
+        "macd_dem": 2.08,
+        "macd_osc": -0.08
+      },
       {
         "date": "2026-09-02",
         "open": 58.0,
@@ -2639,27 +2537,27 @@
         "macd_dif": -1.44,
         "macd_dem": -1.1,
         "macd_osc": -0.34
-      },
-      {
-        "date": "2026-11-30",
-        "open": 56.0,
-        "high": 56.4,
-        "low": 55.6,
-        "close": 55.7,
-        "volume": 12212110,
-        "ma5": 55.9,
-        "ma20": 57.98,
-        "ma60": 59.8,
-        "bb_upper": 62.9,
-        "bb_lower": 53.05,
-        "k": 38.46,
-        "d": 37.07,
-        "macd_dif": -1.43,
-        "macd_dem": -1.17,
-        "macd_osc": -0.26
       }
     ],
     "2615": [
+      {
+        "date": "2026-09-01",
+        "open": 112.5,
+        "high": 116.0,
+        "low": 111.0,
+        "close": 114.5,
+        "volume": 18922397,
+        "ma5": 113.7,
+        "ma20": 103.15,
+        "ma60": 88.9,
+        "bb_upper": 132.55,
+        "bb_lower": 73.75,
+        "k": 45.45,
+        "d": 59.42,
+        "macd_dif": 8.31,
+        "macd_dem": 7.97,
+        "macd_osc": 0.34
+      },
       {
         "date": "2026-09-02",
         "open": 115.5,
@@ -3721,27 +3619,27 @@
         "macd_dif": -4.32,
         "macd_dem": -3.5,
         "macd_osc": -0.82
-      },
-      {
-        "date": "2026-11-30",
-        "open": 101.5,
-        "high": 102.5,
-        "low": 97.0,
-        "close": 97.0,
-        "volume": 38658645,
-        "ma5": 98.72,
-        "ma20": 105.53,
-        "ma60": 112.44,
-        "bb_upper": 118.38,
-        "bb_lower": 92.69,
-        "k": 32.37,
-        "d": 31.62,
-        "macd_dif": -4.43,
-        "macd_dem": -3.69,
-        "macd_osc": -0.74
       }
     ],
     "2330": [
+      {
+        "date": "2026-09-01",
+        "open": 2395.0,
+        "high": 2440.0,
+        "low": 2390.0,
+        "close": 2440.0,
+        "volume": 17216484,
+        "ma5": 2418.0,
+        "ma20": 2397.0,
+        "ma60": 2385.25,
+        "bb_upper": 2442.76,
+        "bb_lower": 2351.24,
+        "k": 76.13,
+        "d": 67.06,
+        "macd_dif": 11.71,
+        "macd_dem": 6.95,
+        "macd_osc": 4.76
+      },
       {
         "date": "2026-09-02",
         "open": 2415.0,
@@ -4803,24 +4701,6 @@
         "macd_dif": -65.92,
         "macd_dem": -67.52,
         "macd_osc": 1.6
-      },
-      {
-        "date": "2026-11-30",
-        "open": 2225.0,
-        "high": 2295.0,
-        "low": 2205.0,
-        "close": 2280.0,
-        "volume": 60053671,
-        "ma5": 2197.0,
-        "ma20": 2210.5,
-        "ma60": 2369.83,
-        "bb_upper": 2409.85,
-        "bb_lower": 2011.15,
-        "k": 65.41,
-        "d": 49.86,
-        "macd_dif": -52.75,
-        "macd_dem": -64.57,
-        "macd_osc": 11.82
       }
     ]
   },
@@ -5265,7 +5145,7 @@
           7561.67,
           6910.39,
           7297.49,
-          7297.49
+          7351.81
         ],
         "jp": [
           50836.55,
@@ -5375,7 +5255,7 @@
           6386.86,
           5941.95,
           6089.2,
-          6117.93
+          6092.09
         ]
       }
     },
@@ -6235,7 +6115,7 @@
           7561.67,
           6910.39,
           7297.49,
-          7297.49
+          7351.76
         ],
         "jp": [
           39470.44,
@@ -6449,10 +6329,251 @@
           6386.86,
           5941.95,
           6089.2,
-          6117.93
+          6092.09
         ]
       }
     }
   },
-  "live_news": []
+  "live_news": [
+    {
+      "id": "live-31",
+      "title": "陽明造六艘LNG雙燃料船 擴大大型船隊規模",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5SlFXNnZFTlZ3ZHVQN2FYTy1LYzlIT0VRbXVFYUEwd2ZUUHBQTlRvSDkyNUxjQzMtLW5pOE5zMWUtZVhPcUgwdUVaZ3NDWXhvSVJOVWxsUWhrNDEtb1JRV05FeXBMRXJPNzU1S215LWZGUdIBVkFVX3lxTE00UjY0bnRnSWJDV1JCdlJ3S2VpWEU3bEpVdFpsX0J5d05oTjBuU1BQQmh4b01FSXZuZ0FIYnJoT2ZOcWF5TmJmalFONEc1RlNSYWF0VzZ3?oc=5",
+      "pubDate": "2026-12-01 02:16",
+      "date": "2026-12-01 02:16",
+      "source": "UDN",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-32",
+      "title": "陽明因非紅考慮　2.4萬箱貨櫃船估每艘造價估較大陸造高2%以上",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4Ymdsenp3ZGhUQTN4c0t0M2hMTHQ3aDg4TW55cTJ5VkJJZzZWYUI1WktlYzB3WWhxY0E1TE8zeVd3S05NNDNPUlNBY0pIVHRNZWfSAVBBVV95cUxOZmRpeTRuelpDV1JpaW5ycU5zQ2ozSkNkbXdxUk5XeDJtUEVCN21pYmFDeUZuSERMcWF6Sm8xbFRidUtmQlh3X0dIV19wYW1ENA?oc=5",
+      "pubDate": "2026-11-30 22:07",
+      "date": "2026-11-30 22:07",
+      "source": "ETtoday財經雲",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-59",
+      "title": "「貨櫃三雄」他失血13億！外資狂買342億仍遭砍1.3萬張 再脫手3檔金融股逾12萬張",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpMkxzeEtoTGY3TGVOSjFMSENSYU5wbFFjblM4TS13QTFFS3cwSzVOSjFsVndiaU8tQ3J1bTRheXY5MXllbmJVYTZvVQ?oc=5",
+      "pubDate": "2026-11-30 20:30",
+      "date": "2026-11-30 20:30",
+      "source": "FTNN新聞",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-3",
+      "title": "2609 陽明 - 陽明海運擬建6艘2.4萬TEU貨櫃船採LNG雙燃料配置- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qbE8xMmd2MVN1c0g4a0ZZZ3NORXM5MVRHOXltUmtZTVdMR2ZuRWMtRlBBVDJTWmJ4SVpxWVgxVnN2LUlmRTlfclI5OGZVdGIxZEpXNGNJNHQ?oc=5",
+      "pubDate": "2026-11-30 19:33",
+      "date": "2026-11-30 19:33",
+      "source": "CMoney",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-4",
+      "title": "2萬箱超大型貨櫃船問世9年陽明終於要造了　6艘2.4萬箱LNG雙燃料",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhU21aVkMwcDQyWEtYLVF5SVR1OXpDMktHaHRMMUFsekZPSGZkQm15LTRITGFfRFpBcTNoazJ3TUd6UDdOOW5tV25xbHYxVDJLX0HSAVBBVV95cUxNQ2RIRUN1NVFqZXZrelZiTGFiRVFNYkZDZWFMeW1zcGZIOTN6ejZ6czc1UjZkTHo2dWJwMGNQYzlQSWR2M1JpSjhNQmZQUVd2Qg?oc=5",
+      "pubDate": "2026-11-30 18:53",
+      "date": "2026-11-30 18:53",
+      "source": "ETtoday財經雲",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-1",
+      "title": "陽明海運拍板打造6艘2.4萬TEU大船 搶攻歐洲地中海航線",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPX01kSlZLOGRfTTVYTVlOZ2hEVC1aSG9DaVlhRXRIZmpMUldmTVdyeHB4ckhjUTBUWXZoUGhQN1BISFR5WlNITklONVdhNVNjSThFMWczVU0wOGxMMHd2aXE0RUdXWnhEMjFsMS14dTFQQktaa1Rhb0JCZFY2M2JJYy1BdXFmZnh1ZHJXOUZmdVlMNGlGel9BVVpZc04zdmd3VG8wWEF4c2QwdGNpN3ZKYkNQbDcwX2VITlpOeV9YRkVZUjkzNTdLS1JyQXlacURiNXJpNWt0T3kyRmZzaDVjX0NYeVMtNmluV3U3c21CN2VLN0hZQXJidHpwb01KTzhITWpBZEhUNmVMengxUEVDU0FVVW9MZzJlN2RvRHVmOEljUG1BbWdmd3J1ZF9FLVR4LW5oREZLMGZfa0V5X2ZTUmRJcHdrbkQxeF9IajJ1WnNmWjVjS2xpU1hDQm9kQnVW?oc=5",
+      "pubDate": "2026-11-30 18:36",
+      "date": "2026-11-30 18:36",
+      "source": "Yahoo股市",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-33",
+      "title": "陽明拍板打造6艘2.4萬TEU大船 搶攻歐地航線",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qQVpRMFBzS2Jpb3BaWV9nZU1qVXg2Tzc2TVpDNEVQS1c4b3J2SHdDaEJRbVEwbVVNY3JYQk9kOXZlMC1ON2tOMlpKUjRBS2RGQzdFLWRJMHBxYjc4RGt3Nk80N1nSAWRBVV95cUxOakFaUTBQc0tiaW9wWllfZ2VNalV4Nk83Nk1aQzRFUEtXOG9ydkh3Q2hCUW1RMG1VTWNyWEJPZDl2ZTAtTjdrTjJaSlI0QUtkRkM3RS1kSTBwcWI3OERrdzZPNDdZ?oc=5",
+      "pubDate": "2026-11-30 17:37",
+      "date": "2026-11-30 17:37",
+      "source": "自由財經",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-34",
+      "title": "《航運股》陽明規劃建置6艘24,000 TEU級貨櫃船",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFNQVUJWVWlwckZCWGZLSEI2aGNXNUpUWG9KMWNuNGtCa2NybUJidVA4NzBTd3R3QXN1TFVBUm9RMWk3X042bG5oYml6VmdLVXFiakhORU91R0hSZDFOTkp5N0tUc3VZY3dyTjIwZkR4NjRPMFpkYk4zdHBOOUZhLXotNXZSSFo0?oc=5",
+      "pubDate": "2026-11-30 17:28",
+      "date": "2026-11-30 17:28",
+      "source": "富聯網",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-35",
+      "title": "陽明海運董事會核定展開6艘24,000 TEU級新世代全貨櫃船布建計畫",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hUTZYQWc5NXRMTWF1bkE2NFdtREpXY2NLOWVua0Q2M3ZneF9BU3AyUXZlX2h4LVA5elg3QVh4ek5DbEtZbTdyRlNKUE9yNU1M0gFWQVVfeXFMTlhVYTFMTC14OHFQYXAxbW9EcUxaazdZeWo2eFJuV1d4Ql9zRF9xcmpCbUZSNkFjb3g0SUFMRFRKdTY0clppdmswU3M0aUgyR1U4eUZyV2c?oc=5",
+      "pubDate": "2026-11-30 17:27",
+      "date": "2026-11-30 17:27",
+      "source": "UDN",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-2",
+      "title": "陽明海運擬建6艘2.4萬TEU貨櫃船　採LNG雙燃料配置",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tQnNyaDQtY1lTRmV2NHpaU2FvSllldmZYQTdpdFBLV2FaRHlRVEpHMEd2Q1dMaHNkeXlIZGI2YzUxNUM4N0FURzZDcmlFbnNGR2fSAVBBVV95cUxNaExISzhJb19GbDQzTWkxcmRXOHNIZk92d0tNVnl5Qm5rVWh0QUlBbjVrRFk3alg4X1l3MnliYkxJT2ItYU5yWkRkejdDUHVMWQ?oc=5",
+      "pubDate": "2026-11-30 17:20",
+      "date": "2026-11-30 17:20",
+      "source": "ETtoday財經雲",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-17",
+      "title": "中國發往美國貨櫃運量10月增長18.9% 日經中文網",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZT0ZqdFlJbGFjSEZyS2xaOFpzU3BNb2tDUl9oNU9NcEhnandYVy0yS1Z1bUxtZ3drSDkw?oc=5",
+      "pubDate": "2026-11-30 11:54",
+      "date": "2026-11-30 11:54",
+      "source": "Howl.Link",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-62",
+      "title": "討論牆 | 貨櫃三雄再起？萬海獲利狂飆近10倍 陽明Q2大賺57億",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfa2F2dEJLUHpybVlSZHYtVzhGZTlTWEpCT1JGaGl6MVBBWTdtbGtob1JHVTBSMnZrWWtJWVIteEVjUkFjSXFwNEkxRUp3cUh0ZW5UbWhwTG1ySXlpb1ZsUEpVZi0?oc=5",
+      "pubDate": "2026-11-30 01:44",
+      "date": "2026-11-30 01:44",
+      "source": "LINE TODAY",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-60",
+      "title": "台股暴殺3440點！貨櫃三雄展現韌性 萬海逆勢走強",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBTXlNUldxaWlZRmVxbkdQdkpzRXluMDdNbDRDRjVzTEpPU0FZTnYxTXQ4V0t1ekhFeG1BZDhZU3lPVlQ5WDJkUE1JMW1mWldyc0NUcjUwbmhzUdIBX0FVX3lxTE94SjNYdTBjYXhQaE5FQXNUeDVJak8wZUl2UE8zV3k2d2lfVi1lR3MyOFZIQnBJX05OekxxTWhwTU9uUG5kQjhGWk1MNWlBQVhCbk1FTk1YeG9WbURNSVdR?oc=5",
+      "pubDate": "2026-11-29 16:00",
+      "date": "2026-11-29 16:00",
+      "source": "經濟日報",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-67",
+      "title": "討論牆 | 端午後「全翻船」！貨櫃三雄爆量重挫 網友哭「被屈原抓下水」",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhdTNzMWNaQ0I0ZERPWDlOSEtQekl5Y3VwVmJxeHBHR2s0ZC1JWFQ1ZHVNZldjVkIzMlZIYy0tcjlmZTFLenFWaXZqd21hSEZIbS04bnFJQ01BTk10RlBEbWJfaDdsWENWa0tiSlNTcFI2YVhPVl9SXw?oc=5",
+      "pubDate": "2026-11-29 06:49",
+      "date": "2026-11-29 06:49",
+      "source": "LINE TODAY",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-20",
+      "title": "討論牆 | SCFI連2黑 美東線挺盤、貨櫃三雄全走弱",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIcjU5Nm9Xem9DZnBzdDYteG9fd0c0Qi1WcGkzcWRJTGdUTnNIVnA3RkVEM2lKdG8yUl9TekozelR1LS1qSkxjMGZJczlKcmdxUHdiRE9xRkR2UHFkMWdoYkN5Z24?oc=5",
+      "pubDate": "2026-11-28 22:58",
+      "date": "2026-11-28 22:58",
+      "source": "LINE TODAY",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "geopolitics",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-16",
+      "title": "SCFI顯示Q4至今指數高於Q3約8%　法人看好貨櫃船公司Q4獲利",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZjc4Yzl3aE5zWTh6cVdOcWdoU3pNVUFfUExMYWJaeEFCNm9ONzIzZGc0c1lXVllEWU5KU0FmR0REZUUtNjlaTnMtUmJidmM0ZmfSAVBBVV95cUxQMTNiQy1vRUo0UHNsU1dTRmdNOGNINHBKOHVWYTc2anp3bmN0YmVjOVhiRVNWTUlHbkR3ZjJybTlyc1V1N3FWekhTbktBbW5jcA?oc=5",
+      "pubDate": "2026-11-28 17:17",
+      "date": "2026-11-28 17:17",
+      "source": "ETtoday財經雲",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-18",
+      "title": "SCFI終止連三跌歐地線喊漲- 日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tYlFLMjlnbnk4S1IzdURCZGxGaE51a0I1dXZ3Z0hLSU1Edkl3YzF5bFpONFRtUGt5azFZNENsZFdpaUpRUWR1UnRrdWxTbnE4U2lETmlrOENTeXJMa3Q0?oc=5",
+      "pubDate": "2026-11-28 03:00",
+      "date": "2026-11-28 03:00",
+      "source": "工商時報",
+      "sentiment": "bear",
+      "sentimentLabel": "偏空警訊",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-25",
+      "title": "地中海線運價八周來漲約三成、歐線持平　美線跌幅加大",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JTGNIUUg1TGVndEFqLUJyVExUZDl6aGVCbDVwV1VUVG9JSVhmWXU2LTVVU1FxeEVwWGNRY1RVRm1mZUZhbGhUcGFZRHNvOXVHT1HSAVBBVV95cUxOYUJUd3FnbEYzRDVXNER3SW5XN2tQSTVjN04weFBsck1PZ0tYNXVmQWl0czN3RFp6cVhnTDVBbnBPV1RFa0MxbkJTQmppQU82UQ?oc=5",
+      "pubDate": "2026-11-27 07:00",
+      "date": "2026-11-27 07:00",
+      "source": "ETtoday財經雲",
+      "sentiment": "bear",
+      "sentimentLabel": "偏空警訊",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-66",
+      "title": "2603 長榮 - 貨櫃三雄新戰局2》新船越造越多 運價卻有三大支撐 李 孟璇 ... - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lU0RKMldXaDdnZ0xDZHV2Z2Z0VUEzT0hyWEhEUVZzZlR5MlpVbjhGZE9wcE9YX2V1b2oyOG5aN3o0YnU2TnFqOHl6VElKbWJNdHlldU5UQXk?oc=5",
+      "pubDate": "2026-11-26 17:40",
+      "date": "2026-11-26 17:40",
+      "source": "CMoney",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-61",
+      "title": "2603 長榮 - 貨櫃三雄新戰局1》長榮穩坐獲利王 三雄賺錢能力差在哪？ 李 ... - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94Y0R4ZE9SMTY4NUN1TXFSZDNraU9tMTFueWQwUHc2M0V4LWZ6V0wtenNOZlVISVdnODRXakhtcXZRdE1MdHFDVjhNYmVTTm0tQjBLQkNab3k?oc=5",
+      "pubDate": "2026-11-26 17:39",
+      "date": "2026-11-26 17:39",
+      "source": "CMoney",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    }
+  ]
 }
