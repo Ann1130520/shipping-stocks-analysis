@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 04:20:50",
+  "last_updated": "2026-12-06 07:59:15",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
@@ -6652,24 +6652,24 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-48",
-      "title": "不只買船還要搶碼頭 萬海150億投資背後盤算",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcVJndGp2TVJxN0haLWJ4VVRiX1lXNTlGQmMwVHBmRUR0TEhZa0xSSXJMQlVoRGxwYldXN2tabmgzZ2htcjNqa1BlcFhMOW5PbHV5dllpMTVGN05jNVY4NV9KYlg?oc=5",
-      "pubDate": "2026-12-02 07:09",
-      "date": "2026-12-02 07:09",
-      "source": "民報",
+      "id": "live-45",
+      "title": "斥資150億 萬海高雄79-81號碼頭全面啟動",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FMlpROW5uZkJGNzRFTmxtNkxDa0ZlQUdja0JQeHpyaU1jNFlaUjBqU0t0TGg1R0NhZGxuN2lydTROS2NNQy0xQ2dDRGpQTFZHWEI1dQ?oc=5",
+      "pubDate": "2026-12-02 12:24",
+      "date": "2026-12-02 12:24",
+      "source": "航貿週刊",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-43",
-      "title": "萬海斥資150億打造高雄79-81號碼頭　全面營運、規模翻倍",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMTFHZ1JXOFg4MHg2ellMOXliYnRHbU54OVNCeml2ZGpRUEZfa1BabVZqajQ3c0dGUEhMOGZRN3IyQi1JcjZBYUs5UEZZZWU3bUHSAVBBVV95cUxQQzVib0VOSFZRSlZQUDJkUTRWX3FfazdKTHlnU1BCQWtiQ1lHb0VHQmJWaHZmM0stQTBSOUxyU0NLalBUdFExOFhfRi1hWWJmXw?oc=5",
-      "pubDate": "2026-12-01 22:23",
-      "date": "2026-12-01 22:23",
-      "source": "ETtoday財經雲",
+      "id": "live-51",
+      "title": "不只買船還要搶碼頭 萬海150億投資背後盤算",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcVJndGp2TVJxN0haLWJ4VVRiX1lXNTlGQmMwVHBmRUR0TEhZa0xSSXJMQlVoRGxwYldXN2tabmgzZ2htcjNqa1BlcFhMOW5PbHV5dllpMTVGN05jNVY4NV9KYlg?oc=5",
+      "pubDate": "2026-12-02 07:09",
+      "date": "2026-12-02 07:09",
+      "source": "民報",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "freight",
