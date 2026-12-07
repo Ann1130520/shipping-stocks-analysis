@@ -1,123 +1,123 @@
 {
-  "last_updated": "2026-12-07 08:06:42",
+  "last_updated": "2026-12-07 17:32:50",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
-      "price": 266.5,
-      "prev_close": 269.5,
-      "change": -3.0,
-      "change_percent": -1.11,
-      "high": 271.0,
-      "low": 264.0,
-      "volume": 9970915,
+      "price": 260.0,
+      "prev_close": 266.5,
+      "change": -6.5,
+      "change_percent": -2.44,
+      "high": 266.5,
+      "low": 258.5,
+      "volume": 7658660,
       "status": "success",
       "technicals": {
-        "ma5": 260.1,
-        "ma20": 253.3,
-        "ma60": 250.41,
-        "ma240": 215.79,
-        "bias_20": 5.21,
-        "bias_60": 6.43,
-        "rsi14": 58.2,
+        "ma5": 261.2,
+        "ma20": 254.03,
+        "ma60": 250.93,
+        "ma240": 216.13,
+        "bias_20": 2.35,
+        "bias_60": 3.61,
+        "rsi14": 53.3,
         "trend": "多頭排列 (站上月線與季線)"
       }
     },
     "2609": {
       "symbol": "2609.TW",
-      "price": 57.7,
-      "prev_close": 58.3,
-      "change": -0.6,
-      "change_percent": -1.03,
-      "high": 58.8,
-      "low": 57.5,
-      "volume": 5637386,
+      "price": 56.7,
+      "prev_close": 57.7,
+      "change": -1.0,
+      "change_percent": -1.73,
+      "high": 57.8,
+      "low": 56.1,
+      "volume": 7822304,
       "status": "success",
       "technicals": {
-        "ma5": 57.08,
-        "ma20": 57.38,
-        "ma60": 59.77,
-        "ma240": 54.98,
-        "bias_20": 0.56,
-        "bias_60": -3.46,
-        "rsi14": 48.7,
-        "trend": "短期轉強 (站上20MA月線)"
+        "ma5": 57.28,
+        "ma20": 57.34,
+        "ma60": 59.76,
+        "ma240": 55.01,
+        "bias_20": -1.12,
+        "bias_60": -5.12,
+        "rsi14": 45.5,
+        "trend": "均線下方弱勢整理"
       }
     },
     "2615": {
       "symbol": "2615.TW",
-      "price": 104.0,
-      "prev_close": 106.5,
-      "change": -2.5,
-      "change_percent": -2.35,
-      "high": 107.5,
-      "low": 103.5,
-      "volume": 9042839,
+      "price": 100.5,
+      "prev_close": 104.0,
+      "change": -3.5,
+      "change_percent": -3.37,
+      "high": 105.5,
+      "low": 99.9,
+      "volume": 16645964,
       "status": "success",
       "technicals": {
-        "ma5": 102.7,
-        "ma20": 103.78,
-        "ma60": 111.77,
-        "ma240": 89.69,
-        "bias_20": 0.21,
-        "bias_60": -6.95,
-        "rsi14": 47.6,
-        "trend": "短期轉強 (站上20MA月線)"
+        "ma5": 103.4,
+        "ma20": 103.46,
+        "ma60": 111.58,
+        "ma240": 89.78,
+        "bias_20": -2.86,
+        "bias_60": -9.93,
+        "rsi14": 43.3,
+        "trend": "均線下方弱勢整理"
       }
     }
   },
   "tw_benchmarks": {
     "2330": {
       "symbol": "2330.TW",
-      "price": 2260.0,
-      "prev_close": 2315.0,
-      "change": -55.0,
-      "change_percent": -2.38,
-      "high": 2335.0,
-      "low": 2255.0,
-      "volume": 28455807,
+      "price": 2140.0,
+      "prev_close": 2260.0,
+      "change": -120.0,
+      "change_percent": -5.31,
+      "high": 2235.0,
+      "low": 2140.0,
+      "volume": 34371566,
       "status": "success",
       "technicals": {
-        "ma5": 2289.0,
-        "ma20": 2222.25,
-        "ma60": 2361.83,
-        "ma240": 2148.83,
-        "bias_20": 1.7,
-        "bias_60": -4.31,
-        "rsi14": 50.1,
-        "trend": "短期轉強 (站上20MA月線)"
+        "ma5": 2261.0,
+        "ma20": 2217.5,
+        "ma60": 2356.33,
+        "ma240": 2151.58,
+        "bias_20": -3.49,
+        "bias_60": -9.18,
+        "rsi14": 42.2,
+        "trend": "均線下方弱勢整理"
       }
     },
     "0050": {
       "symbol": "0050.TW",
-      "price": 96.4,
-      "prev_close": 99.2,
-      "change": -2.8,
-      "change_percent": -2.82,
-      "high": 99.85,
-      "low": 96.4,
-      "volume": 100787564,
+      "price": 91.65,
+      "prev_close": 96.4,
+      "change": -4.75,
+      "change_percent": -4.93,
+      "high": 94.15,
+      "low": 91.65,
+      "volume": 216770822,
       "status": "success",
       "technicals": {
-        "ma5": 97.54,
-        "ma20": 95.45,
-        "ma60": 104.34,
-        "ma240": 92.5,
-        "bias_20": 1.0,
-        "bias_60": -7.61,
-        "rsi14": 48.2,
-        "trend": "短期轉強 (站上20MA月線)"
+        "ma5": 96.49,
+        "ma20": 95.16,
+        "ma60": 104.04,
+        "ma240": 92.62,
+        "bias_20": -3.69,
+        "bias_60": -11.91,
+        "rsi14": 42.4,
+        "trend": "均線下方弱勢整理"
       }
     }
   },
   "global_indices": {
     "tw": {
       "symbol": "^TWII",
-      "price": 40963.46,
-      "prev_close": 42043.1,
-      "change": -1079.64,
-      "change_percent": -2.57,
-      "high": 42466.63,
-      "low": 40937.9,
+      "price": 38886.28,
+      "prev_close": 40963.46,
+      "change": -2077.18,
+      "change_percent": -5.07,
+      "high": 40456.67,
+      "low": 38886.28,
       "volume": 0,
       "status": "success"
     },
@@ -134,23 +134,23 @@
     },
     "jp": {
       "symbol": "^N225",
-      "price": 59944.73,
-      "prev_close": 61609.9,
-      "change": -1665.17,
-      "change_percent": -2.7,
-      "high": 62157.84,
-      "low": 59748.54,
+      "price": 59623.36,
+      "prev_close": 59944.73,
+      "change": -321.37,
+      "change_percent": -0.54,
+      "high": 60737.57,
+      "low": 59328.76,
       "volume": 0,
       "status": "success"
     },
     "eu": {
       "symbol": "^STOXX50E",
-      "price": 6201.54,
-      "prev_close": 6221.01,
-      "change": -19.47,
-      "change_percent": -0.31,
-      "high": 0.0,
-      "low": 0.0,
+      "price": 6199.37,
+      "prev_close": 6201.54,
+      "change": -2.17,
+      "change_percent": -0.03,
+      "high": 6199.37,
+      "low": 6179.84,
       "volume": 0,
       "status": "success"
     }
@@ -158,36 +158,36 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 91.5,
+      "price": 92.59,
       "prev_close": 91.63,
-      "change": -0.13,
-      "change_percent": -0.14,
-      "high": 91.78,
+      "change": 0.96,
+      "change_percent": 1.05,
+      "high": 93.46,
       "low": 91.21,
-      "volume": 277,
+      "volume": 4172,
       "status": "success"
     }
   },
   "macro_indicators": {
     "usdtwd": {
       "symbol": "USDTWD=X",
-      "price": 33.04,
-      "prev_close": 32.92,
-      "change": 0.12,
-      "change_percent": 0.36,
-      "high": 33.04,
-      "low": 33.02,
+      "price": 32.96,
+      "prev_close": 33.04,
+      "change": -0.08,
+      "change_percent": -0.24,
+      "high": 33.08,
+      "low": 32.92,
       "volume": 0,
       "status": "success"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "price": 104.98,
+      "price": 104.7,
       "prev_close": 104.9,
-      "change": 0.08,
-      "change_percent": 0.08,
-      "high": 105.0,
-      "low": 104.95,
+      "change": -0.2,
+      "change_percent": -0.19,
+      "high": 105.06,
+      "low": 104.67,
       "volume": 0,
       "status": "success"
     }
@@ -195,204 +195,169 @@
   "bulk_stocks": {
     "2606": {
       "symbol": "2606.TW",
-      "price": 69.1,
-      "prev_close": 70.1,
-      "change": -1.0,
-      "change_percent": -1.43,
-      "high": 70.6,
-      "low": 69.1,
-      "volume": 1060628,
+      "price": 67.4,
+      "prev_close": 69.1,
+      "change": -1.7,
+      "change_percent": -2.46,
+      "high": 69.4,
+      "low": 67.4,
+      "volume": 1281496,
       "status": "success"
     },
     "2637": {
       "symbol": "2637.TW",
-      "price": 92.2,
-      "prev_close": 92.8,
-      "change": -0.6,
-      "change_percent": -0.65,
-      "high": 94.5,
-      "low": 92.2,
-      "volume": 1817897,
+      "price": 90.8,
+      "prev_close": 92.2,
+      "change": -1.4,
+      "change_percent": -1.52,
+      "high": 93.7,
+      "low": 90.8,
+      "volume": 1158636,
       "status": "success"
     },
     "2605": {
       "symbol": "2605.TW",
-      "price": 31.55,
-      "prev_close": 31.75,
-      "change": -0.2,
-      "change_percent": -0.63,
-      "high": 32.15,
-      "low": 31.55,
-      "volume": 1714099,
+      "price": 30.5,
+      "prev_close": 31.55,
+      "change": -1.05,
+      "change_percent": -3.33,
+      "high": 31.6,
+      "low": 30.5,
+      "volume": 1960135,
       "status": "success"
     }
   },
   "fundamentals": {
     "2330": {
-      "date": "1151204",
-      "pe": 23.0,
-      "yield": 0.97,
-      "pb": 8.38
+      "date": "1151207",
+      "pe": 21.78,
+      "yield": 1.03,
+      "pb": 7.93
     },
     "2603": {
-      "date": "1151204",
-      "pe": 7.26,
-      "yield": 6.0,
-      "pb": 0.95
+      "date": "1151207",
+      "pe": 7.08,
+      "yield": 6.15,
+      "pb": 0.92
     },
     "2609": {
-      "date": "1151204",
-      "pe": 7.19,
-      "yield": 3.47,
-      "pb": 0.58
+      "date": "1151207",
+      "pe": 7.07,
+      "yield": 3.53,
+      "pb": 0.57
     },
     "2615": {
-      "date": "1151204",
-      "pe": 5.72,
-      "yield": 2.88,
-      "pb": 0.94
+      "date": "1151207",
+      "pe": 5.53,
+      "yield": 2.99,
+      "pb": 0.91
     }
   },
   "institutional": {
-    "2603": {
-      "date": "20261204",
-      "foreign_lots": 1764.8,
-      "trust_lots": 211.0,
-      "dealer_lots": -168.8,
-      "total_lots": 1806.9
-    },
     "2609": {
-      "date": "20261204",
-      "foreign_lots": 1167.5,
-      "trust_lots": -35.0,
-      "dealer_lots": -88.8,
-      "total_lots": 1043.7
+      "date": "20261207",
+      "foreign_lots": 1624.6,
+      "trust_lots": -25.0,
+      "dealer_lots": -193.8,
+      "total_lots": 1405.8
+    },
+    "2603": {
+      "date": "20261207",
+      "foreign_lots": -775.6,
+      "trust_lots": 333.0,
+      "dealer_lots": 290.6,
+      "total_lots": -152.0
     },
     "2615": {
-      "date": "20261204",
-      "foreign_lots": 365.3,
+      "date": "20261207",
+      "foreign_lots": -484.8,
       "trust_lots": 0.0,
-      "dealer_lots": -233.1,
-      "total_lots": 132.2
+      "dealer_lots": -135.9,
+      "total_lots": -620.6
     },
     "2330": {
-      "date": "20261204",
-      "foreign_lots": -6848.0,
-      "trust_lots": -336.6,
-      "dealer_lots": -634.3,
-      "total_lots": -7818.9
+      "date": "20261207",
+      "foreign_lots": -3972.1,
+      "trust_lots": -3044.0,
+      "dealer_lots": 910.8,
+      "total_lots": -6105.3
     },
     "0050": {
-      "date": "20261204",
-      "foreign_lots": -14956.5,
-      "trust_lots": 200.0,
-      "dealer_lots": -9870.1,
-      "total_lots": -24626.6
+      "date": "20261207",
+      "foreign_lots": -56982.4,
+      "trust_lots": 3100.0,
+      "dealer_lots": -35975.3,
+      "total_lots": -89857.7
     }
   },
   "institutional_3d": {
     "0050": {
-      "foreign_lots_3d": 64278.0,
-      "trust_lots_3d": 20466.0,
-      "dealer_lots_3d": 18944.6,
-      "total_lots_3d": 103688.5,
+      "foreign_lots_3d": -35347.6,
+      "trust_lots_3d": 17949.0,
+      "dealer_lots_3d": -29305.1,
+      "total_lots_3d": -46703.8,
       "dates": [
-        "20261130",
         "20261201",
         "20261202",
         "20261203",
-        "20261204"
-      ]
-    },
-    "2330": {
-      "foreign_lots_3d": 1183.0,
-      "trust_lots_3d": -326.7,
-      "dealer_lots_3d": -645.8,
-      "total_lots_3d": 210.3,
-      "dates": [
-        "20261130",
-        "20261201",
-        "20261202",
-        "20261203",
-        "20261204"
-      ]
-    },
-    "2603": {
-      "foreign_lots_3d": 62815.6,
-      "trust_lots_3d": -52226.0,
-      "dealer_lots_3d": 1278.2,
-      "total_lots_3d": 11867.6,
-      "dates": [
-        "20261130",
-        "20261201",
-        "20261202",
-        "20261203",
-        "20261204"
-      ]
-    },
-    "2609": {
-      "foreign_lots_3d": 1258.3,
-      "trust_lots_3d": 8009.0,
-      "dealer_lots_3d": 114.5,
-      "total_lots_3d": 9381.9,
-      "dates": [
-        "20261130",
-        "20261201",
-        "20261202",
-        "20261203",
-        "20261204"
+        "20261204",
+        "20261207"
       ]
     },
     "2615": {
-      "foreign_lots_3d": -24674.5,
-      "trust_lots_3d": -1877.3,
-      "dealer_lots_3d": 603.1,
-      "total_lots_3d": -25948.5,
+      "foreign_lots_3d": -11754.2,
+      "trust_lots_3d": -1727.1,
+      "dealer_lots_3d": 137.6,
+      "total_lots_3d": -13343.4,
       "dates": [
-        "20261130",
         "20261201",
         "20261202",
         "20261203",
-        "20261204"
+        "20261204",
+        "20261207"
+      ]
+    },
+    "2609": {
+      "foreign_lots_3d": 3133.2,
+      "trust_lots_3d": 8012.0,
+      "dealer_lots_3d": -54.7,
+      "total_lots_3d": 11090.6,
+      "dates": [
+        "20261201",
+        "20261202",
+        "20261203",
+        "20261204",
+        "20261207"
+      ]
+    },
+    "2603": {
+      "foreign_lots_3d": 41129.1,
+      "trust_lots_3d": -31573.0,
+      "dealer_lots_3d": 1408.0,
+      "total_lots_3d": 10963.9,
+      "dates": [
+        "20261201",
+        "20261202",
+        "20261203",
+        "20261204",
+        "20261207"
+      ]
+    },
+    "2330": {
+      "foreign_lots_3d": -6452.9,
+      "trust_lots_3d": -4663.4,
+      "dealer_lots_3d": 119.7,
+      "total_lots_3d": -10996.7,
+      "dates": [
+        "20261201",
+        "20261202",
+        "20261203",
+        "20261204",
+        "20261207"
       ]
     }
   },
   "institutional_daily": [
-    {
-      "date": "20261130",
-      "data": {
-        "0050": {
-          "foreign_lots": 42643.2,
-          "trust_lots": 5617.0,
-          "dealer_lots": 12274.4,
-          "total_lots": 60534.6
-        },
-        "2330": {
-          "foreign_lots": 3663.8,
-          "trust_lots": 1292.7,
-          "dealer_lots": 145.3,
-          "total_lots": 5101.7
-        },
-        "2603": {
-          "foreign_lots": 20910.9,
-          "trust_lots": -20320.0,
-          "dealer_lots": 160.8,
-          "total_lots": 751.7
-        },
-        "2609": {
-          "foreign_lots": -250.3,
-          "trust_lots": -28.0,
-          "dealer_lots": -24.6,
-          "total_lots": -302.9
-        },
-        "2615": {
-          "foreign_lots": -13405.1,
-          "trust_lots": -150.2,
-          "dealer_lots": 329.6,
-          "total_lots": -13225.7
-        }
-      }
-    },
     {
       "date": "20261201",
       "data": {
@@ -532,28 +497,45 @@
           "total_lots": -24626.6
         }
       }
+    },
+    {
+      "date": "20261207",
+      "data": {
+        "2609": {
+          "foreign_lots": 1624.6,
+          "trust_lots": -25.0,
+          "dealer_lots": -193.8,
+          "total_lots": 1405.8
+        },
+        "2603": {
+          "foreign_lots": -775.6,
+          "trust_lots": 333.0,
+          "dealer_lots": 290.6,
+          "total_lots": -152.0
+        },
+        "2615": {
+          "foreign_lots": -484.8,
+          "trust_lots": 0.0,
+          "dealer_lots": -135.9,
+          "total_lots": -620.6
+        },
+        "2330": {
+          "foreign_lots": -3972.1,
+          "trust_lots": -3044.0,
+          "dealer_lots": 910.8,
+          "total_lots": -6105.3
+        },
+        "0050": {
+          "foreign_lots": -56982.4,
+          "trust_lots": 3100.0,
+          "dealer_lots": -35975.3,
+          "total_lots": -89857.7
+        }
+      }
     }
   ],
   "tech_charts": {
     "2603": [
-      {
-        "date": "2026-09-08",
-        "open": 233.0,
-        "high": 233.0,
-        "low": 228.5,
-        "close": 229.0,
-        "volume": 6169037,
-        "ma5": 233.7,
-        "ma20": 234.4,
-        "ma60": 210.61,
-        "bb_upper": 254.21,
-        "bb_lower": 214.59,
-        "k": 31.88,
-        "d": 36.71,
-        "macd_dif": 5.09,
-        "macd_dem": 7.02,
-        "macd_osc": -1.93
-      },
       {
         "date": "2026-09-09",
         "open": 229.0,
@@ -568,9 +550,9 @@
         "bb_lower": 217.79,
         "k": 39.2,
         "d": 37.54,
-        "macd_dif": 4.75,
-        "macd_dem": 6.57,
-        "macd_osc": -1.82
+        "macd_dif": 4.82,
+        "macd_dem": 6.67,
+        "macd_osc": -1.85
       },
       {
         "date": "2026-09-10",
@@ -586,9 +568,9 @@
         "bb_lower": 220.93,
         "k": 36.39,
         "d": 37.16,
-        "macd_dif": 4.19,
-        "macd_dem": 6.09,
-        "macd_osc": -1.9
+        "macd_dif": 4.25,
+        "macd_dem": 6.19,
+        "macd_osc": -1.94
       },
       {
         "date": "2026-09-11",
@@ -604,9 +586,9 @@
         "bb_lower": 223.85,
         "k": 43.49,
         "d": 39.27,
-        "macd_dif": 3.98,
-        "macd_dem": 5.67,
-        "macd_osc": -1.69
+        "macd_dif": 4.04,
+        "macd_dem": 5.76,
+        "macd_osc": -1.72
       },
       {
         "date": "2026-09-14",
@@ -622,9 +604,9 @@
         "bb_lower": 224.36,
         "k": 54.63,
         "d": 44.39,
-        "macd_dif": 3.97,
-        "macd_dem": 5.33,
-        "macd_osc": -1.36
+        "macd_dif": 4.03,
+        "macd_dem": 5.41,
+        "macd_osc": -1.38
       },
       {
         "date": "2026-09-15",
@@ -640,9 +622,9 @@
         "bb_lower": 224.04,
         "k": 53.75,
         "d": 47.51,
-        "macd_dif": 3.64,
-        "macd_dem": 4.99,
-        "macd_osc": -1.35
+        "macd_dif": 3.69,
+        "macd_dem": 5.07,
+        "macd_osc": -1.38
       },
       {
         "date": "2026-09-16",
@@ -658,9 +640,9 @@
         "bb_lower": 224.03,
         "k": 64.4,
         "d": 53.14,
-        "macd_dif": 3.78,
-        "macd_dem": 4.75,
-        "macd_osc": -0.97
+        "macd_dif": 3.83,
+        "macd_dem": 4.82,
+        "macd_osc": -0.99
       },
       {
         "date": "2026-09-17",
@@ -676,9 +658,9 @@
         "bb_lower": 224.27,
         "k": 76.27,
         "d": 60.85,
-        "macd_dif": 4.12,
-        "macd_dem": 4.62,
-        "macd_osc": -0.5
+        "macd_dif": 4.17,
+        "macd_dem": 4.69,
+        "macd_osc": -0.52
       },
       {
         "date": "2026-09-18",
@@ -694,9 +676,9 @@
         "bb_lower": 225.54,
         "k": 75.17,
         "d": 65.62,
-        "macd_dif": 4.18,
-        "macd_dem": 4.53,
-        "macd_osc": -0.35
+        "macd_dif": 4.23,
+        "macd_dem": 4.6,
+        "macd_osc": -0.37
       },
       {
         "date": "2026-09-21",
@@ -712,9 +694,9 @@
         "bb_lower": 226.91,
         "k": 77.14,
         "d": 69.46,
-        "macd_dif": 4.3,
-        "macd_dem": 4.48,
-        "macd_osc": -0.18
+        "macd_dif": 4.34,
+        "macd_dem": 4.55,
+        "macd_osc": -0.21
       },
       {
         "date": "2026-09-22",
@@ -730,9 +712,9 @@
         "bb_lower": 227.44,
         "k": 79.05,
         "d": 72.66,
-        "macd_dif": 4.39,
-        "macd_dem": 4.46,
-        "macd_osc": -0.07
+        "macd_dif": 4.43,
+        "macd_dem": 4.53,
+        "macd_osc": -0.1
       },
       {
         "date": "2026-09-23",
@@ -748,9 +730,9 @@
         "bb_lower": 227.72,
         "k": 81.13,
         "d": 75.48,
-        "macd_dif": 4.45,
-        "macd_dem": 4.46,
-        "macd_osc": -0.01
+        "macd_dif": 4.48,
+        "macd_dem": 4.52,
+        "macd_osc": -0.04
       },
       {
         "date": "2026-09-24",
@@ -766,9 +748,9 @@
         "bb_lower": 227.92,
         "k": 81.86,
         "d": 77.61,
-        "macd_dif": 4.44,
-        "macd_dem": 4.46,
-        "macd_osc": -0.02
+        "macd_dif": 4.47,
+        "macd_dem": 4.51,
+        "macd_osc": -0.04
       },
       {
         "date": "2026-09-29",
@@ -784,9 +766,9 @@
         "bb_lower": 228.57,
         "k": 70.05,
         "d": 75.09,
-        "macd_dif": 3.99,
-        "macd_dem": 4.37,
-        "macd_osc": -0.38
+        "macd_dif": 4.02,
+        "macd_dem": 4.41,
+        "macd_osc": -0.39
       },
       {
         "date": "2026-09-30",
@@ -802,9 +784,9 @@
         "bb_lower": 228.96,
         "k": 64.03,
         "d": 71.4,
-        "macd_dif": 3.71,
-        "macd_dem": 4.24,
-        "macd_osc": -0.53
+        "macd_dif": 3.73,
+        "macd_dem": 4.27,
+        "macd_osc": -0.54
       },
       {
         "date": "2026-10-01",
@@ -820,8 +802,8 @@
         "bb_lower": 228.96,
         "k": 51.02,
         "d": 64.61,
-        "macd_dif": 3.32,
-        "macd_dem": 4.06,
+        "macd_dif": 3.35,
+        "macd_dem": 4.09,
         "macd_osc": -0.74
       },
       {
@@ -838,9 +820,9 @@
         "bb_lower": 229.27,
         "k": 49.01,
         "d": 59.41,
-        "macd_dif": 3.15,
-        "macd_dem": 3.88,
-        "macd_osc": -0.73
+        "macd_dif": 3.17,
+        "macd_dem": 3.91,
+        "macd_osc": -0.74
       },
       {
         "date": "2026-10-05",
@@ -856,9 +838,9 @@
         "bb_lower": 228.96,
         "k": 34.34,
         "d": 51.05,
-        "macd_dif": 2.53,
-        "macd_dem": 3.61,
-        "macd_osc": -1.08
+        "macd_dif": 2.55,
+        "macd_dem": 3.64,
+        "macd_osc": -1.09
       },
       {
         "date": "2026-10-06",
@@ -874,9 +856,9 @@
         "bb_lower": 229.37,
         "k": 34.49,
         "d": 45.53,
-        "macd_dif": 2.18,
-        "macd_dem": 3.32,
-        "macd_osc": -1.14
+        "macd_dif": 2.2,
+        "macd_dem": 3.35,
+        "macd_osc": -1.15
       },
       {
         "date": "2026-10-07",
@@ -892,9 +874,9 @@
         "bb_lower": 229.28,
         "k": 25.66,
         "d": 38.91,
-        "macd_dif": 1.56,
-        "macd_dem": 2.97,
-        "macd_osc": -1.41
+        "macd_dif": 1.58,
+        "macd_dem": 3.0,
+        "macd_osc": -1.42
       },
       {
         "date": "2026-10-08",
@@ -910,9 +892,9 @@
         "bb_lower": 230.06,
         "k": 20.95,
         "d": 32.92,
-        "macd_dif": 1.06,
-        "macd_dem": 2.59,
-        "macd_osc": -1.53
+        "macd_dif": 1.08,
+        "macd_dem": 2.62,
+        "macd_osc": -1.54
       },
       {
         "date": "2026-10-12",
@@ -928,9 +910,9 @@
         "bb_lower": 228.08,
         "k": 47.3,
         "d": 37.71,
-        "macd_dif": 2.49,
-        "macd_dem": 2.57,
-        "macd_osc": -0.08
+        "macd_dif": 2.51,
+        "macd_dem": 2.6,
+        "macd_osc": -0.09
       },
       {
         "date": "2026-10-13",
@@ -946,9 +928,9 @@
         "bb_lower": 225.64,
         "k": 64.87,
         "d": 46.76,
-        "macd_dif": 4.26,
-        "macd_dem": 2.91,
-        "macd_osc": 1.35
+        "macd_dif": 4.27,
+        "macd_dem": 2.93,
+        "macd_osc": 1.34
       },
       {
         "date": "2026-10-14",
@@ -964,9 +946,9 @@
         "bb_lower": 224.37,
         "k": 72.47,
         "d": 55.33,
-        "macd_dif": 5.52,
-        "macd_dem": 3.43,
-        "macd_osc": 2.09
+        "macd_dif": 5.53,
+        "macd_dem": 3.45,
+        "macd_osc": 2.08
       },
       {
         "date": "2026-10-15",
@@ -982,8 +964,8 @@
         "bb_lower": 224.34,
         "k": 72.06,
         "d": 60.91,
-        "macd_dif": 5.96,
-        "macd_dem": 3.94,
+        "macd_dif": 5.97,
+        "macd_dem": 3.95,
         "macd_osc": 2.02
       },
       {
@@ -1000,8 +982,8 @@
         "bb_lower": 224.02,
         "k": 77.15,
         "d": 66.32,
-        "macd_dif": 6.92,
-        "macd_dem": 4.54,
+        "macd_dif": 6.93,
+        "macd_dem": 4.55,
         "macd_osc": 2.38
       },
       {
@@ -1018,8 +1000,8 @@
         "bb_lower": 223.97,
         "k": 77.59,
         "d": 70.08,
-        "macd_dif": 7.31,
-        "macd_dem": 5.09,
+        "macd_dif": 7.32,
+        "macd_dem": 5.1,
         "macd_osc": 2.22
       },
       {
@@ -1036,8 +1018,8 @@
         "bb_lower": 224.05,
         "k": 75.78,
         "d": 71.98,
-        "macd_dif": 7.34,
-        "macd_dem": 5.54,
+        "macd_dif": 7.35,
+        "macd_dem": 5.55,
         "macd_osc": 1.8
       },
       {
@@ -1054,8 +1036,8 @@
         "bb_lower": 224.58,
         "k": 72.88,
         "d": 72.28,
-        "macd_dif": 7.11,
-        "macd_dem": 5.85,
+        "macd_dif": 7.12,
+        "macd_dem": 5.86,
         "macd_osc": 1.26
       },
       {
@@ -1073,8 +1055,8 @@
         "k": 69.85,
         "d": 71.47,
         "macd_dif": 7.06,
-        "macd_dem": 6.09,
-        "macd_osc": 0.97
+        "macd_dem": 6.1,
+        "macd_osc": 0.96
       },
       {
         "date": "2026-10-23",
@@ -1090,8 +1072,8 @@
         "bb_lower": 225.46,
         "k": 64.34,
         "d": 69.09,
-        "macd_dif": 6.93,
-        "macd_dem": 6.26,
+        "macd_dif": 6.94,
+        "macd_dem": 6.27,
         "macd_osc": 0.67
       },
       {
@@ -1108,8 +1090,8 @@
         "bb_lower": 225.96,
         "k": 58.04,
         "d": 65.41,
-        "macd_dif": 6.87,
-        "macd_dem": 6.38,
+        "macd_dif": 6.88,
+        "macd_dem": 6.39,
         "macd_osc": 0.49
       },
       {
@@ -1126,8 +1108,8 @@
         "bb_lower": 226.55,
         "k": 56.88,
         "d": 62.57,
-        "macd_dif": 6.87,
-        "macd_dem": 6.48,
+        "macd_dif": 6.88,
+        "macd_dem": 6.49,
         "macd_osc": 0.39
       },
       {
@@ -1144,8 +1126,8 @@
         "bb_lower": 228.09,
         "k": 52.06,
         "d": 59.07,
-        "macd_dif": 6.63,
-        "macd_dem": 6.51,
+        "macd_dif": 6.64,
+        "macd_dem": 6.52,
         "macd_osc": 0.12
       },
       {
@@ -1162,8 +1144,8 @@
         "bb_lower": 229.02,
         "k": 68.04,
         "d": 62.06,
-        "macd_dif": 7.2,
-        "macd_dem": 6.65,
+        "macd_dif": 7.21,
+        "macd_dem": 6.66,
         "macd_osc": 0.55
       },
       {
@@ -1181,8 +1163,8 @@
         "k": 78.69,
         "d": 67.6,
         "macd_dif": 7.81,
-        "macd_dem": 6.88,
-        "macd_osc": 0.93
+        "macd_dem": 6.89,
+        "macd_osc": 0.92
       },
       {
         "date": "2026-11-03",
@@ -1216,8 +1198,8 @@
         "bb_lower": 235.86,
         "k": 71.29,
         "d": 69.98,
-        "macd_dif": 7.39,
-        "macd_dem": 7.09,
+        "macd_dif": 7.4,
+        "macd_dem": 7.1,
         "macd_osc": 0.3
       },
       {
@@ -1234,8 +1216,8 @@
         "bb_lower": 239.36,
         "k": 55.66,
         "d": 65.21,
-        "macd_dif": 6.46,
-        "macd_dem": 6.96,
+        "macd_dif": 6.47,
+        "macd_dem": 6.97,
         "macd_osc": -0.5
       },
       {
@@ -1252,8 +1234,8 @@
         "bb_lower": 243.12,
         "k": 45.88,
         "d": 58.77,
-        "macd_dif": 4.66,
-        "macd_dem": 6.5,
+        "macd_dif": 4.67,
+        "macd_dem": 6.51,
         "macd_osc": -1.84
       },
       {
@@ -1271,8 +1253,8 @@
         "k": 38.48,
         "d": 52.01,
         "macd_dif": 3.12,
-        "macd_dem": 5.82,
-        "macd_osc": -2.7
+        "macd_dem": 5.83,
+        "macd_osc": -2.71
       },
       {
         "date": "2026-11-10",
@@ -1288,8 +1270,8 @@
         "bb_lower": 247.43,
         "k": 42.32,
         "d": 48.78,
-        "macd_dif": 2.67,
-        "macd_dem": 5.19,
+        "macd_dif": 2.68,
+        "macd_dem": 5.2,
         "macd_osc": -2.52
       },
       {
@@ -1306,8 +1288,8 @@
         "bb_lower": 247.09,
         "k": 46.63,
         "d": 48.06,
-        "macd_dif": 2.45,
-        "macd_dem": 4.64,
+        "macd_dif": 2.46,
+        "macd_dem": 4.65,
         "macd_osc": -2.19
       },
       {
@@ -1324,8 +1306,8 @@
         "bb_lower": 245.99,
         "k": 44.24,
         "d": 46.79,
-        "macd_dif": 1.77,
-        "macd_dem": 4.07,
+        "macd_dif": 1.78,
+        "macd_dem": 4.08,
         "macd_osc": -2.3
       },
       {
@@ -1450,8 +1432,8 @@
         "bb_lower": 235.01,
         "k": 27.13,
         "d": 39.98,
-        "macd_dif": -2.64,
-        "macd_dem": 0.62,
+        "macd_dif": -2.63,
+        "macd_dem": 0.63,
         "macd_osc": -3.26
       },
       {
@@ -1469,8 +1451,8 @@
         "k": 44.56,
         "d": 41.51,
         "macd_dif": -1.82,
-        "macd_dem": 0.13,
-        "macd_osc": -1.95
+        "macd_dem": 0.14,
+        "macd_osc": -1.96
       },
       {
         "date": "2026-11-25",
@@ -1487,8 +1469,8 @@
         "k": 51.77,
         "d": 44.93,
         "macd_dif": -1.53,
-        "macd_dem": -0.2,
-        "macd_osc": -1.33
+        "macd_dem": -0.19,
+        "macd_osc": -1.34
       },
       {
         "date": "2026-11-26",
@@ -1505,8 +1487,8 @@
         "k": 58.04,
         "d": 49.3,
         "macd_dif": -1.16,
-        "macd_dem": -0.39,
-        "macd_osc": -0.77
+        "macd_dem": -0.38,
+        "macd_osc": -0.78
       },
       {
         "date": "2026-11-27",
@@ -1523,8 +1505,8 @@
         "k": 57.89,
         "d": 52.16,
         "macd_dif": -1.25,
-        "macd_dem": -0.56,
-        "macd_osc": -0.69
+        "macd_dem": -0.55,
+        "macd_osc": -0.7
       },
       {
         "date": "2026-11-30",
@@ -1540,8 +1522,8 @@
         "bb_lower": 235.95,
         "k": 64.94,
         "d": 56.42,
-        "macd_dif": -0.88,
-        "macd_dem": -0.62,
+        "macd_dif": -0.87,
+        "macd_dem": -0.61,
         "macd_osc": -0.26
       },
       {
@@ -1559,8 +1541,8 @@
         "k": 70.41,
         "d": 61.08,
         "macd_dif": -0.61,
-        "macd_dem": -0.62,
-        "macd_osc": 0.01
+        "macd_dem": -0.61,
+        "macd_osc": 0.0
       },
       {
         "date": "2026-12-02",
@@ -1577,8 +1559,8 @@
         "k": 77.35,
         "d": 66.5,
         "macd_dif": -0.23,
-        "macd_dem": -0.54,
-        "macd_osc": 0.31
+        "macd_dem": -0.53,
+        "macd_osc": 0.3
       },
       {
         "date": "2026-12-03",
@@ -1615,27 +1597,27 @@
         "macd_dif": 1.96,
         "macd_dem": 0.23,
         "macd_osc": 1.73
+      },
+      {
+        "date": "2026-12-07",
+        "open": 266.5,
+        "high": 266.5,
+        "low": 258.5,
+        "close": 260.0,
+        "volume": 7658660,
+        "ma5": 261.2,
+        "ma20": 254.03,
+        "ma60": 250.93,
+        "bb_upper": 270.78,
+        "bb_lower": 237.27,
+        "k": 76.04,
+        "d": 76.41,
+        "macd_dif": 2.07,
+        "macd_dem": 0.6,
+        "macd_osc": 1.47
       }
     ],
     "2609": [
-      {
-        "date": "2026-09-08",
-        "open": 58.2,
-        "high": 58.2,
-        "low": 57.1,
-        "close": 57.3,
-        "volume": 15409091,
-        "ma5": 57.78,
-        "ma20": 57.73,
-        "ma60": 53.21,
-        "bb_upper": 64.94,
-        "bb_lower": 50.53,
-        "k": 26.75,
-        "d": 28.29,
-        "macd_dif": 1.31,
-        "macd_dem": 1.72,
-        "macd_osc": -0.41
-      },
       {
         "date": "2026-09-09",
         "open": 57.1,
@@ -1650,8 +1632,8 @@
         "bb_lower": 51.42,
         "k": 36.98,
         "d": 31.19,
-        "macd_dif": 1.27,
-        "macd_dem": 1.63,
+        "macd_dif": 1.28,
+        "macd_dem": 1.64,
         "macd_osc": -0.36
       },
       {
@@ -1668,8 +1650,8 @@
         "bb_lower": 52.5,
         "k": 38.15,
         "d": 33.51,
-        "macd_dif": 1.17,
-        "macd_dem": 1.54,
+        "macd_dif": 1.18,
+        "macd_dem": 1.55,
         "macd_osc": -0.37
       },
       {
@@ -1686,8 +1668,8 @@
         "bb_lower": 53.77,
         "k": 48.45,
         "d": 38.49,
-        "macd_dif": 1.2,
-        "macd_dem": 1.47,
+        "macd_dif": 1.21,
+        "macd_dem": 1.48,
         "macd_osc": -0.27
       },
       {
@@ -1704,8 +1686,8 @@
         "bb_lower": 54.36,
         "k": 54.52,
         "d": 43.83,
-        "macd_dif": 1.2,
-        "macd_dem": 1.42,
+        "macd_dif": 1.21,
+        "macd_dem": 1.43,
         "macd_osc": -0.22
       },
       {
@@ -1740,9 +1722,9 @@
         "bb_lower": 54.71,
         "k": 62.64,
         "d": 52.49,
-        "macd_dif": 1.2,
+        "macd_dif": 1.21,
         "macd_dem": 1.34,
-        "macd_osc": -0.14
+        "macd_osc": -0.13
       },
       {
         "date": "2026-09-17",
@@ -1794,9 +1776,9 @@
         "bb_lower": 55.44,
         "k": 71.76,
         "d": 66.77,
-        "macd_dif": 1.44,
+        "macd_dif": 1.45,
         "macd_dem": 1.38,
-        "macd_osc": 0.06
+        "macd_osc": 0.07
       },
       {
         "date": "2026-09-22",
@@ -1812,9 +1794,9 @@
         "bb_lower": 55.86,
         "k": 67.72,
         "d": 67.09,
-        "macd_dif": 1.42,
+        "macd_dif": 1.43,
         "macd_dem": 1.39,
-        "macd_osc": 0.03
+        "macd_osc": 0.04
       },
       {
         "date": "2026-09-23",
@@ -1848,9 +1830,9 @@
         "bb_lower": 56.11,
         "k": 48.42,
         "d": 59.09,
-        "macd_dif": 1.19,
+        "macd_dif": 1.2,
         "macd_dem": 1.34,
-        "macd_osc": -0.15
+        "macd_osc": -0.14
       },
       {
         "date": "2026-09-29",
@@ -1992,9 +1974,9 @@
         "bb_lower": 57.59,
         "k": 42.82,
         "d": 34.17,
-        "macd_dif": 0.48,
+        "macd_dif": 0.49,
         "macd_dem": 0.73,
-        "macd_osc": -0.25
+        "macd_osc": -0.24
       },
       {
         "date": "2026-10-12",
@@ -2028,9 +2010,9 @@
         "bb_lower": 57.01,
         "k": 68.32,
         "d": 50.29,
-        "macd_dif": 1.08,
+        "macd_dif": 1.09,
         "macd_dem": 0.81,
-        "macd_osc": 0.27
+        "macd_osc": 0.28
       },
       {
         "date": "2026-10-14",
@@ -2697,27 +2679,27 @@
         "macd_dif": -0.88,
         "macd_dem": -1.1,
         "macd_osc": 0.22
+      },
+      {
+        "date": "2026-12-07",
+        "open": 57.8,
+        "high": 57.8,
+        "low": 56.1,
+        "close": 56.7,
+        "volume": 7822304,
+        "ma5": 57.28,
+        "ma20": 57.35,
+        "ma60": 59.76,
+        "bb_upper": 61.27,
+        "bb_lower": 53.42,
+        "k": 65.46,
+        "d": 60.89,
+        "macd_dif": -0.84,
+        "macd_dem": -1.05,
+        "macd_osc": 0.21
       }
     ],
     "2615": [
-      {
-        "date": "2026-09-08",
-        "open": 114.5,
-        "high": 115.0,
-        "low": 111.0,
-        "close": 112.0,
-        "volume": 11270786,
-        "ma5": 113.8,
-        "ma20": 110.14,
-        "ma60": 91.36,
-        "bb_upper": 132.12,
-        "bb_lower": 88.16,
-        "k": 31.25,
-        "d": 34.65,
-        "macd_dif": 6.27,
-        "macd_dem": 7.29,
-        "macd_osc": -1.02
-      },
       {
         "date": "2026-09-09",
         "open": 113.0,
@@ -2732,9 +2714,9 @@
         "bb_lower": 92.2,
         "k": 45.83,
         "d": 38.38,
-        "macd_dif": 6.08,
+        "macd_dif": 6.07,
         "macd_dem": 7.05,
-        "macd_osc": -0.97
+        "macd_osc": -0.98
       },
       {
         "date": "2026-09-10",
@@ -2750,9 +2732,9 @@
         "bb_lower": 96.78,
         "k": 41.66,
         "d": 39.47,
-        "macd_dif": 5.42,
+        "macd_dif": 5.41,
         "macd_dem": 6.72,
-        "macd_osc": -1.3
+        "macd_osc": -1.31
       },
       {
         "date": "2026-09-11",
@@ -2768,9 +2750,9 @@
         "bb_lower": 101.47,
         "k": 43.05,
         "d": 40.66,
-        "macd_dif": 4.96,
+        "macd_dif": 4.95,
         "macd_dem": 6.37,
-        "macd_osc": -1.41
+        "macd_osc": -1.42
       },
       {
         "date": "2026-09-14",
@@ -2786,9 +2768,9 @@
         "bb_lower": 103.98,
         "k": 46.76,
         "d": 42.69,
-        "macd_dif": 4.62,
+        "macd_dif": 4.61,
         "macd_dem": 6.02,
-        "macd_osc": -1.4
+        "macd_osc": -1.41
       },
       {
         "date": "2026-09-15",
@@ -2876,9 +2858,9 @@
         "bb_lower": 107.62,
         "k": 66.21,
         "d": 62.06,
-        "macd_dif": 4.4,
+        "macd_dif": 4.39,
         "macd_dem": 4.91,
-        "macd_osc": -0.51
+        "macd_osc": -0.52
       },
       {
         "date": "2026-09-22",
@@ -2984,9 +2966,9 @@
         "bb_lower": 108.99,
         "k": 21.99,
         "d": 34.1,
-        "macd_dif": 2.23,
+        "macd_dif": 2.22,
         "macd_dem": 3.44,
-        "macd_osc": -1.21
+        "macd_osc": -1.22
       },
       {
         "date": "2026-10-02",
@@ -3236,9 +3218,9 @@
         "bb_lower": 107.65,
         "k": 40.47,
         "d": 45.56,
-        "macd_dif": 2.11,
+        "macd_dif": 2.1,
         "macd_dem": 2.26,
-        "macd_osc": -0.15
+        "macd_osc": -0.16
       },
       {
         "date": "2026-10-23",
@@ -3779,27 +3761,27 @@
         "macd_dif": -2.63,
         "macd_dem": -3.39,
         "macd_osc": 0.76
+      },
+      {
+        "date": "2026-12-07",
+        "open": 105.0,
+        "high": 105.5,
+        "low": 99.9,
+        "close": 100.5,
+        "volume": 16645964,
+        "ma5": 103.4,
+        "ma20": 103.46,
+        "ma60": 111.58,
+        "bb_upper": 113.74,
+        "bb_lower": 93.18,
+        "k": 59.37,
+        "d": 57.95,
+        "macd_dif": -2.63,
+        "macd_dem": -3.24,
+        "macd_osc": 0.61
       }
     ],
     "2330": [
-      {
-        "date": "2026-09-08",
-        "open": 2465.0,
-        "high": 2505.0,
-        "low": 2460.0,
-        "close": 2470.0,
-        "volume": 25823278,
-        "ma5": 2423.0,
-        "ma20": 2407.0,
-        "ma60": 2396.92,
-        "bb_upper": 2463.6,
-        "bb_lower": 2350.4,
-        "k": 72.55,
-        "d": 67.42,
-        "macd_dif": 15.71,
-        "macd_dem": 9.72,
-        "macd_osc": 5.99
-      },
       {
         "date": "2026-09-09",
         "open": 2480.0,
@@ -3814,9 +3796,9 @@
         "bb_lower": 2347.54,
         "k": 71.44,
         "d": 68.76,
-        "macd_dif": 18.17,
-        "macd_dem": 11.41,
-        "macd_osc": 6.76
+        "macd_dif": 18.72,
+        "macd_dem": 12.22,
+        "macd_osc": 6.5
       },
       {
         "date": "2026-09-10",
@@ -3832,9 +3814,9 @@
         "bb_lower": 2346.73,
         "k": 66.86,
         "d": 68.13,
-        "macd_dif": 18.69,
-        "macd_dem": 12.87,
-        "macd_osc": 5.82
+        "macd_dif": 19.2,
+        "macd_dem": 13.62,
+        "macd_osc": 5.58
       },
       {
         "date": "2026-09-11",
@@ -3850,9 +3832,9 @@
         "bb_lower": 2347.87,
         "k": 52.57,
         "d": 62.94,
-        "macd_dif": 15.69,
-        "macd_dem": 13.43,
-        "macd_osc": 2.26
+        "macd_dif": 16.16,
+        "macd_dem": 14.13,
+        "macd_osc": 2.03
       },
       {
         "date": "2026-09-14",
@@ -3868,9 +3850,9 @@
         "bb_lower": 2345.58,
         "k": 35.05,
         "d": 53.64,
-        "macd_dif": 10.77,
-        "macd_dem": 12.9,
-        "macd_osc": -2.13
+        "macd_dif": 11.21,
+        "macd_dem": 13.55,
+        "macd_osc": -2.34
       },
       {
         "date": "2026-09-15",
@@ -3886,9 +3868,9 @@
         "bb_lower": 2346.26,
         "k": 24.7,
         "d": 43.99,
-        "macd_dif": 7.2,
-        "macd_dem": 11.76,
-        "macd_osc": -4.56
+        "macd_dif": 7.6,
+        "macd_dem": 12.36,
+        "macd_osc": -4.76
       },
       {
         "date": "2026-09-16",
@@ -3904,9 +3886,9 @@
         "bb_lower": 2352.23,
         "k": 17.75,
         "d": 35.24,
-        "macd_dif": 3.91,
-        "macd_dem": 10.19,
-        "macd_osc": -6.28
+        "macd_dif": 4.29,
+        "macd_dem": 10.75,
+        "macd_osc": -6.46
       },
       {
         "date": "2026-09-17",
@@ -3922,9 +3904,9 @@
         "bb_lower": 2356.95,
         "k": 24.65,
         "d": 31.71,
-        "macd_dif": 4.88,
-        "macd_dem": 9.13,
-        "macd_osc": -4.25
+        "macd_dif": 5.23,
+        "macd_dem": 9.65,
+        "macd_osc": -4.42
       },
       {
         "date": "2026-09-18",
@@ -3940,9 +3922,9 @@
         "bb_lower": 2356.15,
         "k": 38.23,
         "d": 33.88,
-        "macd_dif": 8.38,
-        "macd_dem": 8.98,
-        "macd_osc": -0.6
+        "macd_dif": 8.7,
+        "macd_dem": 9.46,
+        "macd_osc": -0.76
       },
       {
         "date": "2026-09-21",
@@ -3958,9 +3940,9 @@
         "bb_lower": 2358.64,
         "k": 55.92,
         "d": 41.23,
-        "macd_dif": 12.62,
-        "macd_dem": 9.71,
-        "macd_osc": 2.91
+        "macd_dif": 12.92,
+        "macd_dem": 10.15,
+        "macd_osc": 2.77
       },
       {
         "date": "2026-09-22",
@@ -3976,9 +3958,9 @@
         "bb_lower": 2360.42,
         "k": 58.27,
         "d": 46.91,
-        "macd_dif": 14.21,
-        "macd_dem": 10.61,
-        "macd_osc": 3.6
+        "macd_dif": 14.48,
+        "macd_dem": 11.02,
+        "macd_osc": 3.46
       },
       {
         "date": "2026-09-23",
@@ -3994,9 +3976,9 @@
         "bb_lower": 2357.12,
         "k": 69.71,
         "d": 54.51,
-        "macd_dif": 18.48,
-        "macd_dem": 12.18,
-        "macd_osc": 6.3
+        "macd_dif": 18.73,
+        "macd_dem": 12.56,
+        "macd_osc": 6.17
       },
       {
         "date": "2026-09-24",
@@ -4012,9 +3994,9 @@
         "bb_lower": 2358.3,
         "k": 71.16,
         "d": 60.06,
-        "macd_dif": 19.62,
-        "macd_dem": 13.67,
-        "macd_osc": 5.95
+        "macd_dif": 19.85,
+        "macd_dem": 14.02,
+        "macd_osc": 5.83
       },
       {
         "date": "2026-09-29",
@@ -4030,9 +4012,9 @@
         "bb_lower": 2359.06,
         "k": 72.13,
         "d": 64.08,
-        "macd_dif": 20.29,
-        "macd_dem": 14.99,
-        "macd_osc": 5.3
+        "macd_dif": 20.5,
+        "macd_dem": 15.32,
+        "macd_osc": 5.18
       },
       {
         "date": "2026-09-30",
@@ -4048,9 +4030,9 @@
         "bb_lower": 2361.76,
         "k": 74.01,
         "d": 67.39,
-        "macd_dif": 20.98,
-        "macd_dem": 16.19,
-        "macd_osc": 4.79
+        "macd_dif": 21.18,
+        "macd_dem": 16.49,
+        "macd_osc": 4.69
       },
       {
         "date": "2026-10-01",
@@ -4066,9 +4048,9 @@
         "bb_lower": 2359.28,
         "k": 82.67,
         "d": 72.48,
-        "macd_dif": 23.67,
-        "macd_dem": 17.69,
-        "macd_osc": 5.98
+        "macd_dif": 23.86,
+        "macd_dem": 17.96,
+        "macd_osc": 5.9
       },
       {
         "date": "2026-10-02",
@@ -4084,9 +4066,9 @@
         "bb_lower": 2365.83,
         "k": 82.2,
         "d": 75.72,
-        "macd_dif": 24.72,
-        "macd_dem": 19.1,
-        "macd_osc": 5.62
+        "macd_dif": 24.89,
+        "macd_dem": 19.35,
+        "macd_osc": 5.54
       },
       {
         "date": "2026-10-05",
@@ -4102,9 +4084,9 @@
         "bb_lower": 2362.71,
         "k": 86.9,
         "d": 79.45,
-        "macd_dif": 31.24,
-        "macd_dem": 21.53,
-        "macd_osc": 9.71
+        "macd_dif": 31.4,
+        "macd_dem": 21.76,
+        "macd_osc": 9.64
       },
       {
         "date": "2026-10-06",
@@ -4120,9 +4102,9 @@
         "bb_lower": 2359.11,
         "k": 89.98,
         "d": 82.96,
-        "macd_dif": 36.79,
-        "macd_dem": 24.58,
-        "macd_osc": 12.21
+        "macd_dif": 36.94,
+        "macd_dem": 24.8,
+        "macd_osc": 12.14
       },
       {
         "date": "2026-10-07",
@@ -4138,9 +4120,9 @@
         "bb_lower": 2353.61,
         "k": 91.93,
         "d": 85.95,
-        "macd_dif": 40.72,
-        "macd_dem": 27.81,
-        "macd_osc": 12.91
+        "macd_dif": 40.86,
+        "macd_dem": 28.01,
+        "macd_osc": 12.85
       },
       {
         "date": "2026-10-08",
@@ -4156,9 +4138,9 @@
         "bb_lower": 2352.92,
         "k": 83.51,
         "d": 85.14,
-        "macd_dif": 40.54,
-        "macd_dem": 30.36,
-        "macd_osc": 10.18
+        "macd_dif": 40.67,
+        "macd_dem": 30.54,
+        "macd_osc": 10.13
       },
       {
         "date": "2026-10-12",
@@ -4174,9 +4156,9 @@
         "bb_lower": 2353.78,
         "k": 74.51,
         "d": 81.6,
-        "macd_dif": 39.14,
-        "macd_dem": 32.12,
-        "macd_osc": 7.02
+        "macd_dif": 39.26,
+        "macd_dem": 32.28,
+        "macd_osc": 6.98
       },
       {
         "date": "2026-10-13",
@@ -4192,9 +4174,9 @@
         "bb_lower": 2356.49,
         "k": 52.7,
         "d": 71.97,
-        "macd_dif": 33.61,
-        "macd_dem": 32.42,
-        "macd_osc": 1.19
+        "macd_dif": 33.72,
+        "macd_dem": 32.57,
+        "macd_osc": 1.15
       },
       {
         "date": "2026-10-14",
@@ -4210,9 +4192,9 @@
         "bb_lower": 2364.93,
         "k": 36.72,
         "d": 60.22,
-        "macd_dif": 28.89,
-        "macd_dem": 31.71,
-        "macd_osc": -2.82
+        "macd_dif": 29.0,
+        "macd_dem": 31.86,
+        "macd_osc": -2.86
       },
       {
         "date": "2026-10-15",
@@ -4228,9 +4210,9 @@
         "bb_lower": 2375.88,
         "k": 28.4,
         "d": 49.61,
-        "macd_dif": 20.88,
-        "macd_dem": 29.54,
-        "macd_osc": -8.66
+        "macd_dif": 20.98,
+        "macd_dem": 29.68,
+        "macd_osc": -8.7
       },
       {
         "date": "2026-10-16",
@@ -4246,9 +4228,9 @@
         "bb_lower": 2383.18,
         "k": 18.93,
         "d": 39.38,
-        "macd_dif": 12.77,
-        "macd_dem": 26.19,
-        "macd_osc": -13.42
+        "macd_dif": 12.86,
+        "macd_dem": 26.32,
+        "macd_osc": -13.46
       },
       {
         "date": "2026-10-19",
@@ -4264,9 +4246,9 @@
         "bb_lower": 2392.23,
         "k": 17.62,
         "d": 32.13,
-        "macd_dif": 6.27,
-        "macd_dem": 22.21,
-        "macd_osc": -15.94
+        "macd_dif": 6.35,
+        "macd_dem": 22.33,
+        "macd_osc": -15.98
       },
       {
         "date": "2026-10-20",
@@ -4282,9 +4264,9 @@
         "bb_lower": 2388.2,
         "k": 14.31,
         "d": 26.19,
-        "macd_dif": -0.09,
-        "macd_dem": 17.75,
-        "macd_osc": -17.84
+        "macd_dif": -0.02,
+        "macd_dem": 17.86,
+        "macd_osc": -17.88
       },
       {
         "date": "2026-10-21",
@@ -4300,9 +4282,9 @@
         "bb_lower": 2382.34,
         "k": 14.95,
         "d": 22.44,
-        "macd_dif": -3.88,
-        "macd_dem": 13.42,
-        "macd_osc": -17.3
+        "macd_dif": -3.81,
+        "macd_dem": 13.53,
+        "macd_osc": -17.34
       },
       {
         "date": "2026-10-22",
@@ -4318,9 +4300,9 @@
         "bb_lower": 2368.27,
         "k": 9.97,
         "d": 18.28,
-        "macd_dif": -9.59,
-        "macd_dem": 8.82,
-        "macd_osc": -18.41
+        "macd_dif": -9.53,
+        "macd_dem": 8.92,
+        "macd_osc": -18.45
       },
       {
         "date": "2026-10-23",
@@ -4336,9 +4318,9 @@
         "bb_lower": 2356.96,
         "k": 6.65,
         "d": 14.4,
-        "macd_dif": -13.96,
-        "macd_dem": 4.26,
-        "macd_osc": -18.22
+        "macd_dif": -13.9,
+        "macd_dem": 4.36,
+        "macd_osc": -18.26
       },
       {
         "date": "2026-10-27",
@@ -4354,9 +4336,9 @@
         "bb_lower": 2347.38,
         "k": 8.73,
         "d": 12.51,
-        "macd_dif": -16.03,
-        "macd_dem": 0.2,
-        "macd_osc": -16.23
+        "macd_dif": -15.97,
+        "macd_dem": 0.29,
+        "macd_osc": -16.26
       },
       {
         "date": "2026-10-28",
@@ -4372,9 +4354,9 @@
         "bb_lower": 2342.94,
         "k": 27.25,
         "d": 17.42,
-        "macd_dif": -15.47,
-        "macd_dem": -2.93,
-        "macd_osc": -12.54
+        "macd_dif": -15.42,
+        "macd_dem": -2.85,
+        "macd_osc": -12.57
       },
       {
         "date": "2026-10-29",
@@ -4390,9 +4372,9 @@
         "bb_lower": 2337.45,
         "k": 36.12,
         "d": 23.65,
-        "macd_dif": -15.65,
-        "macd_dem": -5.47,
-        "macd_osc": -10.18
+        "macd_dif": -15.6,
+        "macd_dem": -5.4,
+        "macd_osc": -10.2
       },
       {
         "date": "2026-10-30",
@@ -4408,9 +4390,9 @@
         "bb_lower": 2325.0,
         "k": 28.52,
         "d": 25.27,
-        "macd_dif": -19.21,
-        "macd_dem": -8.22,
-        "macd_osc": -10.99
+        "macd_dif": -19.16,
+        "macd_dem": -8.15,
+        "macd_osc": -11.01
       },
       {
         "date": "2026-11-02",
@@ -4426,9 +4408,9 @@
         "bb_lower": 2305.86,
         "k": 24.35,
         "d": 24.96,
-        "macd_dif": -24.96,
-        "macd_dem": -11.57,
-        "macd_osc": -13.39
+        "macd_dif": -24.92,
+        "macd_dem": -11.5,
+        "macd_osc": -13.42
       },
       {
         "date": "2026-11-03",
@@ -4444,9 +4426,9 @@
         "bb_lower": 2281.6,
         "k": 19.46,
         "d": 23.13,
-        "macd_dif": -31.98,
-        "macd_dem": -15.65,
-        "macd_osc": -16.33
+        "macd_dif": -31.95,
+        "macd_dem": -15.59,
+        "macd_osc": -16.36
       },
       {
         "date": "2026-11-04",
@@ -4462,9 +4444,9 @@
         "bb_lower": 2258.05,
         "k": 17.14,
         "d": 21.13,
-        "macd_dif": -39.91,
-        "macd_dem": -20.5,
-        "macd_osc": -19.41
+        "macd_dif": -39.88,
+        "macd_dem": -20.45,
+        "macd_osc": -19.43
       },
       {
         "date": "2026-11-05",
@@ -4480,9 +4462,9 @@
         "bb_lower": 2237.09,
         "k": 12.28,
         "d": 18.18,
-        "macd_dif": -47.26,
-        "macd_dem": -25.85,
-        "macd_osc": -21.41
+        "macd_dif": -47.23,
+        "macd_dem": -25.81,
+        "macd_osc": -21.42
       },
       {
         "date": "2026-11-06",
@@ -4498,9 +4480,9 @@
         "bb_lower": 2194.3,
         "k": 17.54,
         "d": 17.97,
-        "macd_dif": -60.86,
-        "macd_dem": -32.85,
-        "macd_osc": -28.01
+        "macd_dif": -60.83,
+        "macd_dem": -32.81,
+        "macd_osc": -28.02
       },
       {
         "date": "2026-11-09",
@@ -4516,9 +4498,9 @@
         "bb_lower": 2181.66,
         "k": 29.17,
         "d": 21.7,
-        "macd_dif": -62.84,
-        "macd_dem": -38.85,
-        "macd_osc": -23.99
+        "macd_dif": -62.81,
+        "macd_dem": -38.81,
+        "macd_osc": -24.0
       },
       {
         "date": "2026-11-10",
@@ -4534,9 +4516,9 @@
         "bb_lower": 2180.85,
         "k": 41.26,
         "d": 28.22,
-        "macd_dif": -59.69,
-        "macd_dem": -43.02,
-        "macd_osc": -16.67
+        "macd_dif": -59.66,
+        "macd_dem": -42.98,
+        "macd_osc": -16.68
       },
       {
         "date": "2026-11-11",
@@ -4552,9 +4534,9 @@
         "bb_lower": 2184.97,
         "k": 60.84,
         "d": 39.09,
-        "macd_dif": -47.76,
-        "macd_dem": -43.97,
-        "macd_osc": -3.79
+        "macd_dif": -47.74,
+        "macd_dem": -43.93,
+        "macd_osc": -3.81
       },
       {
         "date": "2026-11-12",
@@ -4570,9 +4552,9 @@
         "bb_lower": 2188.48,
         "k": 69.0,
         "d": 49.06,
-        "macd_dif": -42.26,
-        "macd_dem": -43.63,
-        "macd_osc": 1.37
+        "macd_dif": -42.24,
+        "macd_dem": -43.59,
+        "macd_osc": 1.35
       },
       {
         "date": "2026-11-13",
@@ -4588,9 +4570,9 @@
         "bb_lower": 2189.33,
         "k": 75.33,
         "d": 57.82,
-        "macd_dif": -36.68,
-        "macd_dem": -42.24,
-        "macd_osc": 5.56
+        "macd_dif": -36.66,
+        "macd_dem": -42.2,
+        "macd_osc": 5.54
       },
       {
         "date": "2026-11-16",
@@ -4606,9 +4588,9 @@
         "bb_lower": 2173.19,
         "k": 67.55,
         "d": 61.06,
-        "macd_dif": -42.65,
-        "macd_dem": -42.32,
-        "macd_osc": -0.33
+        "macd_dif": -42.63,
+        "macd_dem": -42.29,
+        "macd_osc": -0.34
       },
       {
         "date": "2026-11-17",
@@ -4624,9 +4606,9 @@
         "bb_lower": 2150.52,
         "k": 58.37,
         "d": 60.16,
-        "macd_dif": -50.43,
-        "macd_dem": -43.94,
-        "macd_osc": -6.49
+        "macd_dif": -50.41,
+        "macd_dem": -43.91,
+        "macd_osc": -6.5
       },
       {
         "date": "2026-11-18",
@@ -4642,8 +4624,8 @@
         "bb_lower": 2131.95,
         "k": 52.69,
         "d": 57.67,
-        "macd_dif": -55.56,
-        "macd_dem": -46.26,
+        "macd_dif": -55.54,
+        "macd_dem": -46.24,
         "macd_osc": -9.3
       },
       {
@@ -4660,9 +4642,9 @@
         "bb_lower": 2101.12,
         "k": 36.74,
         "d": 50.69,
-        "macd_dif": -64.92,
-        "macd_dem": -49.99,
-        "macd_osc": -14.93
+        "macd_dif": -64.91,
+        "macd_dem": -49.97,
+        "macd_osc": -14.94
       },
       {
         "date": "2026-11-20",
@@ -4678,8 +4660,8 @@
         "bb_lower": 2047.91,
         "k": 26.85,
         "d": 42.74,
-        "macd_dif": -79.5,
-        "macd_dem": -55.89,
+        "macd_dif": -79.48,
+        "macd_dem": -55.87,
         "macd_osc": -23.61
       },
       {
@@ -4696,8 +4678,8 @@
         "bb_lower": 2012.3,
         "k": 22.61,
         "d": 36.03,
-        "macd_dif": -87.62,
-        "macd_dem": -62.24,
+        "macd_dif": -87.6,
+        "macd_dem": -62.22,
         "macd_osc": -25.38
       },
       {
@@ -4714,9 +4696,9 @@
         "bb_lower": 2012.38,
         "k": 35.47,
         "d": 35.84,
-        "macd_dif": -77.02,
-        "macd_dem": -65.2,
-        "macd_osc": -11.82
+        "macd_dif": -77.01,
+        "macd_dem": -65.18,
+        "macd_osc": -11.83
       },
       {
         "date": "2026-11-25",
@@ -4732,9 +4714,9 @@
         "bb_lower": 2009.2,
         "k": 37.93,
         "d": 36.54,
-        "macd_dif": -74.23,
-        "macd_dem": -67.01,
-        "macd_osc": -7.22
+        "macd_dif": -74.22,
+        "macd_dem": -66.99,
+        "macd_osc": -7.23
       },
       {
         "date": "2026-11-26",
@@ -4750,9 +4732,9 @@
         "bb_lower": 2008.13,
         "k": 40.64,
         "d": 37.91,
-        "macd_dif": -71.59,
-        "macd_dem": -67.93,
-        "macd_osc": -3.66
+        "macd_dif": -71.58,
+        "macd_dem": -67.91,
+        "macd_osc": -3.67
       },
       {
         "date": "2026-11-27",
@@ -4768,9 +4750,9 @@
         "bb_lower": 2009.03,
         "k": 50.43,
         "d": 42.08,
-        "macd_dif": -65.92,
-        "macd_dem": -67.53,
-        "macd_osc": 1.61
+        "macd_dif": -65.91,
+        "macd_dem": -67.51,
+        "macd_osc": 1.6
       },
       {
         "date": "2026-11-30",
@@ -4786,8 +4768,8 @@
         "bb_lower": 2011.15,
         "k": 65.41,
         "d": 49.86,
-        "macd_dif": -52.75,
-        "macd_dem": -64.57,
+        "macd_dif": -52.74,
+        "macd_dem": -64.56,
         "macd_osc": 11.82
       },
       {
@@ -4804,8 +4786,8 @@
         "bb_lower": 2011.57,
         "k": 71.92,
         "d": 57.21,
-        "macd_dif": -41.83,
-        "macd_dem": -60.02,
+        "macd_dif": -41.82,
+        "macd_dem": -60.01,
         "macd_osc": 18.19
       },
       {
@@ -4822,8 +4804,8 @@
         "bb_lower": 2010.37,
         "k": 77.77,
         "d": 64.06,
-        "macd_dif": -30.4,
-        "macd_dem": -54.1,
+        "macd_dif": -30.39,
+        "macd_dem": -54.09,
         "macd_osc": 23.7
       },
       {
@@ -4840,8 +4822,8 @@
         "bb_lower": 2009.47,
         "k": 82.11,
         "d": 70.08,
-        "macd_dif": -20.7,
-        "macd_dem": -47.42,
+        "macd_dif": -20.69,
+        "macd_dem": -47.41,
         "macd_osc": 26.72
       },
       {
@@ -4859,15 +4841,32 @@
         "k": 78.98,
         "d": 73.05,
         "macd_dif": -17.25,
-        "macd_dem": -41.39,
-        "macd_osc": 24.14
+        "macd_dem": -41.38,
+        "macd_osc": 24.13
+      },
+      {
+        "date": "2026-12-07",
+        "open": 2215.0,
+        "high": 2235.0,
+        "low": 2140.0,
+        "close": 2140.0,
+        "volume": 34371566,
+        "ma5": 2261.0,
+        "ma20": 2217.5,
+        "ma60": 2356.33,
+        "bb_upper": 2424.39,
+        "bb_lower": 2010.61,
+        "k": 64.77,
+        "d": 70.29,
+        "macd_dif": -23.92,
+        "macd_dem": -37.89,
+        "macd_osc": 13.97
       }
     ]
   },
   "history": {
     "1Y": {
       "labels": [
-        "25/12/01",
         "25/12/08",
         "25/12/15",
         "25/12/22",
@@ -4919,11 +4918,11 @@
         "26/11/09",
         "26/11/16",
         "26/11/23",
-        "26/12/04"
+        "26/11/30",
+        "26/12/07"
       ],
       "raw": {
         "evergreen": [
-          183.0,
           183.0,
           185.5,
           191.0,
@@ -4975,10 +4974,10 @@
           257.5,
           233.0,
           249.0,
-          266.5
+          266.5,
+          260.0
         ],
         "yangming": [
-          51.7,
           50.8,
           52.3,
           56.1,
@@ -5030,10 +5029,10 @@
           60.3,
           53.0,
           55.4,
-          57.7
+          57.7,
+          56.7
         ],
         "wanhai": [
-          79.7,
           78.2,
           78.0,
           79.8,
@@ -5085,10 +5084,10 @@
           107.5,
           95.0,
           99.0,
-          104.0
+          104.0,
+          100.5
         ],
         "tsmc": [
-          1460.0,
           1480.0,
           1430.0,
           1510.0,
@@ -5140,10 +5139,10 @@
           2350.0,
           2000.0,
           2180.0,
-          2260.0
+          2260.0,
+          2140.0
         ],
         "etf0050": [
-          62.75,
           63.45,
           62.5,
           64.4,
@@ -5195,10 +5194,10 @@
           102.5,
           84.45,
           92.4,
-          96.4
+          96.4,
+          91.65
         ],
         "tw": [
-          27980.89,
           28198.02,
           27696.35,
           28556.02,
@@ -5250,10 +5249,10 @@
           43675.12,
           36033.29,
           39308.08,
-          40963.46
+          40963.46,
+          38886.28
         ],
         "us": [
-          6870.4,
           6827.41,
           6834.5,
           6929.94,
@@ -5305,10 +5304,10 @@
           7561.67,
           6910.39,
           7297.49,
+          7297.07,
           7297.07
         ],
         "jp": [
-          50836.55,
           49507.21,
           50750.39,
           50339.48,
@@ -5360,10 +5359,10 @@
           56436.65,
           58711.11,
           59944.73,
-          59944.73
+          59944.73,
+          59623.36
         ],
         "eu": [
-          5723.93,
           5720.71,
           5760.35,
           5746.24,
@@ -5415,13 +5414,13 @@
           6386.86,
           5941.95,
           6089.2,
-          6201.54
+          6201.54,
+          6198.6
         ]
       }
     },
     "2Y": {
       "labels": [
-        "24/12/02",
         "24/12/09",
         "24/12/16",
         "24/12/23",
@@ -5525,11 +5524,11 @@
         "26/11/09",
         "26/11/16",
         "26/11/23",
-        "26/12/04"
+        "26/11/30",
+        "26/12/07"
       ],
       "raw": {
         "evergreen": [
-          228.0,
           230.0,
           230.5,
           226.0,
@@ -5633,10 +5632,10 @@
           257.5,
           233.0,
           249.0,
-          266.5
+          266.5,
+          260.0
         ],
         "yangming": [
-          75.6,
           80.4,
           79.7,
           75.7,
@@ -5740,10 +5739,10 @@
           60.3,
           53.0,
           55.4,
-          57.7
+          57.7,
+          56.7
         ],
         "wanhai": [
-          84.0,
           82.2,
           82.3,
           81.0,
@@ -5847,10 +5846,10 @@
           107.5,
           95.0,
           99.0,
-          104.0
+          104.0,
+          100.5
         ],
         "tsmc": [
-          1065.0,
           1065.0,
           1035.0,
           1090.0,
@@ -5954,10 +5953,10 @@
           2350.0,
           2000.0,
           2180.0,
-          2260.0
+          2260.0,
+          2140.0
         ],
         "etf0050": [
-          48.94,
           48.83,
           48.15,
           49.72,
@@ -6061,10 +6060,10 @@
           102.5,
           84.45,
           92.4,
-          96.4
+          96.4,
+          91.65
         ],
         "tw": [
-          23193.27,
           23020.48,
           22510.25,
           23275.68,
@@ -6168,10 +6167,10 @@
           43675.12,
           36033.29,
           39308.08,
-          40963.46
+          40963.46,
+          38886.28
         ],
         "us": [
-          6090.27,
           6051.09,
           5930.85,
           5970.84,
@@ -6275,10 +6274,10 @@
           7561.67,
           6910.39,
           7297.49,
+          7297.07,
           7297.07
         ],
         "jp": [
-          39470.44,
           38701.9,
           40281.16,
           39894.54,
@@ -6382,10 +6381,10 @@
           56436.65,
           58711.11,
           59944.73,
-          59944.73
+          59944.73,
+          59623.36
         ],
         "eu": [
-          4977.78,
           4967.95,
           4862.28,
           4898.88,
@@ -6489,12 +6488,25 @@
           6386.86,
           5941.95,
           6089.2,
-          6201.54
+          6201.54,
+          6198.6
         ]
       }
     }
   },
   "live_news": [
+    {
+      "id": "live-56",
+      "title": "2603 長榮 - 貨櫃三雄獲利將「大幅跳升」！偶棉很想你耶！ - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96VkI1TVZfTk1JS2djVlNmU2o4XzRHMHo1LUt0cXNsUU1vSzlqS0t5WmRhdVlDQUktdkVCQ2hGUTVLa0ZtSjFIeW1JN2VTM19MTTAtSE1wUVk?oc=5",
+      "pubDate": "2026-12-07 15:24",
+      "date": "2026-12-07 15:24",
+      "source": "CMoney",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
     {
       "id": "live-16",
       "title": "Q4淡季至今SCFI仍比Q3高7.4%　法人估貨櫃三雄獲利將大幅跳升",
@@ -6502,6 +6514,18 @@
       "pubDate": "2026-12-07 07:00",
       "date": "2026-12-07 07:00",
       "source": "ETtoday財經雲",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "corporate",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-29",
+      "title": "Q4淡季至今SCFI仍比Q3高7.4% 法人估貨櫃三雄獲利將大幅跳升",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cjQ5am5IN1o3d2pIODlQdnVBOHZCRjM0dEZnMWcyV2lKOGJtZEZ3WWpjd3RJUmlYZDZoX2hZekI0SmhvRUZOd2FmLTc4Y1FCWDktb1QyRjl0dzhDQ2c?oc=5",
+      "pubDate": "2026-12-07 07:00",
+      "date": "2026-12-07 07:00",
+      "source": "ETtoday新聞雲",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "corporate",
@@ -6520,7 +6544,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-57",
+      "id": "live-64",
       "title": "2603 長榮 - 大航運-貨櫃三雄全球碼頭佈局😆 - 股市爆料同學會",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vdkNibUo1WVpWMmZkNUVXN09aOUlid2FxWnZCWjVQQkhyRTRvbHdTUzBJMkFMU1dFaEtKRTc3aG9pS1pyMC0ySHZhX2Z5OEgwTkliY3VZLTc?oc=5",
       "pubDate": "2026-12-05 16:40",
@@ -6532,7 +6556,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-18",
+      "id": "live-17",
       "title": "歐洲、地中海線漲SCFI連二紅- 日報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40bVdfekV5UkZiNTVWRTJ0YTZfb1poOV80WTZlNEIzV3hoTUdDd2dpWGttQXdad3ZQWWppMjI3eUt2Mkh4ZTBpWm43TWdWWHdyQ0pHaV9MVU5WYzNWWU9v?oc=5",
       "pubDate": "2026-12-05 03:00",
@@ -6568,7 +6592,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-56",
+      "id": "live-57",
       "title": "貨櫃三雄前3季海賺逾1376億！非主管員工領多少？長榮、萬海、陽明最新年薪一次看",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EN2hIWnhRaTczZnFvaTNVWmxrNUdVRWFOWXAyVzAtTlBxMGRGbkhZX010REN3ZFFuQUhtN05HVVNYbnlLNzVwUWgwdjl3YnA4Wi1SVGtTMnI5Y2xaRHFEbg?oc=5",
       "pubDate": "2026-12-04 11:26",
@@ -6580,7 +6604,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-59",
+      "id": "live-60",
       "title": "衝市占貨櫃三雄拚造船添櫃- 財經要聞- 工商時報",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5naFBXOXk4bmJCWEFwb0V3WWk5bUZzb3VyaWpqVVVybWFKN09ZVDhpYS1ReVFoek9hcE41SU9JSjBkYU5Bd2NqTnFMa0NieloyZHhVaVd2NFBxdmJ4SE1OZkp6YVE4WXBQRUkw?oc=5",
       "pubDate": "2026-12-04 04:10",
@@ -6604,7 +6628,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-64",
+      "id": "live-63",
       "title": "台股早盤跌逾500點後收斂 貨櫃三雄、金融股強勢",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyVUxhbmM3bnE4MUVwN2lkWWlKQU50ei1JWWN0UGJXMkd5djdFaldTaGl0SDFqNExNeWU3MXpIN1BSVU5MVTdiaFVWN0g?oc=5",
       "pubDate": "2026-12-03 22:23",
@@ -6616,7 +6640,31 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-7",
+      "id": "live-2",
+      "title": "萬海:代轉投資公司萬海航運(韓國)有限公司公告向萬海航運(新加坡)有限公司續簽使用權資產合約",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDYy1qTFVHTEN1bVk3dHZzTEhHQXBZb050dHhfODdPQ3ZsZ3U2aUtUUFRSTnpWUGhrRExtbUJHaXZDVUVNZFhJM2NuYVo2OUk?oc=5",
+      "pubDate": "2026-12-03 15:45",
+      "date": "2026-12-03 15:45",
+      "source": "鉅亨網",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-50",
+      "title": "台灣最賺錢海運是這1家！今年已狂賺3920億元， 員工年薪福利讓人羨慕",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41MENUVFhMLUZ4V28tNFNaYWlpcnQwVU9rNmlnNm1VTFNSZ0ZmeWo3Rnd6R3NCVVFkTHQzNFItZ1locUxkTWRUdFJWR1laQVhQ?oc=5",
+      "pubDate": "2026-12-03 14:54",
+      "date": "2026-12-03 14:54",
+      "source": "風傳媒",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-8",
       "title": "萬海船櫃港三箭齊發 全面強化全球航線競爭力",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94NXNhWk9mbWpQQU9RbGNHVThJU2xFazB4TmhWOVhUd2piblkxRDJlbVc5dVE0cG5id0lEYWNsMWM3TDdEb0dGdTZ6SGtTNDFHMlE?oc=5",
       "pubDate": "2026-12-03 08:06",
@@ -6640,7 +6688,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-51",
+      "id": "live-52",
       "title": "不只買船還要搶碼頭 萬海150億投資背後盤算",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcVJndGp2TVJxN0haLWJ4VVRiX1lXNTlGQmMwVHBmRUR0TEhZa0xSSXJMQlVoRGxwYldXN2tabmgzZ2htcjNqa1BlcFhMOW5PbHV5dllpMTVGN05jNVY4NV9KYlg?oc=5",
       "pubDate": "2026-12-02 07:09",
@@ -6652,7 +6700,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-42",
+      "id": "live-44",
       "title": "萬海斥資150億打造高雄79-81號碼頭　全面營運、規模翻倍",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMTFHZ1JXOFg4MHg2ellMOXliYnRHbU54OVNCeml2ZGpRUEZfa1BabVZqajQ3c0dGUEhMOGZRN3IyQi1JcjZBYUs5UEZZZWU3bUHSAVBBVV95cUxQQzVib0VOSFZRSlZQUDJkUTRWX3FfazdKTHlnU1BCQWtiQ1lHb0VHQmJWaHZmM0stQTBSOUxyU0NLalBUdFExOFhfRi1hWWJmXw?oc=5",
       "pubDate": "2026-12-01 22:23",
@@ -6664,7 +6712,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-60",
+      "id": "live-59",
       "title": "《DJ在線》貨櫃三雄擴船加速，遠洋主航線大型化- 新聞",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnFDbi0xdW45dHJ2Ulo4NEVRWktJYm4wNVR4TFBqMjdhQU92ME9NYXlXTkowMmtwbFhsUzQ2RWJoVnZjUktFdWpLOC1CUDROejlyODl1SzMzSzk0dTVxLXZBVkJEV2JXM1FPQ0pmV013c3BPVHNkaDFudU82aWlCNEZOZTU0QXk3OXYzYzZWS1Q4UQ?oc=5",
       "pubDate": "2026-12-01 10:09",
@@ -6676,7 +6724,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-17",
+      "id": "live-18",
       "title": "淡季運價有撐：巴拿馬運河水位下滑，貨櫃三雄迎來新契機｜豐雲學堂 2026 年 12 月",
       "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQNVI1SFcyQlpBanhQM2JxcWNvSUN1Zl9TU2dCdWFuM080N0Z5NWtKMS1qN3NGZmVnOERJSmtkNHZzb0cwZXJINEgxMlRTUkxqdEZhdGpNdXRnbVVTTERqV1hGLTRsUmVhb2RWRGRnYU9oaWhLa0Y0WlhzaWs5WTh6dzB6ZXVVZXNKeG41SmZURWRLYVlVU1lkRlpMVXlwcFdNTGZUTHVsREZlbHFXY2JNWF9xZk1uNHpCTVpEVW5ObzlLdmZ3NHRSRjdWaU1Eb3NpNTJES0FtQUxqajV2N0RSemJocnZaUDJJRHBsRGJKZ3BoM1dRRkJCOWdEcDRKSjlHVmEtQVZ1NFlFaEl3UkVwS2VIaWYxdFQ0NTNrQ1BqRnRkLTNYWHEtVWtGM19QQjJmRlQ2WkpCU3Zvbm5aWG1QTWc3NlhHWi1iaWx0Q1R5YjcxUGdpUENNY0djOWFvendMcnJjS1dNQ1dQaldmRmI2QjlwOUpGREMzZmFZYnVfeldJQTBub2ZBY0taSTgxOHM4N0trbVVlWnQ4cnFjTlFmQkhUMFlmczRfelJzb2x3?oc=5",
       "pubDate": "2026-12-01 09:05",
@@ -6685,54 +6733,6 @@
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-32",
-      "title": "陽明再訂2.4萬TEU新世代船型，補強歐洲線- 新聞",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkJheWcyc21qay1YZDNQNWVsZUtCem5hRms3Q2pTOVdnVFlkWTZuQXpYQ252NVpXeUtIdnM0S2U2OEVHZ01NSVZpTVNSb0xXeFo1Zkg5aEhTTWo3cWh1UEhoTjRLTDhvNnhGek5KYno5SHBCMjNkWmNIa0FuT1VEZDllQ1NPMTUzWmdvLXJoU05EZw?oc=5",
-      "pubDate": "2026-12-01 09:00",
-      "date": "2026-12-01 09:00",
-      "source": "MoneyDJ",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多利多",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-41",
-      "title": "陽明造六艘 LNG 雙燃料船 擴大大型船隊規模",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vckRfOW5tUkc3bWJYU1lPd1RFU2VyOGZhbXI0NFV3alIwQ3VHYkhHQTdZNzRsSjV3VVpCanllTkdqclhYYUJkOUliM2g2MWVPb1pyOWU5UXA5cGPSAWBBVV95cUxQakhVay0ySU5rUTY0VVF6UUZ5SDhnOV9FRTI1a1VjNXJGZnFnTUtadWllUkhuSVlRR0NjTjFaWDF2NE1PR2RRTE15ZjY3dkRNUG96VWtSd1E1Ukk2NnUwbi0?oc=5",
-      "pubDate": "2026-12-01 01:14",
-      "date": "2026-12-01 01:14",
-      "source": "經濟日報",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-63",
-      "title": "「貨櫃三雄」他失血13億！外資狂買342億仍遭砍1.3萬張 再脫手3檔金融股逾12萬張",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpMkxzeEtoTGY3TGVOSjFMSENSYU5wbFFjblM4TS13QTFFS3cwSzVOSjFsVndiaU8tQ3J1bTRheXY5MXllbmJVYTZvVQ?oc=5",
-      "pubDate": "2026-11-30 20:30",
-      "date": "2026-11-30 20:30",
-      "source": "FTNN新聞",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-6",
-      "title": "陽明海運拍板6艘2.4萬TEU LNG雙燃料船 鞏固歐地航線",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XZ1hYTjlsMmlwS1FQMTBMcjk2TW40ZlNaMU1RbFhDMXgzb2EzTEdwQjlJeGZhVC1DNzFRX3l0UzduWlRrY1hFY0FlNWVzZWVGQUF2ZHhkUFBZRWUxSVhabHBmSGVVNGVkeS16YmlfcnZuT1MtellBM3BR?oc=5",
-      "pubDate": "2026-11-30 20:05",
-      "date": "2026-11-30 20:05",
-      "source": "BigGo 財經",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     }
   ]
