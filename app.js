@@ -5,9 +5,9 @@
  */
 
 let liveMarketData = {
-  price2603: 255.5,
-  price2609: 58.2,
-  price2615: 111.5,
+  price2603: 247,
+  price2609: 56.5,
+  price2615: 97.9,
   lastUpdated: '2026-11-10 22:10:00',
   usdTwd: 32.9,
   indices: {
@@ -369,7 +369,17 @@ function applyMarketDataToUI(data, options = {}) {
     if (buyEl) buyEl.textContent = `${dynZones.buyMin} ~ ${dynZones.buyMax} 元`;
     if (holdEl) holdEl.textContent = `${dynZones.holdMin} ~ ${dynZones.holdMax} 元`;
     if (sellEl) sellEl.textContent = `${dynZones.sellMin} ~ ${dynZones.sellMax} 元 以上`;
-    if (descEl) descEl.textContent = `每股淨值(BPS)約 ${dynZones.bps} 元，下檔具備堅實安全邊際支撐`;
+    const HIST_PB = { '2603': [0.36, 0.695, 0.78, 0.865], '2609': [0.47, 0.565, 0.64, 0.72], '2615': [0.60, 0.77, 0.88, 0.97] };
+    const histPos = (c, pb) => {
+      const q = HIST_PB[c]; if (!q || !pb) return '';
+      return pb <= q[1] ? '低於 P25（歷史最便宜的四分之一）' : pb <= q[2] ? '介於 P25 與中位數' : pb <= q[3] ? '介於中位數與 P75' : '高於 P75（歷史偏貴的四分之一）';
+    };
+    const pbNow = Number(f?.pb) || (s.price / dynZones.bps);
+    if (descEl) descEl.textContent = `每股淨值(BPS)約 ${dynZones.bps} 元；目前 P/B ${pbNow.toFixed(2)} 倍，在近 47 個月${histPos(code, pbNow)}`;
+    const setT = (id, t) => { const e = document.getElementById(id); if (e) e.textContent = t; };
+    if (code === '2609') { setT('strat-2609-bps', dynZones.bps); setT('strat-2609-price', s.price); setT('strat-2609-pb', pbNow.toFixed(2)); }
+    if (code === '2603') setT('strat-2603-pb', pbNow.toFixed(2));
+    if (code === '2615') setT('strat-2615-buy', `${dynZones.buyMin}–${dynZones.buyMax}`);
 
     const sigBadge = document.getElementById(`signals-${code}-badge`);
     if (sigBadge) {
@@ -1840,7 +1850,7 @@ function getAINewsAnalysis(item) {
     sentimentLabel = '🔴 偏空警戒';
     badgeClass = 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40';
     impactSummary = '短期運價或需求承壓，留意回檔整理與停利警訊';
-  } else if (bullScore >= 1) {
+  } else if (bullScore > bearScore) {
     sentimentType = 'bull';
     sentimentLabel = '🟢 偏多利多';
     badgeClass = 'bg-rose-500/20 text-rose-400 border border-rose-500/40';
@@ -1961,9 +1971,9 @@ function initSensitivityCalculator() {
     document.getElementById('val-fuel').textContent = `$${fuelSpread} / 噸`;
     document.getElementById('val-payout').textContent = `${Math.round(payoutRatio * 100)}%`;
 
-    const curPrice2603 = liveMarketData.price2603 || 266.5;
-    const curPrice2609 = liveMarketData.price2609 || 62.1;
-    const curPrice2615 = liveMarketData.price2615 || 115.5;
+    const curPrice2603 = liveMarketData.price2603 || 247;
+    const curPrice2609 = liveMarketData.price2609 || 56.5;
+    const curPrice2615 = liveMarketData.price2615 || 97.9;
 
     const scfiDelta = (scfi - 1500) / 100;
 

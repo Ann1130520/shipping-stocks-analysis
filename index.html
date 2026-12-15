@@ -293,6 +293,22 @@
         </div>
       </div>
 
+      <!-- 區間依據說明 -->
+      <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-5 space-y-3 text-xs leading-relaxed">
+        <h3 class="text-sm font-black text-white">買進／合理／停利區間的依據與位階（2026/12 核對）</h3>
+        <p class="text-slate-300">區間算法：每股淨值（BPS）× 倍數。倍數是本站依各家評價習慣設定的經驗值，不是公開標準。為了讓讀者判斷它鬆不鬆，下表把各家倍數對照「自己近 47 個月（2023/01–2026/12）的月股價淨值比」（資料：HiStock 歷年股價淨值比）。</p>
+        <div class="overflow-x-auto"><table class="w-full text-left border-collapse">
+          <thead><tr class="text-slate-400 border-b border-slate-800"><th class="py-2 px-2">公司</th><th class="py-2 px-2">本站買進區倍數</th><th class="py-2 px-2">近 47 個月 P/B：最低／P25／中位數／P75／最高</th><th class="py-2 px-2">買進區上限在歷史的位置</th><th class="py-2 px-2">目前 P/B 的位置</th></tr></thead>
+          <tbody class="divide-y divide-slate-800/80 font-mono">
+            <tr><td class="py-2 px-2 font-sans font-bold">長榮 (2603)</td><td class="py-2 px-2">0.75–0.90 倍</td><td class="py-2 px-2">0.36／0.70／0.78／0.87／1.05</td><td class="py-2 px-2">0.90 倍 ≈ 第 89 百分位</td><td class="py-2 px-2">0.88 倍 ≈ 第 83 百分位（高於歷史中位數）</td></tr>
+            <tr><td class="py-2 px-2 font-sans font-bold">陽明 (2609)</td><td class="py-2 px-2">0.55–0.70 倍</td><td class="py-2 px-2">0.47／0.565／0.64／0.72／—</td><td class="py-2 px-2">0.70 倍介於中位數與 P75 之間</td><td class="py-2 px-2">0.57 倍，約在 P25 附近</td></tr>
+            <tr><td class="py-2 px-2 font-sans font-bold">萬海 (2615)</td><td class="py-2 px-2">0.75–0.90 倍</td><td class="py-2 px-2">0.60／0.77／0.88／0.97／1.20</td><td class="py-2 px-2">0.90 倍 ≈ 第 60 百分位</td><td class="py-2 px-2">0.89 倍 ≈ 第 60 百分位（略高於中位數）</td></tr>
+          </tbody></table></div>
+        <p class="text-slate-300"><b>怎麼讀：</b>長榮的買進區上限 0.90 倍，在自己的歷史裡約只有 11% 的月份比它貴，所以「進入強力買進區」不代表歷史低檔，而是「不高於歷史上大部分月份」。陽明的區間（0.55–0.70 倍）較貼近歷史 P25 到中位數以上，萬海居中。三家同時顯示「強力買進區」時，請搭配位階判斷，不要只看標籤。</p>
+        <p class="text-slate-400"><b>與陽明投資屬性分析站的差異：</b>該站對陽明用歷史分位數（保守型 ≤46.6 元、穩健型 ≤56 元、積極型 ≤63 元），並依投資屬性區分；本站用固定倍數。所以現價 56.5 元時，本站顯示「已進入強力買進區」，該站穩健型則是「先等」。連結：<a href="https://ann1130520.github.io/yangming-2609-persona/" target="_blank" rel="noopener" class="underline text-cyan-400">陽明投資屬性分析站</a>。</p>
+        <p class="text-slate-400">限制：只有 47 個月、約一個景氣循環；每股淨值隨季報更新；這些倍數是經驗設定，供參考，不保證實現。</p>
+      </div>
+
       <!-- Action Cards for the 3 Stocks -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         
@@ -356,7 +372,7 @@
               <i class="fa-solid fa-shield text-emerald-400"></i> 操作策略指引：
             </div>
             <p class="text-slate-400 text-[11px] leading-relaxed">
-              長榮擁有最高的脫硫塔比率與大船護城河，目前股價在淨值邊緣，<strong>適合長線價值型與存股族逢回分批承接</strong>，享受高配息與穩健配股。
+              長榮擁有最高的脫硫塔比率與大船護城河，目前 P/B 約 <span id="strat-2603-pb">0.88</span> 倍、在自己歷史中位數之上，<strong>適合長線價值型與存股族逢回分批承接</strong>，享受高配息與穩健配股。
             </p>
           </div>
         </div>
@@ -411,7 +427,7 @@
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrow-up"></i> 分批停利 / 警戒賣出區</span>
                 <strong class="font-mono text-sm" id="zone-2609-sell">93 ~ 103 元 以上</strong>
               </div>
-              <div class="text-[10px] text-slate-400 pl-4">回到每股淨值 (88元) 附近時，波段獲利已達 30-40%，宜調節落袋</div>
+              <div class="text-[10px] text-slate-400 pl-4">回到停利區（約每股淨值 0.95 倍以上）時，波段獲利已明顯，宜調節落袋</div>
             </div>
           </div>
 
@@ -421,7 +437,7 @@
               <i class="fa-solid fa-shield text-blue-400"></i> 操作策略指引：
             </div>
             <p class="text-slate-400 text-[11px] leading-relaxed">
-              陽明淨值 88 元，目前股價僅 62 元，<strong>屬於市場低估最嚴重的標的</strong>。只要歐洲線運價維持高檔，隨時具備軋空反彈與還原淨值潛力。
+              陽明每股淨值約 <span id="strat-2609-bps">99</span> 元，目前股價 <span id="strat-2609-price">56.5</span> 元（P/B <span id="strat-2609-pb">0.57</span> 倍），<strong>估值落在自己歷史的偏低位置</strong>。只要歐洲線運價維持高檔，隨時具備軋空反彈與還原淨值潛力。
             </p>
           </div>
         </div>
@@ -486,7 +502,7 @@
               <i class="fa-solid fa-shield text-purple-400"></i> 操作策略指引：
             </div>
             <p class="text-slate-400 text-[11px] leading-relaxed">
-              萬海現貨彈性最高，主力資金最愛炒作。<strong>適合積極型波段投資人「買黑不買紅」</strong>，跌回百元附近大膽布局，大漲噴出時不追高分批賣。
+              萬海現貨彈性最高，主力資金最愛炒作。<strong>適合積極型波段投資人「買黑不買紅」</strong>，股價回到買進區（目前約 <span id="strat-2615-buy">83–99</span> 元）時再分批布局，大漲噴出時不追高分批賣。
             </p>
           </div>
         </div>
@@ -1733,6 +1749,7 @@
           <h3 class="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center gap-2">
             <i class="fa-solid fa-gears text-blue-400"></i> 參數調校面板
           </h3>
+          <p class="text-[11px] text-slate-400 leading-relaxed">說明：基準 EPS（長榮 4.5、陽明 1.4、萬海 2.2 元）、每 100 點 SCFI 的 EPS 變動（0.95／0.45／0.55 元）與繞行係數（28%／38%／22%）是本站設定的經驗值，並非由財報迴歸推導；結果適合看方向與大小，不是預測。</p>
 
           <!-- Slider 1: SCFI Index Level -->
           <div class="space-y-1.5">
@@ -2329,6 +2346,7 @@
             <h3 class="text-sm font-bold text-white mb-2 leading-snug">
               元大投顧 & 凱基證券研究部. (2024). <span class="text-rose-400 italic">《航運產業投資策略：週期性股票的股價淨值比 (P/B Band) 與現金殖利率底線評價法》</span>.
             </h3>
+            <p class="text-[11px] text-amber-400 mb-2">⚠ 出處待查證：本站檢索時找不到此報告原文，引用前請先向原機構確認。</p>
             <div class="text-xs text-slate-300 space-y-2 mb-4 leading-relaxed">
               <p><strong>【機構法人操盤準則】</strong></p>
               <ul class="list-disc list-inside text-slate-400 space-y-1">
@@ -3401,7 +3419,7 @@
         <i class="fa-solid fa-ship text-blue-500"></i> 貨櫃三雄智能研究戰情室 (長榮 • 陽明 • 萬海)
       </div>
       <p class="text-slate-500">
-        本戰情室數據綜合 Alphaliner、Drewry、上海航交所 (SSE)、臺灣證交所、紐約證交所及各大法人研究模型。
+        資料來源：股價、指數、匯率與技術指標取自 Yahoo Finance，即時報價取自鉅亨網，估值與三大法人取自臺灣證交所（BWIBBU、T86），新聞取自 Google 新聞 RSS；運價、航線與產業內容為人工整理（參考 Alphaliner、Drewry、上海航交所等公開資訊）。前三者為非官方接口，可能延遲或中斷，抓不到時沿用上一次成功的資料。
       </p>
       <p class="text-[11px] text-slate-600">
         免責聲明：所有預估財務數據、情境模擬與分析結論僅供投資研究參考，不構成任何買賣決策之要約或承諾，投資人應獨立承擔風險。
