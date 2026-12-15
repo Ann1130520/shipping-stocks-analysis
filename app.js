@@ -72,6 +72,11 @@ const SHIPPING_BASE_BPS = {
 };
 
 // Function to calculate dynamic valuation zone thresholds based on current BPS & PB
+const HIST_PB_Q = {
+  '2603': { min: 0.36, p25: 0.695, med: 0.78, p75: 0.865, max: 1.05 },
+  '2609': { min: 0.47, p25: 0.565, med: 0.64, p75: 0.72, max: 1.00 },
+  '2615': { min: 0.60, p25: 0.77, med: 0.88, p75: 0.97, max: 1.20 }
+};
 function calculateDynamicZones(code, currentPb = null, currentPrice = null) {
   let bps = SHIPPING_BASE_BPS[code] || 100;
   if (currentPrice && currentPb && currentPb > 0) {
@@ -81,40 +86,20 @@ function calculateDynamicZones(code, currentPb = null, currentPrice = null) {
     }
   }
 
-  if (code === '2609') {
-    // 陽明歷史評價折價較深 (PB 0.55x ~ 0.70x 為強力買進, 0.70x ~ 0.88x 為合理, > 0.95x 為停利)
-    return {
-      bps: Math.round(bps),
-      buyMin: Math.round(bps * 0.55),
-      buyMax: Math.round(bps * 0.70),
-      holdMin: Math.round(bps * 0.71),
-      holdMax: Math.round(bps * 0.88),
-      sellMin: Math.round(bps * 0.95),
-      sellMax: Math.round(bps * 1.05)
-    };
-  } else if (code === '2615') {
-    // 萬海波動較大 (PB 0.75x ~ 0.90x 為強力買進, 0.91x ~ 1.10x 為合理, > 1.25x 為停利)
-    return {
-      bps: Math.round(bps),
-      buyMin: Math.round(bps * 0.75),
-      buyMax: Math.round(bps * 0.90),
-      holdMin: Math.round(bps * 0.91),
-      holdMax: Math.round(bps * 1.10),
-      sellMin: Math.round(bps * 1.25),
-      sellMax: Math.round(bps * 1.40)
-    };
-  } else {
-    // 長榮獲利護城河最高 (PB 0.75x ~ 0.90x 為強力買進, 0.91x ~ 1.05x 為合理, > 1.15x 為停利)
-    return {
-      bps: Math.round(bps),
-      buyMin: Math.round(bps * 0.75),
-      buyMax: Math.round(bps * 0.90),
-      holdMin: Math.round(bps * 0.91),
-      holdMax: Math.round(bps * 1.05),
-      sellMin: Math.round(bps * 1.15),
-      sellMax: Math.round(bps * 1.25)
-    };
-  }
+  // 區間改用各公司「近 47 個月月 P/B 分位數」換算（不再用人為設定的固定倍數）
+  // 買進區 = 最低 ~ P25；合理區 = P25 ~ P75；賣出/減碼區 = P75 以上。nearMax = 中位數（緊鄰買區的上限）
+  // 資料：HiStock 歷年股價淨值比（2023/01–2026/12）。陽明歷史最高值本站未取得，賣區上緣暫以 1.0 倍淨值為參考。
+  const Q = HIST_PB_Q[code] || HIST_PB_Q['2603'];
+  return {
+    bps: Math.round(bps),
+    buyMin: Math.round(bps * Q.min),
+    buyMax: Math.round(bps * Q.p25),
+    nearMax: Math.round(bps * Q.med),
+    holdMin: Math.round(bps * Q.p25) + 1,
+    holdMax: Math.round(bps * Q.p75) - 1,
+    sellMin: Math.round(bps * Q.p75),
+    sellMax: Math.round(bps * Q.max)
+  };
 }
 let autoSyncEnabled = true;
 let autoSyncTimer = null;
@@ -369,7 +354,7 @@ function applyMarketDataToUI(data, options = {}) {
     if (buyEl) buyEl.textContent = `${dynZones.buyMin} ~ ${dynZones.buyMax} 元`;
     if (holdEl) holdEl.textContent = `${dynZones.holdMin} ~ ${dynZones.holdMax} 元`;
     if (sellEl) sellEl.textContent = `${dynZones.sellMin} ~ ${dynZones.sellMax} 元 以上`;
-    const HIST_PB = { '2603': [0.36, 0.695, 0.78, 0.865], '2609': [0.47, 0.565, 0.64, 0.72], '2615': [0.60, 0.77, 0.88, 0.97] };
+    const HIST_PB = Object.fromEntries(Object.entries(HIST_PB_Q).map(([c, q]) => [c, [q.min, q.p25, q.med, q.p75]]));
     const histPos = (c, pb) => {
       const q = HIST_PB[c]; if (!q || !pb) return '';
       return pb <= q[1] ? '低於 P25（歷史最便宜的四分之一）' : pb <= q[2] ? '介於 P25 與中位數' : pb <= q[3] ? '介於中位數與 P75' : '高於 P75（歷史偏貴的四分之一）';
@@ -386,7 +371,7 @@ function applyMarketDataToUI(data, options = {}) {
       if (s.price <= dynZones.buyMax) {
         sigBadge.textContent = '🟢 已進入強力買進區';
         sigBadge.className = 'px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
-      } else if (s.price <= dynZones.holdMin) {
+      } else if (s.price <= dynZones.nearMax) {
         sigBadge.textContent = '🟡 緊鄰買進區 / 分批承接';
         sigBadge.className = 'px-2.5 py-0.5 rounded text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40';
       } else if (s.price >= dynZones.sellMin) {
@@ -729,7 +714,7 @@ function getStockActionDecision(code, s, inst) {
   const dyn = calculateDynamicZones(code, null, Number(s.price || 0));
   const rule = {
     buyMax: dyn.buyMax,
-    nearBuy: dyn.holdMin,
+    nearBuy: dyn.nearMax,
     sellMin: dyn.sellMin,
     name: code === '2603' ? '長榮' : (code === '2609' ? '陽明' : '萬海')
   };

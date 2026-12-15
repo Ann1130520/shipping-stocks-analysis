@@ -296,17 +296,17 @@
       <!-- 區間依據說明 -->
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-5 space-y-3 text-xs leading-relaxed">
         <h3 class="text-sm font-black text-white">買進／合理／停利區間的依據與位階（2026/12 核對）</h3>
-        <p class="text-slate-300">區間算法：每股淨值（BPS）× 倍數。倍數是本站依各家評價習慣設定的經驗值，不是公開標準。為了讓讀者判斷它鬆不鬆，下表把各家倍數對照「自己近 47 個月（2023/01–2026/12）的月股價淨值比」（資料：HiStock 歷年股價淨值比）。</p>
+        <p class="text-slate-300">區間算法（2026/12 起改版）：每股淨值（BPS）× 各公司「自己近 47 個月（2023/01–2026/12）月股價淨值比」的分位數（資料：HiStock 歷年股價淨值比）。<b>買進區 = 歷史最低 ~ P25</b>，<b>合理續抱區 = P25 ~ P75</b>，<b>分批停利／警戒區 = P75 以上</b>；中位數以下為「緊鄰買進區」。舊版用人為設定的固定倍數（長榮、萬海 0.75–0.90 倍，陽明 0.55–0.70 倍），因沒有統計依據已取消。</p>
         <div class="overflow-x-auto"><table class="w-full text-left border-collapse">
-          <thead><tr class="text-slate-400 border-b border-slate-800"><th class="py-2 px-2">公司</th><th class="py-2 px-2">本站買進區倍數</th><th class="py-2 px-2">近 47 個月 P/B：最低／P25／中位數／P75／最高</th><th class="py-2 px-2">買進區上限在歷史的位置</th><th class="py-2 px-2">目前 P/B 的位置</th></tr></thead>
-          <tbody class="divide-y divide-slate-800/80 font-mono">
-            <tr><td class="py-2 px-2 font-sans font-bold">長榮 (2603)</td><td class="py-2 px-2">0.75–0.90 倍</td><td class="py-2 px-2">0.36／0.70／0.78／0.87／1.05</td><td class="py-2 px-2">0.90 倍 ≈ 第 89 百分位</td><td class="py-2 px-2">0.88 倍 ≈ 第 83 百分位（高於歷史中位數）</td></tr>
-            <tr><td class="py-2 px-2 font-sans font-bold">陽明 (2609)</td><td class="py-2 px-2">0.55–0.70 倍</td><td class="py-2 px-2">0.47／0.565／0.64／0.72／—</td><td class="py-2 px-2">0.70 倍介於中位數與 P75 之間</td><td class="py-2 px-2">0.57 倍，約在 P25 附近</td></tr>
-            <tr><td class="py-2 px-2 font-sans font-bold">萬海 (2615)</td><td class="py-2 px-2">0.75–0.90 倍</td><td class="py-2 px-2">0.60／0.77／0.88／0.97／1.20</td><td class="py-2 px-2">0.90 倍 ≈ 第 60 百分位</td><td class="py-2 px-2">0.89 倍 ≈ 第 60 百分位（略高於中位數）</td></tr>
+          <thead><tr class="text-slate-400 border-b border-slate-800"><th class="py-2 px-2">公司</th><th class="py-2 px-2">近 47 個月 P/B：最低／P25／中位數／P75／最高</th><th class="py-2 px-2">買進區（倍數）</th><th class="py-2 px-2">合理區（倍數）</th><th class="py-2 px-2">停利／警戒區（倍數）</th></tr></thead>
+          <tbody class="font-mono text-slate-200">
+            <tr class="border-b border-slate-800/60"><td class="py-2 px-2 font-sans font-bold">長榮 (2603)</td><td class="py-2 px-2">0.36／0.695／0.78／0.865／1.05</td><td class="py-2 px-2">0.36–0.695</td><td class="py-2 px-2">0.695–0.865</td><td class="py-2 px-2">≥ 0.865</td></tr>
+            <tr class="border-b border-slate-800/60"><td class="py-2 px-2 font-sans font-bold">陽明 (2609)</td><td class="py-2 px-2">0.47／0.565／0.64／0.72／—</td><td class="py-2 px-2">0.47–0.565</td><td class="py-2 px-2">0.565–0.72</td><td class="py-2 px-2">≥ 0.72</td></tr>
+            <tr><td class="py-2 px-2 font-sans font-bold">萬海 (2615)</td><td class="py-2 px-2">0.60／0.77／0.88／0.97／1.20</td><td class="py-2 px-2">0.60–0.77</td><td class="py-2 px-2">0.77–0.97</td><td class="py-2 px-2">≥ 0.97</td></tr>
           </tbody></table></div>
-        <p class="text-slate-300"><b>怎麼讀：</b>長榮的買進區上限 0.90 倍，在自己的歷史裡約只有 11% 的月份比它貴，所以「進入強力買進區」不代表歷史低檔，而是「不高於歷史上大部分月份」。陽明的區間（0.55–0.70 倍）較貼近歷史 P25 到中位數以上，萬海居中。三家同時顯示「強力買進區」時，請搭配位階判斷，不要只看標籤。</p>
-        <p class="text-slate-400"><b>與陽明投資屬性分析站的差異：</b>該站對陽明用歷史分位數（保守型 ≤46.6 元、穩健型 ≤56 元、積極型 ≤63 元），並依投資屬性區分；本站用固定倍數。所以現價 56.5 元時，本站顯示「已進入強力買進區」，該站穩健型則是「先等」。連結：<a href="https://ann1130520.github.io/yangming-2609-persona/" target="_blank" rel="noopener" class="underline text-cyan-400">陽明投資屬性分析站</a>。</p>
-        <p class="text-slate-400">限制：只有 47 個月、約一個景氣循環；每股淨值隨季報更新；這些倍數是經驗設定，供參考，不保證實現。</p>
+        <p class="text-slate-300"><b>怎麼讀：</b>「強力買進區」現在代表現價的淨值比落在自己歷史最便宜的四分之一以內；「停利／警戒區」代表落在歷史偏貴的四分之一。陽明歷史最高值本站未取得，停利區上緣暫以 1.0 倍淨值為參考。</p>
+        <p class="text-slate-400"><b>與各投資屬性分析站的關係：</b>三個分析站用同一套分位數（保守型取最低值、穩健型取 P25、積極型取中位數、P75 為減碼線），並依投資屬性區分進場價；本站不分屬性，只給一組共同的價格區間，兩者現在方法一致。連結：<a href="https://ann1130520.github.io/yangming-2609-persona/" target="_blank" rel="noopener" class="underline text-cyan-400">陽明投資屬性分析站</a>、<a href="https://ann1130520.github.io/yangming-2609-persona/evergreen-2603/" target="_blank" rel="noopener" class="underline text-cyan-400">長榮投資屬性分析站</a>、<a href="https://ann1130520.github.io/yangming-2609-persona/wanhai-2615/" target="_blank" rel="noopener" class="underline text-cyan-400">萬海投資屬性分析站</a>。</p>
+        <p class="text-slate-400">限制：只有 47 個月、約一個景氣循環，可能漏掉極端高低點；每股淨值隨季報更新，價格區間會跟著變；分位數反映過去，不保證實現，非投資建議。</p>
       </div>
 
       <!-- Action Cards for the 3 Stocks -->
@@ -350,7 +350,7 @@
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrow-down"></i> 強力買進區</span>
                 <strong class="font-mono text-sm" id="zone-2603-buy">211 ~ 253 元</strong>
               </div>
-              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2603-desc">每股淨值約 281 元，跌破 0.9x PB 安全防護網，下檔防禦性極高</span></div>
+              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2603-desc">每股淨值約 281 元；依近 47 個月 P/B 分位數換算</span></div>
               
               <div class="flex justify-between items-center text-blue-400">
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrows-left-right"></i> 合理續抱區</span>
@@ -372,7 +372,7 @@
               <i class="fa-solid fa-shield text-emerald-400"></i> 操作策略指引：
             </div>
             <p class="text-slate-400 text-[11px] leading-relaxed">
-              長榮擁有最高的脫硫塔比率與大船護城河，目前 P/B 約 <span id="strat-2603-pb">0.88</span> 倍、在自己歷史中位數之上，<strong>適合長線價值型與存股族逢回分批承接</strong>，享受高配息與穩健配股。
+              長榮擁有最高的脫硫塔比率與大船護城河，目前 P/B 約 <span id="strat-2603-pb">0.88</span> 倍、在自己歷史中位數之上，<strong>目前位階偏高（已在歷史 P75 之上），長線存股族宜等回到買進區再分批承接</strong>，享受高配息與穩健配股。
             </p>
           </div>
         </div>
@@ -415,7 +415,7 @@
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrow-down"></i> 強力買進區</span>
                 <strong class="font-mono text-sm" id="zone-2609-buy">54 ~ 69 元</strong>
               </div>
-              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2609-desc">每股淨值約 98 元，股價處於 0.7x PB 以下深度折價，下檔具備鋼底保護</span></div>
+              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2609-desc">每股淨值約 98 元；依近 47 個月 P/B 分位數換算</span></div>
               
               <div class="flex justify-between items-center text-blue-400">
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrows-left-right"></i> 合理續抱區</span>
@@ -427,7 +427,7 @@
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrow-up"></i> 分批停利 / 警戒賣出區</span>
                 <strong class="font-mono text-sm" id="zone-2609-sell">93 ~ 103 元 以上</strong>
               </div>
-              <div class="text-[10px] text-slate-400 pl-4">回到停利區（約每股淨值 0.95 倍以上）時，波段獲利已明顯，宜調節落袋</div>
+              <div class="text-[10px] text-slate-400 pl-4">回到歷史偏貴的四分之一（P75，約 0.72 倍淨值以上）時，波段獲利已明顯，宜調節落袋</div>
             </div>
           </div>
 
@@ -480,7 +480,7 @@
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrow-down"></i> 強力買進區</span>
                 <strong class="font-mono text-sm" id="zone-2615-buy">83 ~ 100 元</strong>
               </div>
-              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2615-desc">每股淨值約 110 元，回測 0.9x PB 以下支撐，大波段安全進場甜蜜點</span></div>
+              <div class="text-[10px] text-slate-400 pl-4 pb-1 border-b border-slate-800"><span id="zone-2615-desc">每股淨值約 110 元；依近 47 個月 P/B 分位數換算</span></div>
               
               <div class="flex justify-between items-center text-amber-400">
                 <span class="flex items-center gap-1 font-semibold"><i class="fa-solid fa-arrows-left-right"></i> 現階段操作區</span>
