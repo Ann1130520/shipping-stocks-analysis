@@ -914,6 +914,7 @@
     <!-- ========================================== -->
     <div id="tab-comparison" class="tab-content hidden space-y-6">
       <div id="ship10y-card" style="background:rgba(255,255,255,.78);border:1px solid #bae6fd;border-radius:16px;padding:16px"></div>
+      <div id="shipcomp-card" style="background:rgba(255,255,255,.78);border:1px solid #bae6fd;border-radius:16px;padding:16px"></div>
       
       <!-- Comparison Header Banner -->
       <div class="bg-gradient-to-r from-emerald-950/40 via-slate-900 to-purple-950/40 border border-slate-800 rounded-xl p-6">
@@ -3436,6 +3437,12 @@
 <script src="ship10y.js?v=20261216"></script>
 <script>
 (function(){var run=function(){if(window.ShipVol)ShipVol.render("ship10y-card","")};
+run();document.querySelectorAll('.tab-btn[data-tab="comparison"]').forEach(function(b){b.addEventListener("click",function(){setTimeout(run,60)})});
+window.addEventListener("load",run);})();
+</script>
+<script src="shipcomp.js?v=20261216"></script>
+<script>
+(function(){var run=function(){if(window.ShipComp)ShipComp.render("shipcomp-card",null)};
 run();document.querySelectorAll('.tab-btn[data-tab="comparison"]').forEach(function(b){b.addEventListener("click",function(){setTimeout(run,60)})});
 window.addEventListener("load",run);})();
 </script>
