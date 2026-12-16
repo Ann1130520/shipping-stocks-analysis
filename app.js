@@ -396,6 +396,12 @@ function applyMarketDataToUI(data, options = {}) {
     const pbNow = Number(f?.pb) || (s.price / dynZones.bps);
     if (descEl) descEl.textContent = `每股淨值(BPS)約 ${dynZones.bps} 元；目前 P/B ${pbNow.toFixed(2)} 倍，在近 47 個月${histPos(code, pbNow)}`;
     const setT = (id, t) => { const e = document.getElementById(id); if (e) e.textContent = t; };
+    const stopEl = document.getElementById(`zone-${code}-stop`);
+    if (stopEl) {
+      const ref = dynZones.buyMax;
+      const f1 = v => (Math.round(v * 10) / 10).toString();
+      stopEl.textContent = `停損參考（示範）：若買在買進區上限 ${ref} 元，穩健型 −10% 停損約 ${f1(ref * 0.9)} 元（保守 −8% ≈ ${f1(ref * 0.92)}、積極 −20% ≈ ${f1(ref * 0.8)}）。實際請用自己的平均成本 × (1 − 停損比例)，跌破不攤平。`;
+    }
     if (code === '2609') { setT('strat-2609-bps', dynZones.bps); setT('strat-2609-price', s.price); setT('strat-2609-pb', pbNow.toFixed(2)); }
     if (code === '2603') setT('strat-2603-pb', pbNow.toFixed(2));
     if (code === '2615') setT('strat-2615-buy', `${dynZones.buyMin}–${dynZones.buyMax}`);
