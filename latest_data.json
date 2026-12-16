@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 00:58:35",
+  "last_updated": "2026-12-17 04:59:25",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
@@ -123,13 +123,13 @@
     },
     "us": {
       "symbol": "^GSPC",
-      "price": 6929.87,
+      "price": 6984.29,
       "prev_close": 6893.46,
-      "change": 36.41,
-      "change_percent": 0.53,
-      "high": 6938.36,
+      "change": 90.83,
+      "change_percent": 1.32,
+      "high": 6993.77,
       "low": 6885.91,
-      "volume": 1239598000,
+      "volume": 2741061000,
       "status": "success"
     },
     "jp": {
@@ -158,13 +158,13 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 84.17,
+      "price": 84.99,
       "prev_close": 81.78,
-      "change": 2.39,
-      "change_percent": 2.92,
-      "high": 84.27,
+      "change": 3.21,
+      "change_percent": 3.93,
+      "high": 85.07,
       "low": 81.68,
-      "volume": 11823,
+      "volume": 16066,
       "status": "success"
     }
   },
@@ -182,11 +182,11 @@
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "price": 106.53,
+      "price": 106.6,
       "prev_close": 105.72,
-      "change": 0.81,
-      "change_percent": 0.77,
-      "high": 106.58,
+      "change": 0.88,
+      "change_percent": 0.83,
+      "high": 106.65,
       "low": 105.8,
       "volume": 0,
       "status": "success"
@@ -5305,7 +5305,7 @@
           7297.49,
           7297.07,
           7066.17,
-          6927.23
+          6977.48
         ],
         "jp": [
           50750.39,
@@ -6275,7 +6275,7 @@
           7297.49,
           7297.07,
           7066.17,
-          6927.27
+          6977.15
         ],
         "jp": [
           40281.16,
@@ -6532,19 +6532,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-3",
-      "title": "深化印度市場布局！萬海航運CI8新航線啟動蒙德拉港盛大舉辦首航慶祝| 財經焦點",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10YkU3NHJkRXc2ZVJYTXpwX19peVQ0YlRaN1VKX01jWmpnNk5SOUc4S0ZvVGFuaGVyTWlqdG1CRXMybUlLai1MeVZUZXMxVFd2YzdXZTRMWHRVeWdR?oc=5",
+      "id": "live-14",
+      "title": "深化印度市場布局！萬海航運CI8新航線啟動 蒙德拉港盛大舉辦首航慶祝",
+      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQcnpvZ2R6eTgxZGhCRFExTmV3aV9tZVZiRFNZRTBQUGdyNVQtbmNOUnAxVzREOVFKX2ROT1FwdDFYUnEzbVpoWE5zcUF5YUZfU0ttRVVyVG56Y1pHdldqNWxhVFdMMEIwN1FuZGt4bm9McTlXN3RzTGhadU4zZUk3XzIxS1dJSlVma2xUQWp1Yi1Yc2NwYVlMZkgyWDdreFhHeUF5dnBSM1poWldjalVwaUZCazk0Q29XSS1XWjZEWkJibTRNYlBPOWJ0a2E3RFRvcFhseVNMUm1yNjZNbk96dTM1aTFfSTIwT1l6QnU0NGN0dEcxblVTTmduaTdZNlgtWEVNQjhLSUpuZjJxc0FYUi05cnloUEtraVpsTFRUNEtYYzlpbDU4VlRXM0ZjNGRVZG5pV2xBQnRFcHNaZG1MNTRZTmRFb29waFJydGh1SGhQT19JUlN1Y0lYNmRpcTFfOHBJRmxQZW9ZeEJ1Y3RBUm1uSTJ2bnVJV2N4T09JQ1pRdzVPeFVwdnozeHBRSXFIY29iTTVKWmFUZmMtWE82QU1UMWpRaWZNbmpqWHA5MURZb0NBckE?oc=5",
       "pubDate": "2026-12-16 18:53",
       "date": "2026-12-16 18:53",
-      "source": "太報 TaiSounds",
+      "source": "Yahoo新聞",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-41",
+      "id": "live-46",
       "title": "遠東－印度線密集度躍航商之最！萬海今啟動印度CI8新航線- 產業",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HWjFlR1JJZXdKSGlIRkxxejAyZGROaTlUV1hGNzJkc2lBOFAtb2x3dHFQZDBTbnpyQ25xNFdreVdRaUJBS2NWT2JKODBxc3JBM2drZWh5Q1NXa1AyYTln?oc=5",
       "pubDate": "2026-12-16 16:56",
@@ -6568,7 +6568,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-45",
+      "id": "live-50",
       "title": "油價跌至4個月新低！航運股綠海一片 萬海重挫逾6%",
       "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNb1k0QmpObHlUbWxITEhyWTd1cTBicmVFaHZtRWIzSEhVcDRncjd4NDFMbWR0ZDNNYTQ4SWdtRGl4TFpETXlZdl95Vk9xTGNzTDZnMjVteTlaWVNiWV9oRjQzY1hCM1lSaG00Y0tpMlU3YnFYV2NOOU9YY0NibnVvOF83dngwMW9YUUZncGlOTHFQUXdPUFl5UkV0aUdXSUtOSlhGWEVKR2ttVkJkMXVDNGtYYjFPdUVWVlJvcERrX2dndlByZnJEQjhoMkhIUTVGQ1FGUDdJUWF0MzNRdGdveWdrT2Nod05WcHBFb0ZyaGNmV0V4T1REWXZEY0hVSDNTam82ZDRaVUlySEF2UU82TnpyODRyVVFrbTFvN0tsempVd2ZGRlJpUTF2MS0zcHpMVjl2V3p6ZlRUYUZMOWc?oc=5",
       "pubDate": "2026-12-16 11:54",
@@ -6628,7 +6628,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-15",
+      "id": "live-7",
       "title": "長榮海運、鋼鐵連爆內線交易疑雲金管會回應了| 金融",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KSUoweDRmWmtiY3IwNmpvVmVONTlIZ0JISGt3UVVjaEkyTjhVbXpvN0RWTEhfT2dUMGFQbHpoOWg4RlNSQVJPOFY3YklWZWM4cWo5RFFiRHNsS0dF?oc=5",
       "pubDate": "2026-12-15 18:22",
@@ -6640,7 +6640,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-10",
+      "id": "live-8",
       "title": "張國華疑涉長榮海運、鋼鐵內線交易 金管會今天這樣說",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nbVQwc3lUUmN6djVERUMzTW9xRWotd2d3aWRIZkVnR292Q1I0dTdEclBBS0JFTDB5UHZpRWI3SU5YZjRKSWFJVVdjYno3YW1VWDZKelR3NWdKMXEzRm9sLVl6dms2TU5maTZkenlOUQ?oc=5",
       "pubDate": "2026-12-15 17:02",
@@ -6664,7 +6664,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-8",
+      "id": "live-10",
       "title": "長榮海運、鋼鐵連爆內線疑雲 律師籲主管機關與檢調釐清",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uRllUUmhRZUNKN1NPMER1M2l2R2xCdE9kVHhBLU45SXBxaWk0MmV2S052dDZsSXBPRERXLUNxci10Q3A0S0VmYmN5QWVSSVFnT0JwSlJGNTBJcXd1LTJvRUx6N3lDOUtYeGxkX0VR?oc=5",
       "pubDate": "2026-12-15 14:48",
@@ -6700,7 +6700,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-4",
+      "id": "live-3",
       "title": "從長榮海運到長榮鋼鐵：張國華「神準交易」背後的法律風險",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FZ01RWTNiZGNhd1dJNHFUMEV2NzFUU2RpMmk5dDVWcnBwQ2NpTVBVS2dLSUFfamdNXzZDUHpXbFhiRjdneS1mZzhOaw?oc=5",
       "pubDate": "2026-12-15 13:18",
