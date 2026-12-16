@@ -171,6 +171,37 @@ function cloneSimple(obj) {
   return JSON.parse(JSON.stringify(obj));
 }
 
+// 即時 RSI(14)：以資料檔近 60 根日線（Wilder 平滑，與 update_data.py 同法）加上即時現價重算。
+// 資料檔的 RSI 只含到前一次排程的收盤；這裡把「今天盤中價」當作今天的收盤價帶入。
+function calcRsiWilder(closes, period = 14) {
+  if (!closes || closes.length < period + 1) return null;
+  let ag = 0, al = 0;
+  for (let i = 1; i <= period; i++) { const d = closes[i] - closes[i - 1]; ag += Math.max(0, d); al += Math.max(0, -d); }
+  ag /= period; al /= period;
+  for (let i = period + 1; i < closes.length; i++) {
+    const d = closes[i] - closes[i - 1];
+    ag = (ag * (period - 1) + Math.max(0, d)) / period;
+    al = (al * (period - 1) + Math.max(0, -d)) / period;
+  }
+  if (al === 0) return 100;
+  return Number((100 - 100 / (1 + ag / al)).toFixed(1));
+}
+function liveRsi14(bars, price, change) {
+  if (!Array.isArray(bars) || bars.length < 20 || !(price > 0)) return null;
+  const closes = bars.map(b => b.close);
+  const last = bars[bars.length - 1];
+  const todayTw = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
+  const chg = Number.isFinite(Number(change)) ? Number(change) : null;
+  if (last.date === todayTw) {
+    closes[closes.length - 1] = price;           // 資料檔已含今天：改用即時價
+  } else {
+    const prevClose = chg === null ? null : price - chg;
+    if (prevClose !== null && Math.abs(last.close - prevClose) > 0.005) closes.push(prevClose); // 補上漏掉的前一交易日
+    if (!(chg !== null && Math.abs(chg) < 0.005 && Math.abs(price - closes[closes.length - 1]) < 0.005)) closes.push(price); // 休市日不重複計入
+  }
+  return calcRsiWilder(closes, 14);
+}
+
 function buildMergedPayload() {
   const merged = baseMarketPayload ? cloneSimple(baseMarketPayload) : {
     stocks: {},
@@ -220,6 +251,9 @@ function buildMergedPayload() {
     if (!s || !s.price) return;
     const t = s.technicals;
     if (t) {
+      const qLive = latestCnyesMap['TWS:' + code + ':STOCK'];
+      const rLive = liveRsi14(merged.tech_charts && merged.tech_charts[code], s.price, qLive && qLive.change);
+      if (rLive !== null) { t.rsi14 = rLive; t.rsi_live = true; }
       if (t.ma20) t.bias_20 = Number((((s.price - t.ma20) / t.ma20) * 100).toFixed(2));
       if (t.ma60) t.bias_60 = Number((((s.price - t.ma60) / t.ma60) * 100).toFixed(2));
       if (t.ma20 && t.ma60) {
@@ -388,15 +422,16 @@ function applyMarketDataToUI(data, options = {}) {
       const ma20 = s.technicals?.ma20 ?? '-';
       const rsi = s.technicals?.rsi14 ?? '-';
       const trend = s.technicals?.trend ?? '資料同步中';
+      const instDateLabel = inst && inst.date ? String(inst.date).replace(/^\d{4}(\d{2})(\d{2})$/, '$1/$2') : '--';
       const totLots = inst ? Math.round(inst.total_lots) : 0;
       const fLots = inst ? Math.round(inst.foreign_lots) : 0;
       const tLots = inst ? Math.round(inst.trust_lots) : 0;
       const totColor = totLots >= 0 ? 'text-rose-400' : 'text-emerald-400';
       sigTechBox.innerHTML = `
         <div><span class="text-slate-400">20MA月線:</span> <strong class="text-white font-mono">${ma20}</strong></div>
-        <div><span class="text-slate-400">RSI(14):</span> <strong class="text-amber-300 font-mono">${rsi}</strong></div>
+        <div><span class="text-slate-400">RSI(14)${s.technicals?.rsi_live ? '·即時' : ''}:</span> <strong class="text-amber-300 font-mono">${rsi}</strong></div>
         <div class="col-span-2 text-slate-300 border-t border-slate-800/80 pt-1 flex justify-between">
-          <span>三大法人: <strong class="${totColor} font-mono">${totLots >= 0 ? '+' : ''}${totLots.toLocaleString()}張</strong></span>
+          <span>三大法人<span class="text-[10px] text-slate-500">(${instDateLabel}收盤)</span>: <strong class="${totColor} font-mono">${totLots >= 0 ? '+' : ''}${totLots.toLocaleString()}張</strong></span>
           <span class="text-[10px] text-slate-400">外:${fLots >= 0 ? '+' : ''}${fLots} / 投:${tLots >= 0 ? '+' : ''}${tLots}</span>
         </div>
         <div class="col-span-2 text-[10px] text-sky-300"><i class="fa-solid fa-chart-line mr-1"></i>${trend}</div>
