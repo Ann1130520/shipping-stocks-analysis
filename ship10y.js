@@ -135,6 +135,40 @@
       { label: '各年最大', data: RS.map(function (r) { return Math.round(r.max * 10) / 10; }), borderColor: 'rgba(220,38,38,.35)', borderDash: [4, 3], borderWidth: 1, pointRadius: 0 },
       { label: '各年最小', data: RS.map(function (r) { return Math.round(r.min * 10) / 10; }), borderColor: 'rgba(220,38,38,.35)', borderDash: [4, 3], borderWidth: 1, pointRadius: 0 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { title: { display: true, text: '指數（100＝當年月平均）' } } }, plugins: { legend: { position: 'bottom' } } } }); }
   }
+
+  function renderYears(elId, focus) {
+    var el = document.getElementById(elId + '-v3'); if (!el) return;
+    var codes = ['2603', '2609', '2615'], YS = [2024, 2025, 2026], YC = { 2024: '#94a3b8', 2025: '#0284c7', 2026: '#dc2626' }, i, m;
+    var closeBy = {}; codes.forEach(function (c) { closeBy[c] = {}; D[c].labels.forEach(function (l, k) { if (l < '2026-12' && closeBy[c][l] === undefined) closeBy[c][l] = D[c].close[k]; }); });
+    var key = function (y, mm) { return y + '-' + (mm < 10 ? '0' : '') + mm; };
+    var ret = function (c, y, mm) { var a = closeBy[c][key(y, mm)], b = mm === 1 ? closeBy[c][key(y - 1, 12)] : closeBy[c][key(y, mm - 1)]; return (a !== undefined && b !== undefined) ? (a / b - 1) * 100 : null; };
+    var cum = function (c, y, mm) { var a = closeBy[c][key(y, mm)], b = closeBy[c][key(y - 1, 12)]; return (a !== undefined && b !== undefined) ? Math.round((a / b - 1) * 1000) / 10 : null; };
+    var th = 'padding:4px 6px;text-align:right;border-bottom:1px solid #cbd5e1;white-space:nowrap;font-weight:700', td = 'padding:4px 6px;text-align:right;border-bottom:1px solid #e2e8f0;white-space:nowrap';
+    var cells = function (v) { return v === null ? '<td style="' + td + ';opacity:.5">—</td>' : '<td style="' + td + ';color:' + cc(v) + '">' + sg(v) + '</td>'; };
+    var rm = {}; REVM.forEach(function (r) { rm[r[0] + '-' + r[1]] = r[2]; });
+    var html = '<div style="color:#0f2a3d" class="space-y-3">' +
+      '<div style="font-weight:900;font-size:16px">近 3 年逐月（2024、2025、2026 年）</div>' +
+      '<div style="font-size:12px;opacity:.85">不做多年統計，直接把最近三年每個月攤開看。折線＝當年「累計報酬」（以前一年 12 月底收盤為 0）；2026 年只到 11 月（12 月尚未結束）。</div>' +
+      codes.map(function (c) { return '<div style="font-weight:800;font-size:13px;color:' + COL[c] + '">' + NAME[c] + ' ' + c + (c === focus ? '（本站）' : '') + '：當年累計報酬（%）</div><div style="position:relative;height:190px"><canvas id="' + elId + '-y' + c + '"></canvas></div>'; }).join('') +
+      '<div style="font-weight:800;font-size:13px">每月報酬明細（月底對上月底）</div>' +
+      '<div style="overflow-x:auto"><table style="border-collapse:collapse;font-size:12px;min-width:760px;width:100%"><thead><tr><th style="' + th + ';text-align:left" rowspan="2">月份</th>' + codes.map(function (c) { return '<th style="' + th + ';text-align:center;color:' + COL[c] + '" colspan="3">' + NAME[c] + '</th>'; }).join('') + '</tr><tr>' + codes.map(function () { return YS.map(function (y) { return '<th style="' + th + '">' + y + '</th>'; }).join(''); }).join('') + '</tr></thead><tbody>' +
+      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (mm) { return '<tr><td style="' + td + ';text-align:left;font-weight:800">' + mm + ' 月</td>' + codes.map(function (c) { return YS.map(function (y) { return cells(ret(c, y, mm)); }).join(''); }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' +
+      '<div style="font-weight:800;font-size:13px">三家合計月營收（億元）：2024、2025、2026 年逐月</div>' +
+      '<div style="position:relative;height:220px"><canvas id="' + elId + '-yrev"></canvas></div>' +
+      '<div style="font-size:13px;line-height:1.7;background:rgba(14,165,233,.08);border:1px solid rgba(14,165,233,.35);border-radius:10px;padding:10px 12px"><b>白話讀法</b><br>' +
+      codes.map(function (c) { return NAME[c] + '：' + YS.map(function (y) { var last = y === 2026 ? 11 : 12, v = cum(c, y, last); return y + ' 年' + (y === 2026 ? '到 11 月' : '全年') + ' ' + (v === null ? '—' : sg(v)); }).join('，'); }).join('<br>') +
+      '<br>這三年的走勢與月份並不重複：同一個月在不同年份常常一年漲、一年跌，要看的是當年的運價與供需，而不是月份。月營收則是 2024 年 7–8 月衝高，2025 年逐步走低，2026 年再回升（見圖）。</div>' +
+      '<div style="font-size:11px;opacity:.7">限制：月報酬用月收盤價，不含股利；月營收為長榮＋陽明＋萬海合計（證交所月營收，FinMind 整理）；三年只是很短的樣本。</div></div>';
+    el.innerHTML = html;
+    if (typeof Chart === 'undefined') return;
+    codes.forEach(function (c) {
+      var cv = document.getElementById(elId + '-y' + c); if (!cv) return; if (cv._chart) cv._chart.destroy();
+      cv._chart = new Chart(cv, { type: 'line', data: { labels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return x + ' 月'; }), datasets: YS.map(function (y) { var arr = []; for (m = 1; m <= 12; m++) arr.push(cum(c, y, m)); return { label: y + ' 年', data: arr, borderColor: YC[y], backgroundColor: YC[y], borderWidth: y === 2026 ? 2.6 : 1.8, pointRadius: 2, tension: .15, spanGaps: false }; }) },
+        options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false }, scales: { y: { title: { display: true, text: '%' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 12 } } } } });
+    });
+    var cr = document.getElementById(elId + '-yrev');
+    if (cr) { if (cr._chart) cr._chart.destroy(); cr._chart = new Chart(cr, { type: 'line', data: { labels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return x + ' 月'; }), datasets: YS.map(function (y) { var arr = []; for (m = 1; m <= 12; m++) arr.push(rm[y + '-' + m] === undefined ? null : rm[y + '-' + m]); return { label: y + ' 年', data: arr, borderColor: YC[y], backgroundColor: YC[y], borderWidth: y === 2026 ? 2.6 : 1.8, pointRadius: 2, tension: .15 }; }) }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { title: { display: true, text: '億元' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 12 } } } } }); }
+  }
   function render(elId, focus) {
     var el = document.getElementById(elId); if (!el) return;
     var codes = ['2603', '2609', '2615'], S = {}; codes.forEach(function (c) { S[c] = calc(c); });
@@ -181,12 +215,14 @@
       '</div>' +
       '<div style="font-size:11px;opacity:.7">限制：月收盤價不含盤中高低點，實際波動更大；價格未還原股利（長榮、陽明、萬海 2021–2022 年配息很高，含息報酬較價差好）；過去走勢不代表未來。資料：Yahoo Finance 圖表 API（月線）。</div></div>';
     var bs = 'padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;border:1px solid #0284c7;';
-    el.innerHTML = '<div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><button type="button" id="' + elId + '-b1" style="' + bs + 'background:#0284c7;color:#fff">近 10 年走勢</button><button type="button" id="' + elId + '-b2" style="' + bs + 'background:#fff;color:#0284c7">月份規律（1–12 月）</button></div>' +
-      '<div id="' + elId + '-v1">' + html + '</div><div id="' + elId + '-v2" style="display:none"></div>';
-    var b1 = document.getElementById(elId + '-b1'), b2 = document.getElementById(elId + '-b2'), v1 = document.getElementById(elId + '-v1'), v2 = document.getElementById(elId + '-v2');
+    el.innerHTML = '<div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><button type="button" id="' + elId + '-b1" style="' + bs + 'background:#0284c7;color:#fff">近 10 年走勢</button><button type="button" id="' + elId + '-b2" style="' + bs + 'background:#fff;color:#0284c7">月份規律（1–12 月）</button><button type="button" id="' + elId + '-b3" style="' + bs + 'background:#fff;color:#0284c7">近 3 年逐月（2024–2026）</button></div>' +
+      '<div id="' + elId + '-v1">' + html + '</div><div id="' + elId + '-v2" style="display:none"></div><div id="' + elId + '-v3" style="display:none"></div>';
+    var b1 = document.getElementById(elId + '-b1'), b2 = document.getElementById(elId + '-b2'), b3 = document.getElementById(elId + '-b3'), v1 = document.getElementById(elId + '-v1'), v2 = document.getElementById(elId + '-v2'), v3 = document.getElementById(elId + '-v3');
     var on = 'background:#0284c7;color:#fff', off = 'background:#fff;color:#0284c7';
-    b1.onclick = function () { v1.style.display = ''; v2.style.display = 'none'; b1.style.cssText = bs + on; b2.style.cssText = bs + off; };
-    b2.onclick = function () { v1.style.display = 'none'; v2.style.display = ''; b1.style.cssText = bs + off; b2.style.cssText = bs + on; renderMonth(elId, focus); };
+    var show = function (k) { v1.style.display = k === 1 ? '' : 'none'; v2.style.display = k === 2 ? '' : 'none'; v3.style.display = k === 3 ? '' : 'none'; b1.style.cssText = bs + (k === 1 ? on : off); b2.style.cssText = bs + (k === 2 ? on : off); b3.style.cssText = bs + (k === 3 ? on : off); };
+    b1.onclick = function () { show(1); };
+    b2.onclick = function () { show(2); renderMonth(elId, focus); };
+    b3.onclick = function () { show(3); renderYears(elId, focus); };
     if (window._shipvolMode && window._shipvolMode[elId] === 2) { b2.onclick(); return; }
     if (typeof Chart === 'undefined') return;
     var cv = document.getElementById(elId + '-cv'); if (!cv) return;
