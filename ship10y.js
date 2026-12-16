@@ -21,6 +21,22 @@
       up10: r.filter(function (x) { return x >= 0.1; }).length, dn10: r.filter(function (x) { return x <= -0.1; }).length, n: r.length,
       yret: yret, years: ys, now: cl[n - 1] };
   }
+  var PH = [
+    { n: '①', a: '2017-01', b: '2019-12', c: 'rgba(148,163,184,.18)', t: '盤整期（2017–2019）', d: '供需大致平衡，運價與股價小幅起伏；三檔股價多在低檔區間內來回。' },
+    { n: '②', a: '2020-01', b: '2020-06', c: 'rgba(239,68,68,.20)', t: '疫情初期（2020 上半年）', d: '封城使需求驟降、航商大量停航減班，股價在 2020 年 3 月見到 10 年低點。' },
+    { n: '③', a: '2020-07', b: '2021-09', c: 'rgba(251,191,36,.25)', t: '供需皆緊、運價暴漲（2020 下半年–2021 年 9 月）', d: '需求回補、塞港缺櫃、供應鏈壓力上升，運價飆升；股價在 2021 年 6 月到達 10 年高點。' },
+    { n: '④', a: '2021-10', b: '2023-12', c: 'rgba(59,130,246,.15)', t: '運價崩落、股價回吐（2021 年 10 月–2023 年）', d: '塞港紓解、需求轉弱、新船陸續交付，運價與獲利大幅下滑；股價最大回檔都落在這段。' },
+    { n: '⑤', a: '2024-01', b: '2026-12', c: 'rgba(16,185,129,.15)', t: '紅海繞道後的回升（2024 年起）', d: '紅海航線受阻、船隊繞道好望角，有效運力被吃掉，股價從低檔回升，但仍遠低於 2021 年高點。' }
+  ];
+  var bandPlugin = { id: 'phaseBands', beforeDatasetsDraw: function (chart) {
+    var ctx = chart.ctx, xs = chart.scales.x, ca = chart.chartArea, lab = chart.data.labels;
+    PH.forEach(function (p) {
+      var i0 = lab.indexOf(p.a), i1 = lab.indexOf(p.b); if (i0 < 0 || i1 < 0) return;
+      var x0 = xs.getPixelForValue(i0), x1 = xs.getPixelForValue(Math.min(i1 + 1, lab.length - 1)); if (i1 + 1 >= lab.length) x1 = ca.right;
+      ctx.save(); ctx.fillStyle = p.c; ctx.fillRect(x0, ca.top, x1 - x0, ca.bottom - ca.top);
+      ctx.fillStyle = '#0f2a3d'; ctx.font = 'bold 14px sans-serif'; ctx.textAlign = 'center'; ctx.fillText(p.n, (x0 + x1) / 2, ca.top + 16); ctx.restore();
+    });
+  } };
   var f1 = function (x) { return (Math.round(x * 10) / 10).toFixed(1); };
   var sg = function (x) { return (x > 0 ? '+' : '') + f1(x) + '%'; };
   var cc = function (x) { return x > 0 ? '#dc2626' : x < 0 ? '#059669' : '#0f2a3d'; };
@@ -32,7 +48,8 @@
     var html = '<div style="color:#0f2a3d" class="space-y-3">' +
       '<div style="font-weight:900;font-size:16px">近 10 年航運股波動（2017/01–2026/12，月收盤價）</div>' +
       '<div style="font-size:12px;opacity:.8">三檔都以 2017 年 1 月月底收盤價 = 100 比較（縱軸為對數刻度，漲跌幅度才看得清楚）。</div>' +
-      '<div style="position:relative;height:300px"><canvas id="' + elId + '-cv"></canvas></div>' +
+      '<div style="position:relative;height:320px"><canvas id="' + elId + '-cv"></canvas></div>' +
+      '<div style="font-size:12px;line-height:1.65;border-top:1px dashed #cbd5e1;padding-top:6px">' + PH.map(function (p) { return '<div><b>' + p.n + ' ' + p.t + '：</b>' + p.d + '</div>'; }).join('') + '<div style="opacity:.7">階段劃分是依 10 年股價高低點與公開的產業事件（疫情、塞港、新船交付、紅海繞道）做的人工歸納，不是統計檢定；底色區間以月份為單位。</div></div>' +
       '<div style="overflow-x:auto"><table style="border-collapse:collapse;font-size:12px;min-width:640px;width:100%"><thead><tr>' +
       ['公司', '10 年低點', '10 年高點', '高點 ÷ 低點', '現價距高點', '最大回檔', '年化波動', '單月最大漲', '單月最大跌', '單月漲跌逾 10% 次數'].map(function (h, i) { return '<th style="' + th + (i === 0 ? ';text-align:left' : '') + '">' + h + '</th>'; }).join('') +
       '</tr></thead><tbody>' +
@@ -64,7 +81,7 @@
     if (typeof Chart === 'undefined') return;
     var cv = document.getElementById(elId + '-cv'); if (!cv) return;
     if (cv._chart) cv._chart.destroy();
-    cv._chart = new Chart(cv, { type: 'line', data: { labels: D['2603'].labels,
+    cv._chart = new Chart(cv, { type: 'line', plugins: [bandPlugin], data: { labels: D['2603'].labels,
       datasets: codes.map(function (c) { var base = D[c].close[0]; return { label: NAME[c] + ' ' + c, data: D[c].close.map(function (p) { return Math.round(p / base * 1000) / 10; }),
         borderColor: COL[c], backgroundColor: COL[c], borderWidth: c === focus ? 3 : 1.6, pointRadius: 0, tension: .15 }; }) },
       options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
