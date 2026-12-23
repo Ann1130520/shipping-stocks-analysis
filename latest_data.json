@@ -1,66 +1,66 @@
 {
-  "last_updated": "2026-12-24 02:56:44",
+  "last_updated": "2026-12-24 06:49:41",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
       "price": 256.5,
-      "prev_close": 262.0,
-      "change": -5.5,
-      "change_percent": -2.1,
+      "prev_close": 259.5,
+      "change": -3.0,
+      "change_percent": -1.16,
       "high": 260.0,
       "low": 255.5,
       "volume": 5416078,
       "status": "success",
       "technicals": {
-        "ma5": 253.7,
-        "ma20": 255.82,
-        "ma60": 253.94,
-        "ma240": 219.37,
-        "bias_20": 0.27,
-        "bias_60": 1.01,
-        "rsi14": 53.7,
+        "ma5": 256.3,
+        "ma20": 256.02,
+        "ma60": 254.17,
+        "ma240": 219.64,
+        "bias_20": 0.19,
+        "bias_60": 0.92,
+        "rsi14": 51.3,
         "trend": "多頭排列 (站上月線與季線)"
       }
     },
     "2609": {
       "symbol": "2609.TW",
       "price": 60.2,
-      "prev_close": 60.3,
-      "change": -0.1,
-      "change_percent": -0.17,
+      "prev_close": 60.8,
+      "change": -0.6,
+      "change_percent": -0.99,
       "high": 61.2,
       "low": 59.8,
       "volume": 9788060,
       "status": "success",
       "technicals": {
-        "ma5": 58.84,
-        "ma20": 57.29,
-        "ma60": 59.38,
-        "ma240": 55.29,
-        "bias_20": 5.08,
-        "bias_60": 1.38,
-        "rsi14": 59.6,
+        "ma5": 59.74,
+        "ma20": 57.51,
+        "ma60": 59.39,
+        "ma240": 55.3,
+        "bias_20": 4.68,
+        "bias_60": 1.36,
+        "rsi14": 57.2,
         "trend": "短期轉強 (站上20MA月線)"
       }
     },
     "2615": {
       "symbol": "2615.TW",
       "price": 102.5,
-      "prev_close": 104.0,
-      "change": -1.5,
-      "change_percent": -1.44,
+      "prev_close": 105.0,
+      "change": -2.5,
+      "change_percent": -2.38,
       "high": 105.0,
       "low": 101.5,
       "volume": 4725913,
       "status": "success",
       "technicals": {
-        "ma5": 99.98,
-        "ma20": 100.88,
-        "ma60": 108.87,
-        "ma240": 90.8,
-        "bias_20": 1.61,
-        "bias_60": -5.85,
-        "rsi14": 53.3,
+        "ma5": 101.88,
+        "ma20": 100.97,
+        "ma60": 108.65,
+        "ma240": 90.9,
+        "bias_20": 1.52,
+        "bias_60": -5.66,
+        "rsi14": 49.9,
         "trend": "短期轉強 (站上20MA月線)"
       }
     }
@@ -69,21 +69,21 @@
     "2330": {
       "symbol": "2330.TW",
       "price": 2065.0,
-      "prev_close": 2195.0,
-      "change": -130.0,
-      "change_percent": -5.92,
+      "prev_close": 2145.0,
+      "change": -80.0,
+      "change_percent": -3.73,
       "high": 2135.0,
       "low": 2060.0,
       "volume": 25710345,
       "status": "success",
       "technicals": {
-        "ma5": 2115.0,
-        "ma20": 2152.75,
-        "ma60": 2293.0,
-        "ma240": 2180.4,
-        "bias_20": -4.08,
-        "bias_60": -9.94,
-        "rsi14": 48.5,
+        "ma5": 2124.0,
+        "ma20": 2148.5,
+        "ma60": 2286.17,
+        "ma240": 2182.71,
+        "bias_20": -3.89,
+        "bias_60": -9.67,
+        "rsi14": 43.1,
         "trend": "均線下方弱勢整理"
       }
     },
@@ -123,13 +123,13 @@
     },
     "us": {
       "symbol": "^GSPC",
-      "price": 7360.91,
+      "price": 7378.44,
       "prev_close": 7318.07,
-      "change": 42.84,
-      "change_percent": 0.59,
-      "high": 7362.21,
+      "change": 60.37,
+      "change_percent": 0.82,
+      "high": 7380.31,
       "low": 7301.82,
-      "volume": 960454184,
+      "volume": 2125244000,
       "status": "success"
     },
     "jp": {
@@ -149,8 +149,8 @@
       "prev_close": 6173.03,
       "change": 68.47,
       "change_percent": 1.11,
-      "high": 6261.96,
-      "low": 6187.53,
+      "high": 0.0,
+      "low": 0.0,
       "volume": 0,
       "status": "success"
     }
@@ -158,23 +158,23 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 88.47,
-      "prev_close": 91.34,
-      "change": -2.87,
-      "change_percent": -3.14,
+      "price": 88.3,
+      "prev_close": 88.45,
+      "change": -0.15,
+      "change_percent": -0.17,
       "high": 91.48,
       "low": 87.91,
-      "volume": 23980,
+      "volume": 27036,
       "status": "success"
     }
   },
   "macro_indicators": {
     "usdtwd": {
       "symbol": "USDTWD=X",
-      "price": 33.06,
+      "price": 33.05,
       "prev_close": 33.09,
-      "change": -0.03,
-      "change_percent": -0.09,
+      "change": -0.04,
+      "change_percent": -0.12,
       "high": 33.16,
       "low": 33.03,
       "volume": 0,
@@ -182,10 +182,10 @@
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "price": 106.35,
+      "price": 106.34,
       "prev_close": 106.11,
-      "change": 0.24,
-      "change_percent": 0.23,
+      "change": 0.23,
+      "change_percent": 0.22,
       "high": 106.47,
       "low": 105.97,
       "volume": 0,
@@ -536,24 +536,6 @@
   ],
   "tech_charts": {
     "2603": [
-      {
-        "date": "2026-09-24",
-        "open": 240.5,
-        "high": 243.0,
-        "low": 239.0,
-        "close": 243.0,
-        "volume": 4851283,
-        "ma5": 242.2,
-        "ma20": 236.7,
-        "ma60": 219.64,
-        "bb_upper": 245.48,
-        "bb_lower": 227.92,
-        "k": 81.86,
-        "d": 77.61,
-        "macd_dif": 4.64,
-        "macd_dem": 4.74,
-        "macd_osc": -0.1
-      },
       {
         "date": "2026-09-29",
         "open": 244.0,
@@ -1615,27 +1597,27 @@
         "macd_dif": 0.27,
         "macd_dem": 0.1,
         "macd_osc": 0.17
+      },
+      {
+        "date": "2026-12-23",
+        "open": 259.0,
+        "high": 260.0,
+        "low": 255.5,
+        "close": 256.5,
+        "volume": 5355314,
+        "ma5": 256.3,
+        "ma20": 256.02,
+        "ma60": 254.17,
+        "bb_upper": 268.7,
+        "bb_lower": 243.35,
+        "k": 67.99,
+        "d": 57.97,
+        "macd_dif": 0.36,
+        "macd_dem": 0.15,
+        "macd_osc": 0.21
       }
     ],
     "2609": [
-      {
-        "date": "2026-09-24",
-        "open": 59.9,
-        "high": 60.2,
-        "low": 59.0,
-        "close": 59.6,
-        "volume": 11991818,
-        "ma5": 60.48,
-        "ma20": 59.04,
-        "ma60": 54.92,
-        "bb_upper": 61.97,
-        "bb_lower": 56.11,
-        "k": 48.42,
-        "d": 59.09,
-        "macd_dif": 1.2,
-        "macd_dem": 1.34,
-        "macd_osc": -0.14
-      },
       {
         "date": "2026-09-29",
         "open": 59.6,
@@ -2697,27 +2679,27 @@
         "macd_dif": 0.21,
         "macd_dem": -0.35,
         "macd_osc": 0.56
+      },
+      {
+        "date": "2026-12-23",
+        "open": 60.9,
+        "high": 61.2,
+        "low": 59.8,
+        "close": 60.2,
+        "volume": 9725622,
+        "ma5": 59.74,
+        "ma20": 57.52,
+        "ma60": 59.39,
+        "bb_upper": 60.7,
+        "bb_lower": 54.33,
+        "k": 82.86,
+        "d": 74.09,
+        "macd_dif": 0.35,
+        "macd_dem": -0.21,
+        "macd_osc": 0.56
       }
     ],
     "2615": [
-      {
-        "date": "2026-09-24",
-        "open": 113.5,
-        "high": 116.0,
-        "low": 112.5,
-        "close": 115.5,
-        "volume": 6246222,
-        "ma5": 116.6,
-        "ma20": 114.55,
-        "ma60": 98.49,
-        "bb_upper": 119.85,
-        "bb_lower": 109.25,
-        "k": 46.1,
-        "d": 54.25,
-        "macd_dif": 3.46,
-        "macd_dem": 4.36,
-        "macd_osc": -0.9
-      },
       {
         "date": "2026-09-29",
         "open": 116.5,
@@ -3779,27 +3761,27 @@
         "macd_dif": -1.5,
         "macd_dem": -2.29,
         "macd_osc": 0.79
+      },
+      {
+        "date": "2026-12-23",
+        "open": 104.5,
+        "high": 105.0,
+        "low": 101.5,
+        "close": 102.5,
+        "volume": 4694163,
+        "ma5": 101.88,
+        "ma20": 100.97,
+        "ma60": 108.65,
+        "bb_upper": 107.29,
+        "bb_lower": 94.66,
+        "k": 73.56,
+        "d": 61.13,
+        "macd_dif": -1.27,
+        "macd_dem": -2.09,
+        "macd_osc": 0.82
       }
     ],
     "2330": [
-      {
-        "date": "2026-09-24",
-        "open": 2480.0,
-        "high": 2490.0,
-        "low": 2470.0,
-        "close": 2475.0,
-        "volume": 13043734,
-        "ma5": 2475.0,
-        "ma20": 2432.5,
-        "ma60": 2401.83,
-        "bb_upper": 2506.7,
-        "bb_lower": 2358.3,
-        "k": 71.16,
-        "d": 60.06,
-        "macd_dif": 18.95,
-        "macd_dem": 12.69,
-        "macd_osc": 6.26
-      },
       {
         "date": "2026-09-29",
         "open": 2475.0,
@@ -4861,6 +4843,24 @@
         "macd_dif": -38.25,
         "macd_dem": -48.38,
         "macd_osc": 10.13
+      },
+      {
+        "date": "2026-12-23",
+        "open": 2125.0,
+        "high": 2135.0,
+        "low": 2060.0,
+        "close": 2065.0,
+        "volume": 24032203,
+        "ma5": 2124.0,
+        "ma20": 2148.5,
+        "ma60": 2286.17,
+        "bb_upper": 2340.91,
+        "bb_lower": 1956.09,
+        "k": 58.96,
+        "d": 51.91,
+        "macd_dif": -40.02,
+        "macd_dem": -46.71,
+        "macd_osc": 6.69
       }
     ]
   },
@@ -5305,7 +5305,7 @@
           7297.07,
           7066.17,
           7301.33,
-          7362.22
+          7378.44
         ],
         "jp": [
           50339.48,
@@ -6275,7 +6275,7 @@
           7297.07,
           7066.17,
           7301.33,
-          7362.15
+          7378.44
         ],
         "jp": [
           39894.54,
@@ -6508,7 +6508,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-30",
+      "id": "live-6",
+      "title": "市場估「長榮海運」年終10個月以上 民眾：羨慕 | TVBS",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mMnJNSU5kZXdMMThlRFcxdTAwU0lNMndzcWVQb2l3b3BGU3BsdHdjUHZURjJxQ2FVNFdmMnd1Nk1FSFZiam1HRkZ2MGZLTHF4dzhBUDdn?oc=5",
+      "pubDate": "2026-12-21 23:17",
+      "date": "2026-12-21 23:17",
+      "source": "LINE TODAY",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-29",
       "title": "南美東岸線運價四周內漲七成　攬貨公司認為是因船東減班所致",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5eElQVUVYTUJhSHFRNXljb3ppNko0WVFTaEMtcmVqWlZxZVB0d1llRGg2R3dJZ1Z1dXQwMkFhREZfdEYtLWVaVkFIaUZXN01fWFHSAVBBVV95cUxPS0pZWXJFazZCLWowUU1Sb0xXTVk0TmpnRHItclM2SDlqNDg2akVhLTg2dXh1dHdUbDdKcGpoTHpBU3JrWkNQemR2Y09EUmtTTA?oc=5",
       "pubDate": "2026-12-21 22:04",
@@ -6520,7 +6532,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-44",
+      "id": "live-43",
       "title": "萬海向黃埔文沖訂購6艘2500箱貨櫃船　明年台船恢復接單鎖定該級船",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Um1TWlh2dDZCRGxmbzdZd3pSRGR4a0ZpUlNBSHZ0WFhlN2pkNFZkaEpnaXdBQi1qY0dLZWZvX3hIS3VtQ1VaZUtfZVppeVBlVHfSAVBBVV95cUxQd1hYZXZERWc4WFU2Y3kxSE56RGtrY3lISlNRUXZsS1ZNUzBLLUR0UVphV3F4RGlHMnpFS0ZOSW45bldCWWc0RDdGUzNHNzZqNg?oc=5",
       "pubDate": "2026-12-21 20:52",
@@ -6556,7 +6568,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-22",
+      "id": "live-23",
       "title": "SCFI漲至3812.91點，長榮等貨櫃三雄盤中同步走高-財經焦點情報站",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2F3dkE0UGtHWlBpSC1JZTg5Vy05T0xwWUJFVUxzM1dYd0ZBT3Fxak5WTmZ5UldfdFRReDZXUXFnRWxLeTdzMjdpN25SOHpPLWhaV3o5ajkzOWptN1l6WWxCdDBQUGJFZC1NS1NtV3FZUWg2ckpTYzgxV0xyMHNCN3V3?oc=5",
       "pubDate": "2026-12-21 13:20",
@@ -6568,7 +6580,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-24",
+      "id": "live-25",
       "title": "歐美線長約價看漲！貨櫃三雄點火航運股",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xbGV4cWdWaE41V19BS2RQTXgyV2R0eldlYkdFMEIzLWtCM3RnSEd4OUtudkI3MUVpa0Q5NU42Y2tHd2R2QUNEQ2VrVQ?oc=5",
       "pubDate": "2026-12-21 11:27",
@@ -6580,7 +6592,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-17",
+      "id": "live-18",
       "title": "SCFI連4漲、運價看俏！「貨櫃三雄」齊揚帆帶飛概念股 法人目標價、EPS一次看",
       "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQU25fMVNRajJRdkpkTG0xZmx1SDJIRmdtc1hwWW1zWXloemphZXNBQTBUdjhiUjdBUnZRZnczcFR1dU4wR1VEQVAtcXV3dXhkNjZ2ZldrV3d5MHZyS255WURXTkFVVjR2NHZkTkE0akpIcThaVlpMNVhhUS1jSmlIeGNqU2JJN1BablA4SWZMZEJJbW8xeFJZZHBIcVJCUWdZSWlaWHF6WkdCdUFTVXBJR1FlQjhTS25FQXg1UXJGdnFZMzNnV3NPWDVVZl80NTg3MER2X1BNWGNsZUFidUhMNjkyazlFVl9rSEtVRF8xdXU1UlNZU0U2aWs2VUdNRTN3VGJBS0xhRjNnLTF6cnJwU0NsTHgzNUpMQlFRbG1rU2J1SlJWSjBSb0tiSXlQTGdJYWxuTHdINGFWU3ZVVGlaTmlsX2xmTlgtN2NWQW9QNklKSjdGQW5YUy1ZRTJnNUVkbmN0OUN2Z1FHVUxCRzdnQ0NuT1hxbFRXb1BJ?oc=5",
       "pubDate": "2026-12-21 11:22",
@@ -6604,7 +6616,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-21",
+      "id": "live-22",
       "title": "《產業》貨櫃運價漲勢擴大 SCFI連四周走揚、美西線漲幅突破6%",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVRKdzhqMjZTc29DZG9ZdjlvZEdqeGVqSjVWdEc4anI0MHFNYjBVWlNZRmtUSGdTb3BUeHNJUjJwdlE4SnQzbjBQazhwU0VRbDF3a0tjTDljRG1BbkZLQm5tcnpBeTNtVURlNENReGEzWk1uR0l5MW50clpWWEhQMzVCTTRVbDFO?oc=5",
       "pubDate": "2026-12-21 08:24",
@@ -6616,7 +6628,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-8",
+      "id": "live-9",
       "title": "長榮海運年終獎金估逾十個月",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iSnY3N2NsZ25iRWd3M05IbG5JYU4zYjlxU3B0M2IyLUstZHdNSXhWNVVQTUxNX3c4X2kzbjhjSzR2eTZqclVxZ09HNmFOeXVyMlYwSFZB0gFWQVVfeXFMTWJKdjc3Y2xnbmJFZ3czTkhsbklhTjNiOXFTcHQzYjItSy1kd01JeFY1VVBNTE1fdzhfaTNuOGNLNHZ5NmpyVXFnT0c2YU55dXIyVjBIVkE?oc=5",
       "pubDate": "2026-12-21 01:57",
@@ -6628,7 +6640,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-61",
+      "id": "live-60",
       "title": "討論牆 | 貨櫃三雄齊揚萬海漲逾5% 台股終場上漲141點",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USURlMEY3UTZPeVdnU3dEejdoWC04ZjRrWDY5ZWVVdzVqS2VzaV95VWNXeWllUW9qcVkzVXBZYzNWS0ZTcC1sMjRfdjYtOTZpSS11OGU1S1A4NFNkSHM4WjV0eGg?oc=5",
       "pubDate": "2026-12-20 15:37",
@@ -6640,19 +6652,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-28",
+      "id": "live-21",
       "title": "SCFI運價連四紅 貨櫃三雄年前拉貨撐市況",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeXhLam81WVc2cjlsNkdWbDFCeHlWNV9wSVZ2U3hFMG1XSkxfZ3kyR0l3cDFOQndfRE1QVVNoYlRWdk5MbmV3Z3g3MjdGWDdSUWVDTENTajRCQkduQjdTbjJLcnE2eVhmOEJndEJYTEpkY1Z3c0c1MkllcEVJeDFvTkNTaTRocG9KekNxM2llV0piUkdydzIxM05CVXFOR3pneFpDX2h0Z1pVQ3Mtb1dBZG5wUk5RMXRRcEd5by13WW5tdmxNSkh6RHl3OU5rY2wyX3pzVmkyZWxfb3FBVXB4ZHgzNGpfQlBPY2d6MDNNWkFmYWtzbkZsT1VYa25wNXg3c2QwMVRVR19FdjRfeEx1UWJnQmV3cVR6MkE?oc=5",
-      "pubDate": "2026-12-19 10:13",
-      "date": "2026-12-19 10:13",
-      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjd1UXZ4U0RFOXpfVXJhTDU3OGdPUU1vLWdKcEloMWJVMkdkdEt6RWtSOEg3OXBxT2xTSnB2YnZhNnN6YnF5cG92dXVVNEJqYWVqN2d1ak9jbF9mVmpmeC04Z0xfaWFlU1FVRHphLW03Rkh4OFpjVFE1SHd1YzRCZA?oc=5",
+      "pubDate": "2026-12-19 09:56",
+      "date": "2026-12-19 09:56",
+      "source": "PChome Online 股市",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-18",
+      "id": "live-17",
       "title": "歐亞航線運價飆漲 15% 全球貨櫃運價指數上揚近 6% - 商傳媒",
       "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQVXNsQUNQUnVHaVRxLW1TLWlYcEw0d0RWOHJEOGxZay10VnNaSW44LTM1ZEpjM1F6dHNMaV9BdjBTNkU1dkxsTkJVandNeVctU2hJa3M0YWRaVnI2YnBRazdlZEVtTFFDUktRNi1hNjRHMkVIbjVKMHpjZHZPRjhlZHY0S1p1OVV4OG9EbXgwWVFYS05DWEhlMmFWN3prRzlFeU43ZnZ0Vi10ZDlXZk1qaVhzWlVTSC1aVkpQU19zVl9CRWJQY011cFFZRjE1bERrb3BYbkdLY2xxUnVlb1RidEJTUEJodXVQUy1halRVTDlQTXRLanU2dHVnX3pFYUZmWDVLWW5tU0tPN3k2VHhyVkNBRE1xNGxZVURGclUwRWpoZV9zdVlnYVFxVXhGR0REU2xHYWRPRS1VbDc0eERuZTJpWDYxUXRhQTVTVUFlb09MQjVldEFRN1RCdw?oc=5",
       "pubDate": "2026-12-19 08:03",
@@ -6676,7 +6688,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-23",
+      "id": "live-24",
       "title": "德魯里報歐美線運價除美西外皆漲、歐地線下周續漲　SCFI上漲2.62%",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03Q2xhamc5UlFRN0tLLU1pWTNhUEFqNlltbXBkbHZPT3Y2UFN6dUc5akRlY3h2VmN2QTdFSzBNX1FhcUhyUFZ1SG9pNmduMFAteHfSAVBBVV95cUxQTGgzbHNSSnBuRnVvcWJnRlkyMkhKb0p6b25pTm9kZ1pLNmFnYVNKaHJSNUV5ZnlxdTA1Nm5JZWdJbzBjVlNNTGJIdmMzWUtxVw?oc=5",
       "pubDate": "2026-12-18 15:34",
@@ -6700,7 +6712,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-3",
+      "id": "live-46",
       "title": "萬海航運全新 CI8 航線啟動",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vZVdTZFJHaXhfZDRNSzlSaVhlQlFmQndyVmFrcnhLaGZUcVY5V3I1X1VOckN2Vzl1QVZ1cnBZSEhEdmRoZUJIT1p3eWVlcGRUY0s4dw?oc=5",
       "pubDate": "2026-12-17 12:23",
@@ -6712,7 +6724,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-13",
+      "id": "live-12",
       "title": "陽明海運公布2027年東西向航線服務網絡以經蘇伊士運河航行為規劃基礎",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aSHBKTVl1NzBlOWZuazJXSXg5a3pDcFVUMVRDZG9sZEhuY1hGbW9BM3hLMDdHT0hxeW96ODRHSWZ6WjZNWFJfcUQ4WmdMTHhFNTN2Yg?oc=5",
       "pubDate": "2026-12-16 12:09",
@@ -6721,18 +6733,6 @@
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-51",
-      "title": "【即時新聞】萬海(2615)跌逾6%引爆賣壓，這「3檔航運概念股」大戶籌碼急撤！",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnZHcXVSdW9EZWZLSnNWOVNHeTZ2S3loakxSY2pLclhVWmc0WXdfLURLRWVQRHRFZGFNN2gzVVRpRmVyRmhJLTdUVEFvd2xmMFVLRGwwR3FRVnlXUHlraGhOMjcwMXlLTEpHbW0zeTZXX28zNjZlSW5KbVFmT0FoNTh1eWI2aDhlS1QzMkcyNnc?oc=5",
-      "pubDate": "2026-12-16 11:24",
-      "date": "2026-12-16 11:24",
-      "source": "CMoney投資網誌",
-      "sentiment": "bear",
-      "sentimentLabel": "偏空警訊",
-      "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     }
   ]
