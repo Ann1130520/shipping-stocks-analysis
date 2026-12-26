@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 01:37:37",
+  "last_updated": "2026-12-27 05:41:13",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
@@ -9,7 +9,7 @@
       "change_percent": -0.19,
       "high": 259.5,
       "low": 255.5,
-      "volume": 4854259,
+      "volume": 4867416,
       "status": "success",
       "technicals": {
         "ma5": 257.1,
@@ -30,7 +30,7 @@
       "change_percent": 0.33,
       "high": 60.8,
       "low": 60.1,
-      "volume": 8391708,
+      "volume": 8405504,
       "status": "success",
       "technicals": {
         "ma5": 60.08,
@@ -51,7 +51,7 @@
       "change_percent": 0.49,
       "high": 103.5,
       "low": 102.5,
-      "volume": 2964090,
+      "volume": 2965552,
       "status": "success",
       "technicals": {
         "ma5": 102.6,
@@ -74,7 +74,7 @@
       "change_percent": 2.66,
       "high": 2140.0,
       "low": 2095.0,
-      "volume": 14446983,
+      "volume": 14491244,
       "status": "success",
       "technicals": {
         "ma5": 2130.0,
@@ -95,7 +95,7 @@
       "change_percent": 2.53,
       "high": 89.7,
       "low": 88.2,
-      "volume": 74884759,
+      "volume": 75187897,
       "status": "success",
       "technicals": {
         "ma5": 89.34,
@@ -158,13 +158,13 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 88.22,
+      "price": 87.94,
       "prev_close": 88.22,
-      "change": 0.0,
-      "change_percent": 0.0,
+      "change": -0.28,
+      "change_percent": -0.32,
       "high": 88.51,
       "low": 87.41,
-      "volume": 18920,
+      "volume": 18922,
       "status": "success"
     }
   },
@@ -201,7 +201,7 @@
       "change_percent": 1.8,
       "high": 68.6,
       "low": 66.6,
-      "volume": 2952087,
+      "volume": 2960293,
       "status": "success"
     },
     "2637": {
@@ -212,7 +212,7 @@
       "change_percent": 0.68,
       "high": 89.6,
       "low": 88.1,
-      "volume": 1016365,
+      "volume": 1016592,
       "status": "success"
     },
     "2605": {
@@ -223,7 +223,7 @@
       "change_percent": 2.03,
       "high": 32.6,
       "low": 31.75,
-      "volume": 2065112,
+      "volume": 2071220,
       "status": "success"
     }
   },
@@ -6532,7 +6532,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-51",
+      "id": "live-50",
       "title": "萬海逆勢走跌萌生做空念頭！他想拿5000元試水溫 過來人揭認售權證操作眉角",
       "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQaDBneFg0aXhjRDdhMmpWcFZIRmpEYnptUE0weXRtcDZReFBiTkZYTFV0S1hGOHN3NHJVeDFfR1ROZXJvalVtQkREeDA4ak82b3JrNlVnRGQ4VHZIZmtSOXM0U2xZbWhwNGZndi1aOW50N3NDWHZ2aUNoWjZNdkhmMmFMR2F0RnVWLVVvOHE2dnJpdFRPV2c1ZjZ6UElERUlSRVhTNVk3NlVMRmVDYXlqSUpZV3lFSG83dEVhd3BuY280VXRKSTlaLWpvU3RKOWh6NXVuYjFIT2U3YTdJWWE1bTltMFV5Y0Q2WWJDOTdWMnZqOHQ0WUdLcGg1SGc1ejNscUJGejRVXzNLcnVLRXFtU0xjcTloTE1feXlFQWNheG5CbC1kZVBHSTVtWU01clMxWXR3cmJFVUo0b2U4Zng0TlpvdlpSb1BrN0x4WVoxYXNsOVozUGdXb1k2TXFVbGJWSjdOZ3ZqUU9HazRvcmpPV2xkVU5wVlFWZnBtZXR4c3g1a2QweV80RUVIZXlYT2NVSW5QVXhHQzRvV3ZkTzMzU3BLem01WW92Y05BOERhdVNyYW41bGNIb1djTWwzTEg3WktoMGZ6c3k1N0FRWmNWSnZNREJsWnM?oc=5",
       "pubDate": "2026-12-25 11:53",
@@ -6568,7 +6568,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-45",
+      "id": "live-46",
       "title": "萬海向黃埔文沖訂購6艘2500箱貨櫃船　明年台船恢復接單鎖定該級船",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Um1TWlh2dDZCRGxmbzdZd3pSRGR4a0ZpUlNBSHZ0WFhlN2pkNFZkaEpnaXdBQi1qY0dLZWZvX3hIS3VtQ1VaZUtfZVppeVBlVHfSAVBBVV95cUxQd1hYZXZERWc4WFU2Y3kxSE56RGtrY3lISlNRUXZsS1ZNUzBLLUR0UVphV3F4RGlHMnpFS0ZOSW45bldCWWc0RDdGUzNHNzZqNg?oc=5",
       "pubDate": "2026-12-21 20:52",
@@ -6724,7 +6724,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-54",
+      "id": "live-53",
       "title": "【即時新聞】萬海(2615)跌逾6%引爆賣壓，這「3檔航運概念股」大戶籌碼急撤！",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnZHcXVSdW9EZWZLSnNWOVNHeTZ2S3loakxSY2pLclhVWmc0WXdfLURLRWVQRHRFZGFNN2gzVVRpRmVyRmhJLTdUVEFvd2xmMFVLRGwwR3FRVnlXUHlraGhOMjcwMXlLTEpHbW0zeTZXX28zNjZlSW5KbVFmT0FoNTh1eWI2aDhlS1QzMkcyNnc?oc=5",
       "pubDate": "2026-12-16 16:00",
