@@ -25,7 +25,8 @@
     x.style.cssText = "border:0;border-radius:999px;padding:8px 16px;background:#fff;color:#075985;font-weight:700;cursor:pointer";
     x.onclick = close;
     var frame = document.createElement("iframe");
-    frame.src = "boat-game.html?v=14";
+    frame.src = "boat-game.html?v=15";
+    frame.allow = "autoplay";
     frame.title = "悠航時光";
     frame.style.cssText = "border:0;border-radius:16px;width:min(100%,480px,calc((100vh - 80px)*2/3));aspect-ratio:2/3";
     overlay.appendChild(x);

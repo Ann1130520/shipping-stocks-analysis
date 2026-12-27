@@ -48,6 +48,8 @@
   function audioOn() {
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
+    // iPhone：宣告為「媒體播放」，靜音開關開著時網頁合成的聲音才出得來
+    try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) { /* 舊版瀏覽器略過 */ }
     if (!ac) {
       ac = new AC();
       musicBus = ac.createGain();
@@ -60,8 +62,16 @@
       setInterval(schedule, 60);
       applyVolume();
     }
-    if (ac.state === "suspended") ac.resume();
+    if (ac.state !== "running") ac.resume();   // 含 iOS 的 "interrupted"
   }
+  // 手機瀏覽器要在手指點按的當下啟動音訊，並播一小段無聲才算解鎖
+  function unlockAudio() {
+    audioOn();
+    if (!ac) return;
+    var src = ac.createBufferSource();
+    src.buffer = ac.createBuffer(1, 1, 22050); src.connect(ac.destination); src.start(0);
+  }
+  ["touchend", "pointerup", "click", "keydown"].forEach(function (name) { document.addEventListener(name, unlockAudio, true); });
   function applyVolume() {
     if (!ac) return;
     musicBus.gain.value = save.music ? 0.6 : 0;
