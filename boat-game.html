@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠航時光｜放鬆小遊戲</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden;
+         background: #06243f; font-family: "Microsoft JhengHei", "PingFang TC", sans-serif; color: #fef3c7; }
+  #wrap { position: relative; width: min(100vw, 66.6vh, 480px); aspect-ratio: 2 / 3; }
+  #c { width: 100%; height: 100%; display: block; border-radius: 16px; touch-action: none; }
+  .screen { position: absolute; inset: 0; border-radius: 16px; display: flex; flex-direction: column; gap: 8px; padding: 12px;
+            background: linear-gradient(180deg, rgba(6,36,63,.93), rgba(9,60,94,.95)); border: 2px solid #c9a24b; }
+  .screen[hidden], [hidden] { display: none !important; }
+  .center { align-items: center; justify-content: center; text-align: center; gap: 14px; }
+  header { display: flex; justify-content: space-between; align-items: center; }
+  h1 { font-size: 21px; letter-spacing: 2px; color: #fde68a; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+  h2 { font-size: 24px; color: #fde68a; }
+  .coins { font-weight: 700; background: rgba(0,0,0,.35); border: 1px solid #c9a24b; border-radius: 999px; padding: 4px 10px; font-size: 13px; }
+  #preview { align-self: center; width: 150px; height: 150px; flex: none; }
+  nav { display: flex; gap: 6px; }
+  button { font: inherit; font-weight: 700; cursor: pointer; border: 1px solid rgba(201,162,75,.55); border-radius: 12px;
+           background: rgba(255,255,255,.07); color: #fef3c7; }
+  button:hover { background: rgba(255,255,255,.14); }
+  button:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
+  nav button { flex: 1; padding: 8px 2px; font-size: 13px; white-space: nowrap; }
+  #list::-webkit-scrollbar { width: 6px; }
+  #list::-webkit-scrollbar-thumb { background: #c9a24b; border-radius: 3px; }
+  @media (max-height: 760px) {
+    .screen { gap: 5px; padding: 8px; }
+    #preview { width: 92px; height: 92px; }
+    h1 { font-size: 17px; }
+    footer button { padding: 3px; }
+  }
+  nav button.on, .primary, .card.on { background: linear-gradient(180deg, #fcd34d, #d99a1c); color: #3b2300; }
+  #list { flex: 1; min-height: 0; overflow-y: auto; display: grid; gap: 7px; align-content: start; padding-right: 2px; }
+  .card { display: flex; align-items: center; gap: 10px; text-align: left; padding: 8px 10px; }
+  .card canvas { width: 46px; height: 46px; flex: none; }
+  .card b { display: block; font-size: 14px; }
+  .card small { display: block; font-size: 11.5px; font-weight: 400; opacity: .85; line-height: 1.4; }
+  .card .tag { margin-left: auto; font-size: 12px; white-space: nowrap; }
+  h3 { font-size: 12px; color: #93c5fd; margin-top: 4px; }
+  footer { display: flex; gap: 6px; }
+  footer button { flex: 1; padding: 6px; font-size: 12px; }
+  .wide { width: 220px; padding: 11px; font-size: 15px; border-radius: 999px; }
+  #pause { position: absolute; top: 10px; right: 10px; padding: 5px 12px; font-size: 12px; background: rgba(6,36,63,.75); }
+  p { font-size: 14px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" aria-label="開船遊戲畫面"></canvas>
+  <button id="pause" type="button" hidden>暫停</button>
+
+  <section class="screen" id="home">
+    <header><h1>⚓ 悠航時光</h1><span class="coins" id="coins"></span></header>
+    <canvas id="preview" width="300" height="300" aria-label="目前的船與船長"></canvas>
+    <nav>
+      <button type="button" data-tab="levels">🎮 選遊戲</button>
+      <button type="button" data-tab="captains">🧑‍✈️ 選船長</button>
+      <button type="button" data-tab="shop">🛠 造船廠</button>
+    </nav>
+    <div id="list"></div>
+    <footer>
+      <button type="button" class="music"></button>
+      <button type="button" class="sfx"></button>
+    </footer>
+  </section>
+
+  <section class="screen center" id="dialog" hidden>
+    <h2 id="title"></h2>
+    <p id="msg"></p>
+    <button type="button" class="wide primary" id="main"></button>
+    <button type="button" class="wide" id="back">回到首頁</button>
+    <button type="button" class="wide music"></button>
+    <button type="button" class="wide sfx"></button>
+  </section>
+</div>
+<script src="boat-game.js?v=10"></script>
+</body>
+</html>
