@@ -8,11 +8,11 @@
 
   /* ---------- 資料 ---------- */
   var GAMES = [
-    { id: "voyage", icon: "🚢", name: "遠洋航行", desc: "閃避與收集，五種海景隨時間變換", stars: [40, 90, 150] },
-    { id: "fishing", icon: "🎣", name: "海上釣魚", desc: "放鉤收線抓大魚，小心水母", stars: [60, 130, 210] },
-    { id: "stack", icon: "🏗", name: "港口疊貨櫃", desc: "抓準時機，疊得又高又穩", stars: [30, 70, 125] },
+    { id: "voyage", icon: "🚢", name: "遠洋航行", desc: "閃避與收集，五種海景隨時間變換", stars: [30, 60, 100] },
+    { id: "fishing", icon: "🎣", name: "海上釣魚", desc: "放鉤收線抓大魚，小心水母", stars: [30, 70, 110] },
+    { id: "stack", icon: "🏗", name: "港口疊貨櫃", desc: "往上疊貨櫃，重心偏了會倒", stars: [25, 55, 90] },
     { id: "dock", icon: "⚓", name: "靠港停船", desc: "操舵解謎，慢慢停進五座港口", stars: [40, 110, 175] },
-    { id: "whack", icon: "🔨", name: "海洋打地鼠", desc: "敲海洋生物，別敲到陸地動物", stars: [50, 125, 200] }
+    { id: "whack", icon: "🔨", name: "海洋打地鼠", desc: "敲海洋生物，別敲到陸地動物", stars: [35, 80, 130] }
   ];
   var CAPTAINS = [
     { id: "hai", name: "阿海船長", desc: "跑船四十年的老手", skin: "#e8b08a", hair: "#e5e7eb", coat: "#1e3a8a", hat: "#f8fafc", beard: true },
@@ -423,7 +423,7 @@
     { name: "⛈ 暴風外海", life: ["sharkfin", "whale"], top: "#64748b", bottom: "#0f2a3d", dark: 0, storm: 1, ice: 0 },
     { name: "❄ 極地冰海", life: ["penguin", "seal", "bear"], top: "#a5f3fc", bottom: "#155e75", dark: 0, storm: 0, ice: 1 }
   ];
-  var SCENE_TIME = 12.5;
+  var SCENE_TIME = 8;
   function mix(a, b, k) {
     var x = parseInt(a.slice(1), 16), y = parseInt(b.slice(1), 16);
     return "rgb(" + [16, 8, 0].map(function (s) { return Math.round(((x >> s) & 255) * (1 - k) + ((y >> s) & 255) * k); }).join(",") + ")";
@@ -431,7 +431,7 @@
   // 回傳目前場景，換景時用 4 秒漸變
   function sceneAt(time) {
     var i = Math.min(SCENES.length - 1, Math.floor(time / SCENE_TIME)), cur = SCENES[i], prev = SCENES[Math.max(0, i - 1)];
-    var k = i ? clamp((time - i * SCENE_TIME) / 3, 0, 1) : 1;
+    var k = i ? clamp((time - i * SCENE_TIME) / 2, 0, 1) : 1;
     var lerp = function (key) { return prev[key] * (1 - k) + cur[key] * k; };
     return { index: i, name: cur.name, life: cur.life, top: mix(prev.top, cur.top, k), bottom: mix(prev.bottom, cur.bottom, k),
              dark: lerp("dark"), storm: lerp("storm"), ice: lerp("ice") };
@@ -598,7 +598,7 @@
 
   /* ---------- 遊戲二：海上釣魚（放鉤、收線） ---------- */
   MODES.fishing = function () {
-    var SEA = 210, LIMIT = 75, boat = W / 2, hook = SEA + 30, catchOf = null, holding = false, fish = [], spawn = 0;
+    var SEA = 210, LIMIT = 40, boat = W / 2, hook = SEA + 30, catchOf = null, holding = false, fish = [], spawn = 0;
     var KINDS = {
       small: { v: 8, r: 16, speed: 90, color: "#fb923c", depth: [260, 400] },
       mid: { v: 20, r: 24, speed: 70, color: "#38bdf8", depth: [380, 540] },
@@ -697,40 +697,67 @@
 
   /* ---------- 遊戲三：港口疊貨櫃（抓時機） ---------- */
   MODES.stack = function () {
-    var BH = 34, BASE = H - 120, COLORS = ["#16a34a", "#f59e0b", "#2563eb", "#e11d48", "#7c3aed", "#0891b2"];
+    var LIMIT = 40, BH = 34, BW = 160, BASE = H - 120, COLORS = ["#16a34a", "#f59e0b", "#2563eb", "#e11d48", "#7c3aed", "#0891b2"];
     var tower = [{ x: W / 2 - 100, w: 200, color: "#475569" }], swing = 0, falling = null, camera = 0;
-    say("點一下或按空白鍵放下貨櫃");
+    var margin = 99, collapse = null, tipped = null;
+    say("整疊重心不能偏出支撐範圍！");
     function topY(i) { return BASE - i * BH; }
-    var cur = { x: 0, w: 200, color: COLORS[0] };
-    function drop() { if (!falling) falling = { x: cur.x, w: cur.w, color: cur.color, y: 120 - camera, v: 0 }; }
-    function land() {
-      var prev = tower[tower.length - 1], left = Math.max(falling.x, prev.x), right = Math.min(falling.x + falling.w, prev.x + prev.w);
-      var y = topY(tower.length);
-      if (right - left < 12) {
-        crash(falling.x + falling.w / 2, y + camera, "蹦！掉進海裡");
-      } else {
-        var perfect = Math.abs(falling.x - prev.x) <= 7;
-        var w = perfect ? prev.w : right - left;
-        tower.push({ x: perfect ? prev.x : left, w: w, color: falling.color });
-        earn(perfect ? 20 : 8, left + w / 2, y + camera - 20, perfect ? "完美！" : "");
-        cur.w = w; cur.color = COLORS[tower.length % COLORS.length];
+    var cur = { x: 0, w: BW, color: COLORS[0] };
+    function drop() { if (!falling && !collapse && !tipped) falling = { x: cur.x, w: cur.w, color: cur.color, y: 120 - camera, v: 0 }; }
+
+    // 由上往下檢查每個接觸面：上方所有貨櫃的重心必須落在接觸範圍內
+    function balance() {
+      var sum = 0, mass = 0, worst = { margin: 999, at: 0, dir: 0, pivot: 0 };
+      for (var i = tower.length - 1; i >= 1; i--) {
+        var b = tower[i], under = tower[i - 1];
+        sum += (b.x + b.w / 2) * b.w; mass += b.w;
+        var com = sum / mass, left = Math.max(b.x, under.x), right = Math.min(b.x + b.w, under.x + under.w);
+        var m = Math.min(com - left, right - com);
+        if (m < worst.margin) worst = { margin: m, at: i, dir: com > right - m - 0.01 && com - left > right - com ? 1 : -1, pivot: com - left > right - com ? right : left };
       }
-      falling = null;
+      return worst;
+    }
+    function land() {
+      var prev = tower[tower.length - 1], y = topY(tower.length);
+      var offset = falling.x + falling.w / 2 - (prev.x + prev.w / 2);
+      // 這一箱自己就站不住：翻落海裡，扣一顆心
+      if (Math.abs(offset) > prev.w / 2) {
+        tipped = { x: falling.x, w: falling.w, color: falling.color, y: y, v: 0, angle: 0, dir: offset > 0 ? 1 : -1 };
+        crash(falling.x + falling.w / 2, y + camera, "蹦！滑下去了");
+        falling = null; return;
+      }
+      var perfect = Math.abs(falling.x - prev.x) <= 8;
+      tower.push({ x: perfect && tower.length > 1 ? prev.x : falling.x, w: falling.w, color: falling.color });
+      falling = null; cur.color = COLORS[tower.length % COLORS.length];
+      var now = balance();
+      margin = now.margin;
+      if (margin < 0) {
+        collapse = { at: now.at, dir: now.dir, pivot: now.pivot, angle: 0, v: 0, time: 0 };
+        shake = 1; boomSound(); pop(W / 2, 260, "重心不穩，倒啦！", "253,164,175");
+      } else {
+        earn(perfect ? 16 : 10, cur.w / 2 + tower[tower.length - 1].x, y + camera - 20, perfect ? "完美！" : "");
+      }
     }
     return {
       down: drop,
       key: function (k) { if (k === " " || k === "arrowdown" || k === "s") drop(); },
-      hint: function () { return "高度 " + (tower.length - 1) + " 層"; },
+      hint: function () { return (tower.length - 1) + " 層・剩 " + Math.max(0, Math.ceil(LIMIT - elapsed)) + " 秒"; },
       update: function (dt) {
-        swing += dt * (1.6 + Math.min(1.8, tower.length * 0.07) - (gear.engine ? 0.3 : 0));
-        cur.x = (W - cur.w) / 2 + Math.sin(swing) * ((W - cur.w) / 2 - 8);
+        swing += dt * (1.9 + Math.min(1.2, tower.length * 0.06) - (gear.engine ? 0.3 : 0));
+        cur.x = (W - cur.w) / 2 + Math.sin(swing) * ((W - cur.w) / 2 - 24);
         camera += (Math.max(0, tower.length * BH - 280) - camera) * Math.min(1, dt * 4);
+        if (tipped) { tipped.v += 900 * dt; tipped.y += tipped.v * dt; tipped.x += tipped.dir * 90 * dt; tipped.angle += tipped.dir * 2.5 * dt; if (tipped.y + camera > H + 60) tipped = null; }
+        if (collapse) {
+          collapse.time += dt; collapse.v += 2.2 * dt; collapse.angle += collapse.v * dt * collapse.dir;
+          if (collapse.time > 1.6) finish("💥 貨櫃倒了", "疊到 " + (tower.length - 1) + " 層");
+          return;
+        }
         if (falling) {
           falling.v += 1500 * dt; falling.y += falling.v * dt;
           if (falling.y >= topY(tower.length)) land();
         }
         if (lives <= 0) finish("🛟 收工了", "疊了 " + (tower.length - 1) + " 層");
-        else if (tower.length > 25) finish("🏗 裝櫃大師", "疊滿 25 層");
+        else if (elapsed >= LIMIT && !collapse) finish("🏗 時間到", "穩穩疊了 " + (tower.length - 1) + " 層");
       },
       draw: function () {
         sky((tower.length - 1) / 12, H);
@@ -749,22 +776,38 @@
         g.save(); g.translate(0, camera);
         prism(g, [[40, BASE + BH], [440, BASE + BH], [400, BASE + 84], [80, BASE + 84]], 10, grad(g, 40, 440, shade(ship.hull, -0.2), shade(ship.hull, 0.3), shade(ship.hull, -0.35)), ship.hull);
         drawCaptain(g, cap, 70, BASE + 4, 1.1);
-        tower.forEach(function (b, i) {
+        // 越接近倒塌晃得越厲害
+        var wobble = collapse ? 0 : clamp((28 - margin) / 28, 0, 1);
+        function crate(b, i) {
+          var dx = Math.sin(t * 7) * wobble * 5 * (i / tower.length);
           if (!i) { block(g, b.x, topY(0), b.w, BH - 8, 8, b.color); return; }
-          block(g, b.x, topY(i), b.w, BH - 7, 7, b.color);
+          block(g, b.x + dx, topY(i), b.w, BH - 7, 7, b.color);
           g.strokeStyle = "rgba(255,255,255,.3)"; g.lineWidth = 2;
-          for (var r = 10; r < b.w - 4; r += 13) { g.beginPath(); g.moveTo(b.x + r, topY(i) + 4); g.lineTo(b.x + r, topY(i) + BH - 11); g.stroke(); }
-        });
+          for (var r = 10; r < b.w - 4; r += 13) { g.beginPath(); g.moveTo(b.x + dx + r, topY(i) + 4); g.lineTo(b.x + dx + r, topY(i) + BH - 11); g.stroke(); }
+        }
+        tower.forEach(function (b, i) { if (!collapse || i < collapse.at) crate(b, i); });
+        if (collapse) {
+          var py = topY(collapse.at) + BH;
+          g.save(); g.translate(collapse.pivot, py + collapse.time * collapse.time * 60); g.rotate(collapse.angle); g.translate(-collapse.pivot, -py);
+          tower.forEach(function (b, i) { if (i >= collapse.at) crate(b, i); });
+          g.restore();
+        }
+        if (tipped) { g.save(); g.translate(tipped.x + tipped.w / 2, tipped.y + BH / 2); g.rotate(tipped.angle); block(g, -tipped.w / 2, -BH / 2, tipped.w, BH - 7, 7, tipped.color); g.restore(); }
         if (falling) block(g, falling.x, falling.y, falling.w, BH - 7, 7, falling.color);
         g.restore();
         box(g, 0, 90, W, 9, 2, "#f59e0b");
-        if (!falling && state !== "over") {
+        if (!falling && !collapse && state !== "over") {
           g.strokeStyle = "#1f2937"; g.lineWidth = 2; g.beginPath();
           g.moveTo(cur.x + cur.w / 2, 98); g.lineTo(cur.x + 8, 120); g.moveTo(cur.x + cur.w / 2, 98); g.lineTo(cur.x + cur.w - 8, 120); g.stroke();
           box(g, cur.x + cur.w / 2 - 14, 86, 28, 16, 4, "#1f2937");
           block(g, cur.x, 120, cur.w, BH - 7, 7, cur.color);
         }
+        if (wobble > 0.3 && Math.floor(t * 4) % 2) {
+          g.fillStyle = "#fecaca"; g.strokeStyle = "#7f1d1d"; g.lineWidth = 4; g.textAlign = "center"; g.font = "bold 22px 'Microsoft JhengHei', sans-serif";
+          g.strokeText("⚠ 重心不穩", W / 2, 224); g.fillText("⚠ 重心不穩", W / 2, 224);
+        }
         drawParts();
+        progress(elapsed / LIMIT);
       }
     };
   };
@@ -929,7 +972,7 @@
 
   /* ---------- 遊戲五：海洋打地鼠（反應與辨認） ---------- */
   MODES.whack = function () {
-    var LIMIT = 60;
+    var LIMIT = 40;
     var holes = [], spawn = 0.6, hammer = { x: 0, y: 0, life: 0 };
     for (var i = 0; i < 9; i++) holes.push({ x: 90 + (i % 3) * 150, y: 290 + Math.floor(i / 3) * 150, who: null });
     say("敲海洋生物，陸地動物不能敲！");
