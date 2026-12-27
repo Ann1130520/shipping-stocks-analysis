@@ -50,11 +50,10 @@
     if (!AC) return;
     if (!ac) {
       ac = new AC();
-      musicBus = ac.createGain(); musicBus.connect(ac.destination);
+      musicBus = ac.createGain();
+      var soft = ac.createBiquadFilter(); soft.type = "lowpass"; soft.frequency.value = 5000;
+      musicBus.connect(soft); soft.connect(ac.destination);
       sfxBus = ac.createGain(); sfxBus.connect(ac.destination);
-      var echo = ac.createDelay(), fb = ac.createGain();
-      echo.delayTime.value = 0.33; fb.gain.value = 0.3;
-      musicBus.connect(echo); echo.connect(fb); fb.connect(echo); fb.connect(ac.destination);
       noiseBuf = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
       var d = noiseBuf.getChannelData(0);
       for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
@@ -65,7 +64,7 @@
   }
   function applyVolume() {
     if (!ac) return;
-    musicBus.gain.value = save.music ? 0.5 : 0;
+    musicBus.gain.value = save.music ? 0.6 : 0;
     sfxBus.gain.value = save.sfx ? 0.8 : 0;
   }
   function tone(bus, type, freq, at, dur, vol, slideTo, attack) {
@@ -78,22 +77,41 @@
     o.connect(a); a.connect(bus); o.start(at); o.stop(at + dur + 0.05);
   }
   function hz(n) { return 440 * Math.pow(2, (n - 69) / 12); }
-  // 原創的海洋小調：6/8 拍搖曳節奏，C–Am–F–G
-  var CHORDS = [[48, 64, 67, 72], [45, 64, 69, 72], [41, 65, 69, 72], [43, 62, 67, 71]];
-  var MELODY = [76, 0, 79, 81, 0, 79, 76, 0, 72, 74, 0, 76, 81, 0, 79, 77, 0, 76, 74, 0, 71, 74, 0, 0,
-                72, 0, 76, 79, 0, 84, 81, 0, 79, 76, 0, 72, 77, 0, 81, 79, 0, 77, 79, 0, 74, 72, 0, 0];
+  // 三首原創輕快曲，隨機輪流播放。每首 8 小節 × 8 個八分音符，0 = 休止
+  var TRACKS = [
+    { name: "陽光甲板", beat: 0.27, voice: [[1, 1], [2, 0.25], [3, 0.08]], decay: 0.30,
+      chords: ["C", "G", "Am", "F", "C", "G", "F", "C"], melody: [
+      76,0,79,0,81,79,76,0, 74,0,79,0,74,0,71,0, 72,0,76,0,81,0,79,76, 77,0,81,0,79,77,76,74,
+      76,0,79,0,84,0,79,0, 83,0,79,0,74,76,79,0, 81,79,77,0,76,0,74,0, 72,0,76,0,72,0,0,0] },
+    { name: "海豚跳跳", beat: 0.25, voice: [[1, 1], [4, 0.12]], decay: 0.22,
+      chords: ["C", "F", "G", "C", "Am", "F", "G", "C"], melody: [
+      72,76,79,0,76,0,79,0, 77,81,84,0,81,0,77,0, 79,83,86,0,83,0,79,0, 84,0,79,0,76,0,72,0,
+      81,0,81,79,76,0,72,0, 77,0,77,76,74,0,69,0, 74,76,79,0,83,0,86,0, 84,0,0,0,84,0,0,0] },
+    { name: "熱帶小島", beat: 0.26, voice: [[1, 1], [2, 0.35], [3.01, 0.1]], decay: 0.40,
+      chords: ["F", "C", "Bb", "C", "F", "Dm", "C", "F"], melody: [
+      81,0,77,81,0,84,0,81, 79,0,76,79,0,72,0,0, 77,0,74,77,0,82,0,81, 79,0,76,0,79,0,0,0,
+      81,0,77,81,0,84,0,86, 89,0,86,0,81,0,77,0, 79,81,79,0,76,0,72,0, 77,0,0,0,77,0,0,0] }
+  ];
+  var CHORDS = { C: [48, 60, 64, 67], G: [43, 59, 62, 67], Am: [45, 60, 64, 69], F: [41, 60, 65, 69], Bb: [46, 58, 62, 65], Dm: [50, 62, 65, 69] };
+  var current = Math.floor(Math.random() * TRACKS.length);
+  function pluck(n, at, vol, voice, decay) {
+    voice.forEach(function (h) { tone(musicBus, "sine", hz(n) * h[0], at, decay * 3, vol * h[1], 0, 0.006); });
+  }
   function schedule() {
-    if (!ac || ac.state !== "running") return;
+    if (!ac || ac.state !== "running" || !save.music) return;
     if (nextNote < ac.currentTime) nextNote = ac.currentTime + 0.05;
     while (nextNote < ac.currentTime + 0.25) {
-      var chord = CHORDS[Math.floor(step / 6) % 4], beat = step % 6, m = MELODY[step % MELODY.length];
-      if (beat === 0) {
-        tone(musicBus, "sine", hz(chord[0]), nextNote, 1.3, 0.22, 0, 0.05);
-        chord.slice(1).forEach(function (n) { tone(musicBus, "sine", hz(n - 12), nextNote, 1.6, 0.04, 0, 0.5); });
+      var track = TRACKS[current], pos = step % 8, chord = CHORDS[track.chords[Math.floor(step / 8) % 8]];
+      if (pos === 0 || pos === 4) pluck(chord[0] + (pos ? 7 : 0), nextNote, 0.16, [[1, 1], [2, 0.2]], 0.35);
+      if (pos === 2 || pos === 3 || pos === 6) chord.slice(1).forEach(function (n, i) { pluck(n, nextNote + i * 0.012, pos === 3 ? 0.035 : 0.055, track.voice, 0.18); });
+      var m = track.melody[step % 64];
+      if (m) pluck(m, nextNote, 0.13, track.voice, track.decay);
+      nextNote += track.beat; step++;
+      // 一首播兩輪後，隨機換另一首
+      if (step >= 128) {
+        current = (current + 1 + Math.floor(Math.random() * (TRACKS.length - 1))) % TRACKS.length;
+        step = 0; nextNote += 0.6; soundLabels();
       }
-      tone(musicBus, "triangle", hz(chord[1 + [0, 1, 2, 1, 2, 1][beat]]), nextNote, 0.45, 0.05);
-      if (m) { tone(musicBus, "sine", hz(m), nextNote, 0.7, 0.13); tone(musicBus, "sine", hz(m + 12), nextNote, 0.25, 0.035); }
-      nextNote += 0.24; step++;
     }
   }
   function coinSound() {
@@ -1099,7 +1117,7 @@
   }
 
   function soundLabels() {
-    Array.prototype.forEach.call(document.querySelectorAll(".music"), function (b) { b.textContent = "🎵 音樂：" + (save.music ? "開" : "關"); });
+    Array.prototype.forEach.call(document.querySelectorAll(".music"), function (b) { b.textContent = save.music ? "🎵 " + TRACKS[current].name : "🎵 音樂：關"; });
     Array.prototype.forEach.call(document.querySelectorAll(".sfx"), function (b) { b.textContent = "🔔 音效：" + (save.sfx ? "開" : "關"); });
   }
 
@@ -1135,7 +1153,9 @@
   Array.prototype.forEach.call(document.querySelectorAll(".music, .sfx"), function (b) {
     b.onclick = function () {
       var k = b.classList.contains("music") ? "music" : "sfx";
-      save[k] = !save[k]; persist(); audioOn(); applyVolume(); soundLabels();
+      save[k] = !save[k];
+      if (k === "music" && save.music) { current = Math.floor(Math.random() * TRACKS.length); step = 0; nextNote = 0; }
+      persist(); audioOn(); applyVolume(); soundLabels();
     };
   });
   $("pause").onclick = pause;
