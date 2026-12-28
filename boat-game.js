@@ -64,11 +64,20 @@
     { id: "oar", name: "船槳", price: 150, icon: "🛶" }, { id: "sails", name: "船帆", price: 250, icon: "⛵" },
     { id: "star", name: "金色船首", price: 300, icon: "⭐" }
   ];
+  /* 難度：金幣收入、生命與各遊戲的速度參數 */
+  var LEVELS = [
+    { id: "easy", name: "簡單", price: 0, coin: 0.8, life: 1,
+      pace: 0.8, hazard: -0.12, tension: 0.7, jelly: -0.06, swing: 0.75, block: 180, bump: 45, park: 30, wait: 0.7, stay: 1.35, sea: 0.8 },
+    { id: "normal", name: "一般", price: 200, coin: 1, life: 0,
+      pace: 1, hazard: 0, tension: 1, jelly: 0, swing: 1, block: 160, bump: 30, park: 22, wait: 1, stay: 1, sea: 0.7 },
+    { id: "hard", name: "困難", price: 500, coin: 1.5, life: -1,
+      pace: 1.25, hazard: 0.16, tension: 1.4, jelly: 0.08, swing: 1.35, block: 135, bump: 18, park: 16, wait: 1.4, stay: 0.72, sea: 0.58 }
+  ];
   function find(list, id) { return list.filter(function (x) { return x.id === id; })[0] || list[0]; }
 
   /* ---------- 存檔（同一台電腦、同一個瀏覽器） ---------- */
   var KEY = "boatGameSave";
-  var save = { coins: 0, captain: "hai", ship: "cargo", owned: ["cargo"], on: {}, stars: {}, best: {}, music: true, sfx: true, tab: "levels", look: null, boat: null };
+  var save = { coins: 0, captain: "hai", ship: "cargo", owned: ["cargo"], on: {}, stars: {}, best: {}, music: true, sfx: true, tab: "levels", look: null, boat: null, diff: null };
   try {
     var old = JSON.parse(localStorage.getItem(KEY));
     if (old) Object.keys(save).forEach(function (k) { if (old[k] !== undefined) save[k] = old[k]; });
@@ -88,6 +97,13 @@
     Object.keys(used.acc).forEach(function (a) { save.owned.push("look.acc." + a); });
   }
   if (!save.boat) save.boat = { shape: "std", paint: "own", parts: {} };
+  if (!save.diff) {
+    // 加入難度前玩過的遊戲，直接送「一般」
+    save.diff = {};
+    GAMES.forEach(function (m) { if (save.best[m.id] !== undefined) { save.owned.push("diff." + m.id + ".normal"); save.diff[m.id] = "normal"; } });
+  }
+  function levelOf(id) { return find(LEVELS, save.diff[id]); }
+  function recordKey(id, lv) { return lv === "normal" ? id : id + "." + lv; }
   function hullColor(sh) { return find(PAINTS, save.boat.paint).hex || sh.hull; }
 
   /* ---------- 音樂與音效（WebAudio 即時合成） ---------- */
@@ -403,7 +419,7 @@
   }
 
   /* ---------- 共用遊戲核心 ---------- */
-  var state = "menu", game = GAMES[0], mode = null, ship, cap, gear;
+  var state = "menu", game = GAMES[0], mode = null, ship, cap, gear, level_ = LEVELS[0];
   var parts = [], pops = [], keys = {};
   var earned = 0, lives = 3, hits = 0, elapsed = 0, hurt = 0, shake = 0, t = 0, scroll = 0, last = 0;
   var banner = { text: "", life: 0 };
@@ -420,7 +436,7 @@
   }
   function pop(x, y, text, color) { pops.push({ x: clamp(x, 50, W - 50), y: y, text: text, color: color || "255,255,255", life: 1.2 }); }
   function earn(base, x, y, label) {
-    var n = Math.max(1, Math.round(base * 0.5 * (gear.radar ? 1.5 : 1)));
+    var n = Math.max(1, Math.round(base * 0.5 * (gear.radar ? 1.5 : 1) * level_.coin));
     earned += n; save.coins += n; persist(); coinSound();
     pop(x, y, (label ? label + " " : "") + "+" + n, "253,224,71");
     burst(x, y, "253,224,71", 10, 90);
@@ -434,7 +450,8 @@
   function start(g_) {
     audioOn();
     game = g_; ship = find(SHIPS, save.ship); cap = save.look; gear = activeGear();
-    lives = ship.lives + (gear.armor ? 1 : 0); hits = 0; earned = 0; elapsed = 0; hurt = 0; shake = 0; scroll = 0;
+    level_ = levelOf(game.id);
+    lives = Math.max(1, ship.lives + (gear.armor ? 1 : 0) + level_.life); hits = 0; earned = 0; elapsed = 0; hurt = 0; shake = 0; scroll = 0;
     parts = []; pops = []; keys = {}; pointer.down = false; banner.life = 0;
     state = "play";
     mode = MODES[game.id]();
@@ -462,13 +479,14 @@
   function finish(title, note) {
     if (state !== "play") return;
     state = "over";
-    var stars = game.stars.filter(function (need) { return earned >= need; }).length, bonus = stars * 20;
+    var stars = game.stars.filter(function (need) { return earned >= need; }).length, bonus = Math.round(stars * 20 * level_.coin);
     save.coins += bonus;
-    save.stars[game.id] = Math.max(save.stars[game.id] || 0, stars);
-    save.best[game.id] = Math.max(save.best[game.id] || 0, earned);
+    var key = recordKey(game.id, level_.id);
+    save.stars[key] = Math.max(save.stars[key] || 0, stars);
+    save.best[key] = Math.max(save.best[key] || 0, earned);
     persist();
     var again = game;
-    dialog(title + " " + "★".repeat(stars) + "☆".repeat(3 - stars),
+    dialog(title + "（" + level_.name + "）" + "★".repeat(stars) + "☆".repeat(3 - stars),
       (note ? note + "　" : "") + "本趟賺 " + earned + " 金幣" + (bonus ? "，星等獎金 " + bonus : "") + "。目前共有 " + save.coins + " 金幣。",
       "再玩一次", function () { start(again); });
   }
@@ -658,7 +676,7 @@
       update: function (dt) {
         scene = sceneAt(elapsed);
         if (scene.index !== seen) { seen = scene.index; say(scene.name); newScene(); earn(30, W / 2, 200, "抵達新海域"); }
-        var speed = 140 + scene.index * 28;
+        var speed = (140 + scene.index * 28) * level_.pace;
         scroll += speed * dt;
         var move = ship.move * (gear.engine ? 1.2 : 1);
         var kx = axis("arrowleft", "a", "arrowright", "d"), ky = axis("arrowup", "w", "arrowdown", "s"), len = Math.hypot(kx, ky) || 1;
@@ -676,7 +694,7 @@
         spawn -= dt;
         if (spawn <= 0) {
           var type, r = Math.random();
-          if (Math.random() < 0.3 + scene.index * 0.04) type = scene.ice > 0.5 ? "ice" : r < 0.65 ? "rock" : "mine";
+          if (Math.random() < 0.3 + scene.index * 0.04 + level_.hazard) type = scene.ice > 0.5 ? "ice" : r < 0.65 ? "rock" : "mine";
           else type = r < 0.62 ? "coin" : r < 0.92 ? "crate" : "chest";
           items.push({ type: type, x: 36 + Math.random() * (W - 72), y: -60, phase: Math.random() * TAU });
           spawn = (0.8 - scene.index * 0.06) * (0.6 + Math.random() * 0.8);
@@ -801,7 +819,7 @@
         if (fighting) {
           // 大魚掙扎：收線張力上升，按住放線才會下降；拉到滿就斷線
           if (surge > 0) surge -= dt; else { calm -= dt; if (calm <= 0) { surge = 0.9; calm = 1.1 + Math.random(); } }
-          tension = clamp(tension + (lower ? -0.8 : surge > 0 ? 0.6 : 0.22) * dt, 0, 1);
+          tension = clamp(tension + (lower ? -0.8 : (surge > 0 ? 0.6 : 0.22) * level_.tension) * dt, 0, 1);
           hook = clamp(hook + (lower ? (surge > 0 ? 110 : 45) : surge > 0 ? -20 : -105) * dt, SEA + 30, H - 30);
           boat = clamp(boat + Math.sin(t * 7) * (surge > 0 ? 70 : 20) * dt, 80, W - 80);
           if (tension >= 1) {
@@ -812,14 +830,14 @@
         spawn -= dt;
         if (spawn <= 0) {
           var r = Math.random();
-          add(r < 0.36 ? "small" : r < 0.58 ? "mid" : r < 0.69 ? "gold" : r < 0.77 ? "chest" : r < 0.87 ? "big" : "jelly");
+          add(r < 0.36 ? "small" : r < 0.58 ? "mid" : r < 0.69 ? "gold" : r < 0.77 ? "chest" : r < 0.87 - level_.jelly ? "big" : "jelly");
           if (fish.filter(function (f) { return f.kind === "big"; }).length > 2) fish.pop();
           if (fish.filter(function (f) { return f.kind === "chest"; }).length > 2) fish.pop();
           spawn = 0.75;
         }
         var reach = gear.magnet ? 20 : 4;
         fish.forEach(function (f) {
-          f.x += f.dir * f.k.speed * dt;
+          f.x += f.dir * f.k.speed * level_.pace * dt;
           if (hurt > 0 || Math.hypot(f.x - boat, f.y - hook) > f.k.r + reach + 8) return;
           if (f.kind === "jelly") {
             var z = screen(boat, hook); f.done = true; catchOf = null; tension = 0; crash(z.x, z.y, "蹦！被水母電到");
@@ -880,7 +898,7 @@
 
   /* ---------- 遊戲三：港口疊貨櫃（抓時機） ---------- */
   MODES.stack = function () {
-    var LIMIT = 40, BH = 34, BW = 160, BASE = H - 120, COLORS = ["#16a34a", "#f59e0b", "#2563eb", "#e11d48", "#7c3aed", "#0891b2"];
+    var LIMIT = 40, BH = 34, BW = level_.block, BASE = H - 120, COLORS = ["#16a34a", "#f59e0b", "#2563eb", "#e11d48", "#7c3aed", "#0891b2"];
     var tower = [{ x: W / 2 - 100, w: 200, color: "#475569" }], swing = 0, falling = null, camera = 0;
     var margin = 99, collapse = null, tipped = null;
     say("整疊重心不能偏出支撐範圍！");
@@ -926,7 +944,7 @@
       key: function (k) { if (k === " " || k === "arrowdown" || k === "s") drop(); },
       hint: function () { return (tower.length - 1) + " 層・剩 " + Math.max(0, Math.ceil(LIMIT - elapsed)) + " 秒"; },
       update: function (dt) {
-        swing += dt * (1.9 + Math.min(1.2, tower.length * 0.06) - (gear.engine ? 0.3 : 0));
+        swing += dt * (1.9 + Math.min(1.2, tower.length * 0.06) - (gear.engine ? 0.3 : 0)) * level_.swing;
         cur.x = (W - cur.w) / 2 + Math.sin(swing) * ((W - cur.w) / 2 - 24);
         camera += (Math.max(0, tower.length * BH - 280) - camera) * Math.min(1, dt * 4);
         if (tipped) { tipped.v += 900 * dt; tipped.y += tipped.v * dt; tipped.x += tipped.dir * 90 * dt; tipped.angle += tipped.dir * 2.5 * dt; if (tipped.y + camera > H + 60) tipped = null; }
@@ -1040,14 +1058,14 @@
         a += turn * 1.9 * dt;
         s.x += Math.sin(a) * v * dt; s.y -= Math.cos(a) * v * dt;
         if (blocked()) {
-          if (Math.abs(v) > 30 && hurt <= 0) crash(s.x, s.y); else if (hurt <= 0) { boomSound(); hurt = 0.6; }
+          if (Math.abs(v) > level_.bump && hurt <= 0) crash(s.x, s.y); else if (hurt <= 0) { boomSound(); hurt = 0.6; }
           s.x = ox; s.y = oy; a = oa; v = -v * 0.4;
         }
         if (Math.abs(v) > 20) parts.push({ x: s.x - Math.sin(a) * 50, y: s.y + Math.cos(a) * 50, vx: 0, vy: 0, r: 3 + Math.random() * 5, color: "255,255,255", life: 0.7, decay: 0.8 });
         var b = HARBORS[level].berth;
         var inside = circles().every(function (c) { return c.x > b[0] && c.x < b[0] + b[2] && c.y > b[1] && c.y < b[1] + b[3]; });
-        hold = inside && Math.abs(v) < 22 && Math.abs(Math.cos(a)) > 0.9 ? hold + dt : 0;
-        if (hold >= 1) {
+        hold = inside && Math.abs(v) < level_.park && Math.abs(Math.cos(a)) > 0.9 ? hold + dt : 0;
+        if (hold >= level_.wait) {
           earn(50 + Math.max(0, Math.round(40 - timer)), s.x, s.y - 60, "靠港成功");
           level++;
           if (level >= HARBORS.length) { level--; finish("⚓ 全部靠港完成", ""); } else load();
@@ -1184,10 +1202,10 @@
         if (spawn <= 0) {
           var free = holes.filter(function (h) { return !h.who; });
           if (free.length) {
-            var sea = Math.random() < 0.7;
-            pick(free).who = { sea: sea, face: pick(Object.keys(sea ? SEA_LIFE : LAND)), age: 0, stay: 1.7 - 0.6 * elapsed / LIMIT, done: false };
+            var sea = Math.random() < level_.sea;
+            pick(free).who = { sea: sea, face: pick(Object.keys(sea ? SEA_LIFE : LAND)), age: 0, stay: (1.7 - 0.6 * elapsed / LIMIT) * level_.stay, done: false };
           }
-          spawn = 0.75 - 0.3 * elapsed / LIMIT;
+          spawn = (0.75 - 0.3 * elapsed / LIMIT) * level_.stay;
         }
         if (lives <= 0) finish("🛟 敲錯太多了", "");
         else if (elapsed >= LIMIT) finish("🔨 時間到", "");
@@ -1267,7 +1285,7 @@
     g.textAlign = "left"; g.font = "bold 18px 'Microsoft JhengHei', sans-serif";
     g.fillStyle = "#fde68a"; g.fillText("🪙 " + save.coins, 76, 36);
     g.fillStyle = "#fda4af"; g.fillText("❤".repeat(Math.max(0, lives)), 76, 62);
-    g.fillStyle = "#e0f2fe"; g.font = "bold 12px 'Microsoft JhengHei', sans-serif"; g.textAlign = "right"; g.fillText(mode.hint(), 252, 62);
+    g.fillStyle = "#e0f2fe"; g.font = "bold 12px 'Microsoft JhengHei', sans-serif"; g.textAlign = "right"; g.fillText(mode.hint(), 252, 62); g.fillStyle = "#fde68a"; g.fillText(level_.name, 252, 30);
   }
 
   /* ---------- 首頁 ---------- */
@@ -1332,10 +1350,18 @@
     Array.prototype.forEach.call(document.querySelectorAll("nav button"), function (b) { b.className = b.dataset.tab === save.tab ? "on" : ""; });
     if (save.tab === "levels") {
       GAMES.forEach(function (m) {
-        var n = save.stars[m.id] || 0;
-        card(m.icon + " " + m.name, m.desc + "・最高收入 " + (save.best[m.id] || 0), "★".repeat(n) + "☆".repeat(3 - n), false, function () { start(m); });
+        var lv = levelOf(m.id), key = recordKey(m.id, lv.id), n = save.stars[key] || 0;
+        card(m.icon + " " + m.name, m.desc + "・" + lv.name + "最高 " + (save.best[key] || 0), "★".repeat(n) + "☆".repeat(3 - n), false, function () { start(m); });
+        var row = document.createElement("div"); row.className = "diffs"; $("list").appendChild(row);
+        LEVELS.forEach(function (d) {
+          var id = "diff." + m.id + "." + d.id, have = !d.price || save.owned.indexOf(id) >= 0;
+          var b = document.createElement("button"); b.type = "button"; b.className = lv.id === d.id ? "on" : "";
+          b.textContent = have ? d.name : d.name + " 🔒" + d.price;
+          b.onclick = function () { if (!unlock(d, id)) return; save.diff[m.id] = d.id; persist(); renderHome(); };
+          row.appendChild(b);
+        });
       });
-      heading("五款遊戲賺的金幣，都能到造船廠使用");
+      heading("困難賺 1.5 倍、少 1 顆心；簡單賺 0.8 倍、多 1 顆心");
     } else if (save.tab === "captains") {
       Object.keys(LOOKS).forEach(function (key) {
         var group = LOOKS[key];
