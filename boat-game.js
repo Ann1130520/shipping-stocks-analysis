@@ -9,17 +9,31 @@
   /* ---------- 資料 ---------- */
   var GAMES = [
     { id: "voyage", icon: "🚢", name: "遠洋航行", desc: "閃避與收集，五種海景隨時間變換", stars: [30, 60, 100] },
-    { id: "fishing", icon: "🎣", name: "海上釣魚", desc: "放鉤收線抓大魚，小心水母", stars: [30, 70, 110] },
+    { id: "fishing", icon: "🎣", name: "海上釣魚", desc: "抓大魚別硬拉，線會斷；可縮放畫面", stars: [30, 70, 110] },
     { id: "stack", icon: "🏗", name: "港口疊貨櫃", desc: "往上疊貨櫃，重心偏了會倒", stars: [25, 55, 90] },
     { id: "dock", icon: "⚓", name: "靠港停船", desc: "操舵解謎，慢慢停進五座港口", stars: [40, 110, 175] },
     { id: "whack", icon: "🔨", name: "海洋打地鼠", desc: "敲海洋生物，別敲到陸地動物", stars: [35, 80, 130] }
   ];
-  var CAPTAINS = [
-    { id: "hai", name: "阿海船長", desc: "跑船四十年的老手", skin: "#e8b08a", hair: "#e5e7eb", coat: "#1e3a8a", hat: "#f8fafc", beard: true },
-    { id: "qing", name: "小晴船長", desc: "愛笑的年輕航海家", skin: "#f6c9a4", hair: "#7c2d12", coat: "#be123c", hat: "#f8fafc", long: true },
-    { id: "hao", name: "阿豪船長", desc: "冷靜的領航高手", skin: "#c98d63", hair: "#111827", coat: "#065f46", hat: "#111827", glasses: true },
-    { id: "mimi", name: "咪咪船長", desc: "最懂找寶物的橘貓", skin: "#fb923c", hair: "#c2410c", coat: "#1d4ed8", hat: "#f8fafc", cat: true }
-  ];
+  /* 船長造型：每一類第一個免費，其餘花金幣解鎖 */
+  var LOOKS = {
+    gender: { name: "性別", items: [{ id: "male", name: "男", price: 0 }, { id: "female", name: "女", price: 100 }] },
+    animal: { name: "動物", items: [
+      { id: "human", name: "人類", price: 0 }, { id: "cat", name: "橘貓", price: 200 }, { id: "dog", name: "柴犬", price: 200 },
+      { id: "rabbit", name: "兔子", price: 220 }, { id: "bear", name: "棕熊", price: 250 }, { id: "penguin", name: "企鵝", price: 280 },
+      { id: "panda", name: "熊貓", price: 300 }, { id: "frog", name: "青蛙", price: 250 }] },
+    color: { name: "衣服顏色", items: [
+      { id: "navy", name: "海軍藍", price: 0, hex: "#1e3a8a" }, { id: "red", name: "珊瑚紅", price: 80, hex: "#be123c" },
+      { id: "green", name: "松石綠", price: 80, hex: "#047857" }, { id: "blue", name: "天空藍", price: 80, hex: "#0284c7" },
+      { id: "orange", name: "夕陽橘", price: 100, hex: "#ea580c" }, { id: "purple", name: "葡萄紫", price: 100, hex: "#6d28d9" },
+      { id: "pink", name: "櫻花粉", price: 100, hex: "#db2777" }, { id: "black", name: "夜空黑", price: 120, hex: "#1f2937" }] },
+    outfit: { name: "衣服", items: [
+      { id: "uniform", name: "船長制服", price: 0 }, { id: "sailor", name: "水手服", price: 150 }, { id: "rain", name: "防水雨衣", price: 180 },
+      { id: "hawaii", name: "夏威夷衫", price: 220 }, { id: "suit", name: "紳士西裝", price: 300 }] },
+    acc: { name: "配件（可複選）", multi: true, items: [
+      { id: "glasses", name: "圓眼鏡", price: 100, eye: true }, { id: "shades", name: "墨鏡", price: 150, eye: true },
+      { id: "patch", name: "眼罩", price: 150, eye: true }, { id: "beard", name: "大鬍子", price: 120 },
+      { id: "scarf", name: "圍巾", price: 120 }, { id: "phones", name: "耳機", price: 180 }, { id: "flower", name: "小花", price: 90 }] }
+  };
   var SHIPS = [
     { id: "cargo", name: "貨櫃輪", desc: "基本款，穩重好開", price: 0, lives: 3, move: 270, hull: "#b91c1c" },
     { id: "sail", name: "三帆船", desc: "移動靈活 +15%", price: 500, lives: 3, move: 310, hull: "#92400e" },
@@ -32,16 +46,49 @@
     { id: "magnet", name: "貨物磁鐵", desc: "航行吸寶物、釣魚鉤得更廣", price: 600, icon: "🧲" },
     { id: "radar", name: "尋寶雷達", desc: "金幣收入 ×1.5", price: 800, icon: "📡" }
   ];
+  var SHAPES = [
+    { id: "std", name: "標準船身", price: 0, hull: [[0, -76], [20, -58], [32, -28], [32, 56], [22, 72], [-22, 72], [-32, 56], [-32, -28], [-20, -58]] },
+    { id: "sharp", name: "尖頭船身", price: 250, hull: [[0, -88], [13, -60], [28, -12], [34, 60], [24, 72], [-24, 72], [-34, 60], [-28, -12], [-13, -60]] },
+    { id: "round", name: "圓胖船身", price: 250, hull: [[0, -68], [28, -56], [42, -22], [42, 40], [28, 68], [-28, 68], [-42, 40], [-42, -22], [-28, -56]] },
+    { id: "slim", name: "修長船身", price: 300, hull: [[0, -92], [16, -70], [24, -38], [24, 68], [14, 84], [-14, 84], [-24, 68], [-24, -38], [-16, -70]] },
+    { id: "twin", name: "雙體船身", price: 450, hull: [[-22, -80], [-8, -48], [8, -48], [22, -80], [38, -38], [38, 66], [24, 76], [-24, 76], [-38, 66], [-38, -38]] }
+  ];
+  var PAINTS = [
+    { id: "own", name: "原廠色", price: 0 }, { id: "white", name: "珍珠白", price: 150, hex: "#e2e8f0" }, { id: "red", name: "烈焰紅", price: 150, hex: "#dc2626" },
+    { id: "blue", name: "深海藍", price: 150, hex: "#1d4ed8" }, { id: "teal", name: "薄荷綠", price: 150, hex: "#0d9488" }, { id: "pink", name: "蜜桃粉", price: 180, hex: "#ec4899" },
+    { id: "purple", name: "星空紫", price: 180, hex: "#7c3aed" }, { id: "gold", name: "黃金", price: 600, hex: "#d4a017" }
+  ];
+  var PARTS = [
+    { id: "flag", name: "旗幟", price: 80, icon: "🚩" }, { id: "ring", name: "救生圈", price: 80, icon: "🛟" },
+    { id: "lamp", name: "船燈", price: 120, icon: "🏮" }, { id: "funnel", name: "煙囪", price: 150, icon: "💨" },
+    { id: "oar", name: "船槳", price: 150, icon: "🛶" }, { id: "sails", name: "船帆", price: 250, icon: "⛵" },
+    { id: "star", name: "金色船首", price: 300, icon: "⭐" }
+  ];
   function find(list, id) { return list.filter(function (x) { return x.id === id; })[0] || list[0]; }
 
   /* ---------- 存檔（同一台電腦、同一個瀏覽器） ---------- */
   var KEY = "boatGameSave";
-  var save = { coins: 0, captain: "hai", ship: "cargo", owned: ["cargo"], on: {}, stars: {}, best: {}, music: true, sfx: true, tab: "levels" };
+  var save = { coins: 0, captain: "hai", ship: "cargo", owned: ["cargo"], on: {}, stars: {}, best: {}, music: true, sfx: true, tab: "levels", look: null, boat: null };
   try {
     var old = JSON.parse(localStorage.getItem(KEY));
     if (old) Object.keys(save).forEach(function (k) { if (old[k] !== undefined) save[k] = old[k]; });
   } catch (e) { /* 無法讀取就用預設值 */ }
   function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) { /* 無痕模式 */ } }
+  if (!save.look) {
+    // 舊版四位固定船長轉成可自由搭配的造型，目前使用的那一款直接送
+    var presets = {
+      hai: { gender: "male", animal: "human", color: "navy", outfit: "uniform", acc: { beard: true } },
+      qing: { gender: "female", animal: "human", color: "red", outfit: "uniform", acc: {} },
+      hao: { gender: "male", animal: "human", color: "green", outfit: "uniform", acc: { glasses: true } },
+      mimi: { gender: "male", animal: "cat", color: "blue", outfit: "uniform", acc: {} }
+    };
+    var used = old ? presets[save.captain] || presets.hai : { gender: "male", animal: "human", color: "navy", outfit: "uniform", acc: {} };
+    save.look = used;
+    ["gender", "animal", "color", "outfit"].forEach(function (k) { if (find(LOOKS[k].items, used[k]).price) save.owned.push("look." + k + "." + used[k]); });
+    Object.keys(used.acc).forEach(function (a) { save.owned.push("look.acc." + a); });
+  }
+  if (!save.boat) save.boat = { shape: "std", paint: "own", parts: {} };
+  function hullColor(sh) { return find(PAINTS, save.boat.paint).hex || sh.hull; }
 
   /* ---------- 音樂與音效（WebAudio 即時合成） ---------- */
   var ac = null, musicBus, sfxBus, noiseBuf, nextNote = 0, step = 0;
@@ -189,51 +236,112 @@
   }
 
   // 船長半身像，(0,0) 為臉中心，臉半徑 14
-  function drawCaptain(c, cap, x, y, s) {
+  var FUR = { human: "#f0c09a", cat: "#fb923c", dog: "#d9954f", rabbit: "#f8fafc", bear: "#8b5a2b", penguin: "#1f2937", panda: "#f8fafc", frog: "#4ade80" };
+  function drawCaptain(c, look, x, y, s) {
+    var a = look.animal, female = look.gender === "female", acc = look.acc || {}, coat = find(LOOKS.color.items, look.color).hex;
+    var fur = FUR[a], hair = female ? "#7c2d12" : "#3f2a1d", outfit = look.outfit;
     c.save(); c.translate(x, y); c.scale(s, s);
-    box(c, -16, 10, 32, 24, 9, grad(c, -16, 16, shade(cap.coat, -0.35), shade(cap.coat, 0.25), shade(cap.coat, -0.5)));
-    path(c, [[-7, 11], [0, 22], [7, 11]], "#f8fafc");
-    disc(c, -6, 23, 1.8, "#fbbf24"); disc(c, 6, 23, 1.8, "#fbbf24"); disc(c, -6, 29, 1.8, "#fbbf24"); disc(c, 6, 29, 1.8, "#fbbf24");
-    if (cap.long) box(c, -17, -8, 34, 30, 12, cap.hair);
-    if (cap.cat) { path(c, [[-15, -4], [-16, -23], [-3, -12]], cap.skin); path(c, [[15, -4], [16, -23], [3, -12]], cap.skin); }
-    ball(c, 0, 0, 14, cap.skin);
-    if (!cap.cat) { c.beginPath(); c.arc(0, -2, 14, Math.PI, TAU); c.fillStyle = cap.hair; c.fill(); }
-    disc(c, -5, 0, 2, "#1f2937"); disc(c, 5, 0, 2, "#1f2937");
-    disc(c, -4.4, -0.7, 0.7, "#fff"); disc(c, 5.6, -0.7, 0.7, "#fff");
-    if (cap.cat) {
-      disc(c, 0, 6, 6, "#ffedd5"); disc(c, 0, 4, 2, "#be185d");
-      c.strokeStyle = "#7c2d12"; c.lineWidth = 0.8;
-      [-1, 1].forEach(function (d) { for (var i = 0; i < 2; i++) { c.beginPath(); c.moveTo(d * 6, 5 + i * 3); c.lineTo(d * 18, 3 + i * 5); c.stroke(); } });
+    // 身體與衣服
+    box(c, -16, 10, 32, 24, 9, grad(c, -16, 16, shade(coat, -0.35), shade(coat, 0.25), shade(coat, -0.5)));
+    if (outfit === "uniform") {
+      path(c, [[-7, 11], [0, 22], [7, 11]], "#f8fafc");
+      [-6, 6].forEach(function (bx) { disc(c, bx, 23, 1.8, "#fbbf24"); disc(c, bx, 29, 1.8, "#fbbf24"); });
+    } else if (outfit === "sailor") {
+      path(c, [[-13, 11], [0, 27], [13, 11], [7, 11], [0, 20], [-7, 11]], "#f8fafc"); path(c, [[-3, 24], [0, 32], [3, 24]], "#ef4444");
+    } else if (outfit === "rain") {
+      box(c, -1, 13, 2, 20, 1, "#0f172a"); [18, 24, 30].forEach(function (by) { box(c, -5, by, 10, 2.4, 1, "#fde047"); });
+    } else if (outfit === "hawaii") {
+      path(c, [[-6, 11], [0, 19], [6, 11]], fur);
+      [[-10, 19], [8, 16], [-6, 29], [10, 28], [2, 24]].forEach(function (p) { disc(c, p[0], p[1], 3, "#fde047"); disc(c, p[0], p[1], 1.2, "#fff"); });
     } else {
-      disc(c, -8, 5, 2.4, "rgba(244,63,94,.35)"); disc(c, 8, 5, 2.4, "rgba(244,63,94,.35)");
-      if (cap.beard) { c.beginPath(); c.arc(0, 4, 11, 0, Math.PI); c.fillStyle = cap.hair; c.fill(); }
-      c.beginPath(); c.arc(0, 5, 4, 0.15 * Math.PI, 0.85 * Math.PI); c.strokeStyle = "#7f1d1d"; c.lineWidth = 1.5; c.stroke();
+      path(c, [[-8, 11], [0, 30], [8, 11]], "#f8fafc"); path(c, [[-2.5, 13], [0, 27], [2.5, 13]], "#0f172a"); box(c, -5, 11, 10, 3, 1, "#0f172a");
     }
-    if (cap.glasses) { c.strokeStyle = "#111827"; c.lineWidth = 1.3; [-5, 5].forEach(function (ex) { c.beginPath(); c.arc(ex, 0, 4.2, 0, TAU); c.stroke(); }); }
-    // 船長帽
-    prism(c, [[-15, -10], [-17, -19], [0, -25], [17, -19], [15, -10]], 2,
-      grad(c, -17, 17, shade(cap.hat, -0.12), shade(cap.hat, 0.2), shade(cap.hat, -0.3)), cap.hat);
-    box(c, -14, -12, 28, 5, 2, "#0f172a");
-    disc(c, 0, -16, 3.4, "#fbbf24");
+    if (acc.scarf) { box(c, -13, 9, 26, 7, 3, "#ef4444"); box(c, 5, 13, 7, 15, 3, "#dc2626"); }
+    // 耳朵與長髮（在頭後面）
+    if (a === "human" && female) box(c, -17, -8, 34, 30, 12, hair);
+    if (a === "cat" || a === "dog") [-1, 1].forEach(function (d) {
+      if (a === "cat") { path(c, [[d * 15, -4], [d * 17, -25], [d * 3, -13]], fur); path(c, [[d * 13, -8], [d * 14, -20], [d * 6, -13]], "#fda4af"); }
+      else { c.save(); c.translate(d * 14, -6); c.rotate(d * 0.5); c.beginPath(); c.ellipse(0, 0, 6, 12, 0, 0, TAU); c.fillStyle = "#a9622b"; c.fill(); c.restore(); }
+    });
+    if (a === "rabbit") [-1, 1].forEach(function (d) {
+      c.beginPath(); c.ellipse(d * 10, -27, 5, 14, d * 0.25, 0, TAU); c.fillStyle = "#e2e8f0"; c.fill();
+      c.beginPath(); c.ellipse(d * 10, -27, 2.2, 10, d * 0.25, 0, TAU); c.fillStyle = "#fda4af"; c.fill();
+    });
+    if (a === "bear" || a === "panda") [-1, 1].forEach(function (d) { disc(c, d * 13, -10, 7, a === "panda" ? "#111827" : fur); disc(c, d * 13, -10, 3, a === "panda" ? "#374151" : "#d6a877"); });
+    // 頭
+    ball(c, 0, 0, 14, fur);
+    if (a === "penguin") { disc(c, -5, 1, 6.5, "#f8fafc"); disc(c, 5, 1, 6.5, "#f8fafc"); disc(c, 0, 6, 8, "#f8fafc"); }
+    if (a === "panda") [-1, 1].forEach(function (d) { c.beginPath(); c.ellipse(d * 5.5, 0.5, 4.2, 5.2, d * 0.5, 0, TAU); c.fillStyle = "#111827"; c.fill(); disc(c, d * 5, 0, 2.6, "#fff"); });
+    if (a === "frog") [-1, 1].forEach(function (d) { disc(c, d * 9, -9, 6, fur); disc(c, d * 9, -9, 4, "#fff"); });
+    if (a === "human") { c.beginPath(); c.arc(0, -2, 14, Math.PI, TAU); c.fillStyle = hair; c.fill(); }
+    var ey = a === "frog" ? -9 : 0, ex = a === "frog" ? 9 : 5;
+    [-1, 1].forEach(function (d) {
+      disc(c, d * ex, ey, 2, "#1f2937"); disc(c, d * ex + 0.6, ey - 0.7, 0.7, "#fff");
+      if (female) { c.strokeStyle = "#1f2937"; c.lineWidth = 1; c.beginPath(); c.moveTo(d * (ex + 1.5), ey - 1.5); c.lineTo(d * (ex + 5), ey - 3.5); c.stroke(); }
+    });
+    // 鼻嘴
+    if (a === "penguin") path(c, [[-4, 4], [4, 4], [0, 9]], "#f59e0b");
+    else if (a === "cat" || a === "dog" || a === "rabbit" || a === "bear") {
+      disc(c, 0, 6, 6, "#fff1e0"); disc(c, 0, 4, 2, a === "dog" || a === "bear" ? "#1f2937" : "#be185d");
+      if (a === "rabbit") box(c, -2.2, 8, 4.4, 4, 1, "#fff");
+      if (a === "cat") { c.strokeStyle = "#7c2d12"; c.lineWidth = 0.8;
+        [-1, 1].forEach(function (d) { for (var i = 0; i < 2; i++) { c.beginPath(); c.moveTo(d * 6, 5 + i * 3); c.lineTo(d * 18, 3 + i * 5); c.stroke(); } }); }
+    } else {
+      if (a === "panda") disc(c, 0, 5, 2, "#1f2937");
+      c.beginPath(); c.arc(0, a === "frog" ? 3 : 5, a === "frog" ? 7 : 4, 0.15 * Math.PI, 0.85 * Math.PI); c.strokeStyle = "#7f1d1d"; c.lineWidth = 1.5; c.stroke();
+    }
+    if (female || a === "human") { disc(c, -9, 5, 2.4, "rgba(244,63,94,.35)"); disc(c, 9, 5, 2.4, "rgba(244,63,94,.35)"); }
+    // 配件
+    if (acc.beard) { c.beginPath(); c.arc(0, 7, 9, 0, Math.PI); c.fillStyle = a === "human" ? hair : "#e5e7eb"; c.fill(); }
+    if (acc.glasses) { c.strokeStyle = "#111827"; c.lineWidth = 1.3; [-ex, ex].forEach(function (gx) { c.beginPath(); c.arc(gx, ey, 4.4, 0, TAU); c.stroke(); }); }
+    if (acc.shades) { box(c, -ex - 5, ey - 3.5, 9, 7, 3, "#0f172a"); box(c, ex - 4, ey - 3.5, 9, 7, 3, "#0f172a"); box(c, -ex + 2, ey - 2, ex * 2 - 4, 1.5, 0, "#0f172a"); }
+    if (acc.patch) { c.strokeStyle = "#111827"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-13, ey - 7); c.lineTo(13, ey + 2); c.stroke(); disc(c, ex, ey, 4.4, "#111827"); }
+    // 帽子（跟著衣服）
+    if (outfit === "uniform") {
+      prism(c, [[-15, -10], [-17, -19], [0, -25], [17, -19], [15, -10]], 2, grad(c, -17, 17, "#d1d5db", "#ffffff", "#9ca3af"), "#f8fafc");
+      box(c, -14, -12, 28, 5, 2, "#0f172a"); disc(c, 0, -16, 3.4, "#fbbf24");
+    } else if (outfit === "sailor") {
+      box(c, -13, -19, 26, 10, 5, "#f8fafc"); box(c, -14, -12, 28, 4, 2, coat);
+    } else if (outfit === "rain") {
+      c.beginPath(); c.arc(0, -7, 15, Math.PI, TAU); c.fillStyle = coat; c.fill(); box(c, -19, -9, 38, 4, 2, shade(coat, 0.2));
+    } else if (outfit === "hawaii") {
+      box(c, -20, -12, 40, 5, 2.5, "#eab308"); box(c, -11, -21, 22, 11, 6, "#facc15"); box(c, -11, -14, 22, 3, 1, coat);
+    } else {
+      box(c, -18, -12, 36, 4, 2, "#0f172a"); box(c, -11, -28, 22, 17, 3, "#111827"); box(c, -11, -16, 22, 4, 0, coat);
+    }
+    if (acc.phones) { c.strokeStyle = "#334155"; c.lineWidth = 3; c.beginPath(); c.arc(0, -2, 17, Math.PI * 1.05, Math.PI * 1.95); c.stroke(); box(c, -20, -5, 6, 12, 3, "#38bdf8"); box(c, 14, -5, 6, 12, 3, "#38bdf8"); }
+    if (acc.flower) { for (var f = 0; f < 5; f++) disc(c, 14 + Math.cos(f * 1.256) * 3.6, -11 + Math.sin(f * 1.256) * 3.6, 2.8, "#f9a8d4"); disc(c, 14, -11, 2.2, "#fde047"); }
     c.restore();
   }
 
   // 俯視船體，(0,0) 為中心，約 70×150
-  function drawShip(c, ship, cap, x, y, s, tilt, time, gear) {
+  function drawShip(c, ship, cap, x, y, s, tilt, time, gear, boat) {
+    boat = boat || save.boat;
+    var parts_ = boat.parts || {}, color = find(PAINTS, boat.paint).hex || ship.hull, hull = find(SHAPES, boat.shape).hull;
     c.save(); c.translate(x, y); c.rotate(tilt); c.scale(s, s);
-    var hull = [[0, -76], [20, -58], [32, -28], [32, 56], [22, 72], [-22, 72], [-32, 56], [-32, -28], [-20, -58]];
+    if (parts_.oar) [-1, 1].forEach(function (d) {
+      var sw = Math.sin(time * 4) * 10;
+      [-10, 30].forEach(function (oy) {
+        c.strokeStyle = "#a16207"; c.lineWidth = 4; c.beginPath(); c.moveTo(d * 22, oy); c.lineTo(d * 58, oy + sw); c.stroke();
+        c.save(); c.translate(d * 60, oy + sw); c.beginPath(); c.ellipse(0, 0, 9, 5, 0, 0, TAU); c.fillStyle = "#ca8a04"; c.fill(); c.restore();
+      });
+    });
     c.save(); c.translate(16, 30); path(c, hull, "rgba(2,20,40,.32)"); c.restore();
-    var light = ship.id === "speed";
-    prism(c, hull, 18, grad(c, -32, 32, shade(ship.hull, 0.1), shade(ship.hull, 0.45), shade(ship.hull, -0.3)), ship.hull);
-    c.save(); c.translate(0, 13); c.strokeStyle = light ? "#0ea5e9" : "rgba(255,255,255,.75)"; c.lineWidth = 2.5;
-    c.beginPath(); c.moveTo(-32, 56); c.lineTo(-22, 72); c.lineTo(22, 72); c.lineTo(32, 56); c.stroke(); c.restore();
-    var deck = [[0, -66], [16, -52], [26, -26], [26, 54], [18, 65], [-18, 65], [-26, 54], [-26, -26], [-16, -52]];
+    prism(c, hull, 18, grad(c, -36, 36, shade(color, 0.1), shade(color, 0.45), shade(color, -0.3)), color);
+    var deck = hull.map(function (p) { return [p[0] * 0.8, p[1] * 0.87]; });
     path(c, deck, grad(c, -26, 26, "#b08357", "#e3bd8b"));
     c.strokeStyle = "rgba(90,50,20,.3)"; c.lineWidth = 1;
-    for (var px = -18; px <= 18; px += 9) { c.beginPath(); c.moveTo(px, -44); c.lineTo(px, 62); c.stroke(); }
+    for (var px = -18; px <= 18; px += 9) { c.beginPath(); c.moveTo(px, -40); c.lineTo(px, 60); c.stroke(); }
     c.strokeStyle = "#f8fafc"; c.lineWidth = 1.6; c.beginPath();
     deck.forEach(function (p, i) { if (i) c.lineTo(p[0], p[1]); else c.moveTo(p[0], p[1]); }); c.closePath(); c.stroke();
 
+    function sail(sy, i, w) {
+      var puff = 8 + Math.sin(time * 2 + i) * 3;
+      c.beginPath(); c.moveTo(-w, sy + 8); c.quadraticCurveTo(0, sy - puff - 10, w, sy + 8); c.quadraticCurveTo(0, sy - puff + 4, -w, sy + 8);
+      c.save(); c.shadowColor = "rgba(30,20,10,.45)"; c.shadowOffsetX = 9; c.shadowOffsetY = 14; c.shadowBlur = 6;
+      c.fillStyle = grad(c, -w, w, "#a8a29e", "#fffbeb", "#d6d3d1"); c.fill(); c.restore();
+      box(c, -2.5, sy - 14, 5, 22, 2, "#78350f"); ball(c, 0, sy - 14, 4, "#b45309");
+    }
     if (ship.id === "cargo") {
       ["#16a34a", "#f59e0b", "#2563eb", "#e11d48"].forEach(function (col, i) {
         var bx = i % 2 ? 1 : -21, by = i < 2 ? -40 : -19;
@@ -242,13 +350,7 @@
         for (var r = 5; r < 20; r += 5) { c.beginPath(); c.moveTo(bx + r, by - 7); c.lineTo(bx + r, by + 7); c.stroke(); }
       });
     } else if (ship.id === "sail") {
-      [-36, -8].forEach(function (sy, i) {
-        var puff = 8 + Math.sin(time * 2 + i) * 3;
-        c.beginPath(); c.moveTo(-30, sy + 8); c.quadraticCurveTo(0, sy - puff - 10, 30, sy + 8); c.quadraticCurveTo(0, sy - puff + 4, -30, sy + 8);
-        c.save(); c.shadowColor = "rgba(30,20,10,.45)"; c.shadowOffsetX = 9; c.shadowOffsetY = 14; c.shadowBlur = 6;
-        c.fillStyle = grad(c, -30, 30, "#a8a29e", "#fffbeb", "#d6d3d1"); c.fill(); c.restore();
-        box(c, -2.5, sy - 14, 5, 22, 2, "#78350f"); ball(c, 0, sy - 14, 4, "#b45309");
-      });
+      [-36, -8].forEach(function (sy, i) { sail(sy, i, 30); });
     } else if (ship.id === "speed") {
       path(c, [[0, -58], [18, -18], [0, -26], [-18, -18]], "#0ea5e9");
       box(c, -16, -10, 32, 16, 8, "#0f172a"); box(c, -16, -18, 32, 16, 8, grad(c, -16, 16, "#0f172a", "#38bdf8", "#020617"));
@@ -257,13 +359,41 @@
       for (var wx = -8; wx <= 8; wx += 8) { disc(c, wx, -17, 2.6, "#0369a1"); disc(c, wx, -2, 2.6, "#0369a1"); }
       box(c, -7, -52, 14, 16, 5, grad(c, -7, 7, "#991b1b", "#f87171", "#7f1d1d")); disc(c, 0, -51, 5, "#111827");
     }
-    if (gear.armor) { c.strokeStyle = "#94a3b8"; c.lineWidth = 5; c.beginPath(); c.moveTo(-31, 30); c.lineTo(-31, -28); c.lineTo(0, -74); c.lineTo(31, -28); c.lineTo(31, 30); c.stroke(); }
+    if (parts_.sails) sail(-46, 2, 38);
+    if (parts_.funnel) {
+      box(c, -28, -4, 12, 20, 5, grad(c, -28, -16, "#991b1b", "#f87171", "#7f1d1d")); disc(c, -22, -3, 5, "#111827");
+      for (var k = 0; k < 3; k++) { var pf = (time * 0.7 + k / 3) % 1; disc(c, -22 - pf * 14, -6 - pf * 26, 3 + pf * 7, "rgba(226,232,240," + (0.7 * (1 - pf)) + ")"); }
+    }
+    if (parts_.flag) { box(c, 20, -34, 2.5, 30, 1, "#e2e8f0"); path(c, [[22, -34], [44, -28 + Math.sin(time * 6) * 3], [22, -20]], "#ef4444"); }
+    if (parts_.ring) [-1, 1].forEach(function (d) { c.strokeStyle = "#f8fafc"; c.lineWidth = 5; c.beginPath(); c.arc(d * 26, 16, 7, 0, TAU); c.stroke(); c.strokeStyle = "#ef4444"; c.setLineDash([5.5, 5.5]); c.stroke(); c.setLineDash([]); });
+    if (parts_.lamp) { disc(c, 0, -62, 12, "rgba(253,224,71," + (0.25 + Math.sin(time * 3) * 0.1) + ")"); ball(c, 0, -62, 5, "#facc15"); }
+    if (parts_.star) { var tip = hull.reduce(function (m, p) { return Math.min(m, p[1]); }, 0), pts = [];
+      for (var q = 0; q < 10; q++) { var rr = q % 2 ? 4.5 : 11, an = q * Math.PI / 5 - Math.PI / 2, ox = boat.shape === "twin" ? 22 : 0; pts.push([ox + Math.cos(an) * rr, tip + 4 + Math.sin(an) * rr]); }
+      path(c, pts, "#fbbf24"); }
+    if (gear.armor) { c.strokeStyle = "#94a3b8"; c.lineWidth = 4; c.beginPath(); hull.forEach(function (p, i) { if (i) c.lineTo(p[0], p[1]); else c.moveTo(p[0], p[1]); }); c.closePath(); c.stroke(); }
     if (gear.engine) { box(c, -19, 70, 12, 10, 3, "#475569"); box(c, 7, 70, 12, 10, 3, "#475569"); }
     if (gear.radar) { c.save(); c.translate(18, 56); c.rotate(time * 3); box(c, -9, -2, 18, 4, 2, "#e2e8f0"); c.restore(); disc(c, 18, 56, 3, "#ef4444"); }
     if (gear.magnet) { c.strokeStyle = "#dc2626"; c.lineWidth = 4; c.beginPath(); c.arc(-17, 56, 6, 0, Math.PI); c.stroke(); }
     c.fillStyle = "rgba(60,30,10,.3)"; c.beginPath(); c.ellipse(7, 63, 19, 8, 0, 0, TAU); c.fill();
-    drawCaptain(c, cap, 0, 26, 1.2);
+    if (cap) drawCaptain(c, cap, 0, 26, 1.2);
     c.restore();
+  }
+
+  // 側視漁船，(x, y) 為甲板中心
+  function drawSideBoat(c, x, y, time) {
+    var color = hullColor(ship), p = save.boat.parts, shape = save.boat.shape;
+    var H_ = { std: [[-80, -14], [66, -14], [46, 14], [-62, 14]], sharp: [[-76, -14], [96, -16], [48, 14], [-60, 14]],
+      round: [[-82, -14], [74, -14], [66, 8], [40, 20], [-54, 20], [-76, 6]], slim: [[-100, -12], [90, -12], [68, 10], [-84, 10]],
+      twin: [[-82, -14], [72, -14], [62, 18], [30, 18], [20, 2], [-26, 2], [-36, 18], [-68, 18]] }[shape];
+    if (p.sails) { box(c, x - 72, y - 140, 4, 128, 2, "#78350f"); path(c, [[x - 68, y - 136], [x - 68, y - 62], [x - 16 + Math.sin(time * 2) * 5, y - 68]], "#fffbeb"); }
+    if (p.flag) { box(c, x - 44, y - 90, 3, 40, 1, "#e2e8f0"); path(c, [[x - 41, y - 90], [x - 14, y - 82 + Math.sin(time * 6) * 3], [x - 41, y - 74]], "#ef4444"); }
+    if (p.funnel) { box(c, x - 34, y - 74, 14, 26, 4, "#dc2626"); for (var k = 0; k < 3; k++) { var f = (time * 0.7 + k / 3) % 1; disc(c, x - 27 - f * 20, y - 78 - f * 34, 3 + f * 8, "rgba(226,232,240," + (0.75 * (1 - f)) + ")"); } }
+    prism(c, H_.map(function (q) { return [x + q[0], y + q[1]]; }), 7, grad(c, x - 80, x + 66, shade(color, -0.15), shade(color, 0.35), shade(color, -0.3)), color);
+    block(c, x - 62, y - 52, 42, 32, 8, "#e2e8f0"); box(c, x - 54, y - 45, 26, 13, 3, "#0369a1");
+    if (p.ring) { c.strokeStyle = "#f8fafc"; c.lineWidth = 5; c.beginPath(); c.arc(x - 34, y, 8, 0, TAU); c.stroke(); c.strokeStyle = "#ef4444"; c.setLineDash([6.3, 6.3]); c.stroke(); c.setLineDash([]); }
+    if (p.oar) { var sw = Math.sin(time * 4) * 9; c.strokeStyle = "#a16207"; c.lineWidth = 5; c.beginPath(); c.moveTo(x - 6, y - 8); c.lineTo(x - 34 + sw, y + 40); c.stroke(); disc(c, x - 35 + sw, y + 42, 7, "#ca8a04"); }
+    if (p.lamp) { disc(c, x - 41, y - 64, 11, "rgba(253,224,71,.3)"); ball(c, x - 41, y - 64, 6, "#facc15"); }
+    if (p.star) { var tip = H_[1], pts = []; for (var i = 0; i < 10; i++) { var r = i % 2 ? 4 : 10, a = i * Math.PI / 5 - Math.PI / 2; pts.push([x + tip[0] - 4 + Math.cos(a) * r, y + tip[1] - 2 + Math.sin(a) * r]); } path(c, pts, "#fbbf24"); }
   }
 
   function activeGear() {
@@ -303,7 +433,7 @@
 
   function start(g_) {
     audioOn();
-    game = g_; ship = find(SHIPS, save.ship); cap = find(CAPTAINS, save.captain); gear = activeGear();
+    game = g_; ship = find(SHIPS, save.ship); cap = save.look; gear = activeGear();
     lives = ship.lives + (gear.armor ? 1 : 0); hits = 0; earned = 0; elapsed = 0; hurt = 0; shake = 0; scroll = 0;
     parts = []; pops = []; keys = {}; pointer.down = false; banner.life = 0;
     state = "play";
@@ -613,6 +743,7 @@
       small: { v: 8, r: 16, speed: 90, color: "#fb923c", depth: [260, 400] },
       mid: { v: 20, r: 24, speed: 70, color: "#38bdf8", depth: [380, 540] },
       gold: { v: 60, r: 20, speed: 160, color: "#facc15", depth: [500, 660] },
+      big: { v: 130, r: 40, speed: 55, color: "#475569", depth: [480, 620] },
       chest: { v: 45, r: 22, speed: 0, color: "#92400e", depth: [670, 680] },
       jelly: { v: 0, r: 20, speed: 45, color: "#f472b6", depth: [320, 640] }
     };
@@ -621,8 +752,13 @@
       fish.push({ kind: name, k: k, dir: dir, x: name === "chest" ? 40 + Math.random() * (W - 80) : dir > 0 ? -40 : W + 40,
                   y: k.depth[0] + Math.random() * (k.depth[1] - k.depth[0]), phase: Math.random() * TAU });
     }
-    ["small", "small", "mid", "gold", "jelly", "chest"].forEach(function (n) { add(n); fish[fish.length - 1].x = 40 + Math.random() * (W - 80); });
+    ["small", "small", "mid", "gold", "jelly", "chest", "big"].forEach(function (n) { add(n); fish[fish.length - 1].x = 40 + Math.random() * (W - 80); });
     say("按住放魚鉤，放開收線");
+    var tension = 0, surge = 0, calm = 1.2, zoom = 1, dragX = 0;
+    function view() { return { x: clamp(boat, W / 2 / zoom, W - W / 2 / zoom), y: clamp((SEA - 60 + hook) / 2 + (hook - SEA) * (zoom - 1) * 0.2, H / 2 / zoom, H - H / 2 / zoom) }; }
+    function screen(x, y) { var v = view(); return { x: (x - v.x) * zoom + W / 2, y: (y - v.y) * zoom + H / 2 }; }
+    function setZoom(z) { zoom = clamp(z, 1, 2.4); }
+    var ZOOM_BUTTONS = [{ x: W - 34, y: 132, t: "＋", k: 1.3 }, { x: W - 34, y: 182, t: "－", k: 1 / 1.3 }];
     function drawFish(f) {
       var r = f.k.r;
       g.save(); g.translate(f.x, f.y + Math.sin(t * 3 + f.phase) * 3);
@@ -644,18 +780,40 @@
       g.restore();
     }
     return {
-      down: function (q) { holding = true; boat = clamp(q.x, 80, W - 80); },
-      move: function (q) { if (holding) boat = clamp(q.x, 80, W - 80); },
+      down: function (q) {
+        var btn = ZOOM_BUTTONS.filter(function (b) { return Math.hypot(q.x - b.x, q.y - b.y) < 24; })[0];
+        if (btn) { setZoom(zoom * btn.k); return; }
+        holding = true; dragX = q.x;
+        if (zoom === 1 && !(catchOf && catchOf.kind === "big")) boat = clamp(q.x, 80, W - 80);
+      },
+      move: function (q) {
+        if (!holding) return;
+        boat = clamp(zoom === 1 ? q.x : boat + (q.x - dragX) / zoom, 80, W - 80); dragX = q.x;
+      },
       up: function () { holding = false; },
+      zoom: function (k) { setZoom(zoom * k); },
+      key: function (k) { if (k === "+" || k === "=") setZoom(zoom * 1.3); else if (k === "-") setZoom(zoom / 1.3); },
       hint: function () { return "剩 " + Math.max(0, Math.ceil(LIMIT - elapsed)) + " 秒"; },
       update: function (dt) {
         boat = clamp(boat + axis("arrowleft", "a", "arrowright", "d") * 190 * (gear.engine ? 1.3 : 1) * dt, 80, W - 80);
         var lower = holding || keys[" "] || keys.arrowdown || keys.s;
-        hook = clamp(hook + (lower && !catchOf ? 280 : -(catchOf ? 230 : 320)) * dt, SEA + 30, H - 30);
+        var fighting = catchOf && catchOf.kind === "big";
+        if (fighting) {
+          // 大魚掙扎：收線張力上升，按住放線才會下降；拉到滿就斷線
+          if (surge > 0) surge -= dt; else { calm -= dt; if (calm <= 0) { surge = 0.9; calm = 1.1 + Math.random(); } }
+          tension = clamp(tension + (lower ? -0.8 : surge > 0 ? 0.6 : 0.22) * dt, 0, 1);
+          hook = clamp(hook + (lower ? (surge > 0 ? 110 : 45) : surge > 0 ? -20 : -105) * dt, SEA + 30, H - 30);
+          boat = clamp(boat + Math.sin(t * 7) * (surge > 0 ? 70 : 20) * dt, 80, W - 80);
+          if (tension >= 1) {
+            var at = screen(boat, hook); catchOf = null; tension = 0; shake = 0.7; boomSound();
+            pop(at.x, at.y, "啪！線斷了", "252,165,165");
+          }
+        } else hook = clamp(hook + (lower && !catchOf ? 280 : -(catchOf ? 230 : 320)) * dt, SEA + 30, H - 30);
         spawn -= dt;
         if (spawn <= 0) {
           var r = Math.random();
-          add(r < 0.42 ? "small" : r < 0.65 ? "mid" : r < 0.77 ? "gold" : r < 0.85 ? "chest" : "jelly");
+          add(r < 0.36 ? "small" : r < 0.58 ? "mid" : r < 0.69 ? "gold" : r < 0.77 ? "chest" : r < 0.87 ? "big" : "jelly");
+          if (fish.filter(function (f) { return f.kind === "big"; }).length > 2) fish.pop();
           if (fish.filter(function (f) { return f.kind === "chest"; }).length > 2) fish.pop();
           spawn = 0.75;
         }
@@ -664,15 +822,20 @@
           f.x += f.dir * f.k.speed * dt;
           if (hurt > 0 || Math.hypot(f.x - boat, f.y - hook) > f.k.r + reach + 8) return;
           if (f.kind === "jelly") {
-            f.done = true; catchOf = null; crash(boat, hook, "蹦！被水母電到");
-          } else if (!catchOf) { f.done = true; catchOf = f; }
+            var z = screen(boat, hook); f.done = true; catchOf = null; tension = 0; crash(z.x, z.y, "蹦！被水母電到");
+          } else if (!catchOf) {
+            f.done = true; catchOf = f;
+            if (f.kind === "big") { tension = 0.15; surge = 0; calm = 1.2; say("大魚上鉤！太緊就按住放線"); }
+          }
         });
         fish = fish.filter(function (f) { return !f.done && f.x > -60 && f.x < W + 60; });
-        if (catchOf && hook <= SEA + 31) { earn(catchOf.k.v, boat, SEA - 70, "上鉤"); catchOf = null; }
+        if (catchOf && hook <= SEA + 31) { var u = screen(boat, SEA - 70); earn(catchOf.k.v, u.x, u.y, catchOf.kind === "big" ? "大魚" : "上鉤"); catchOf = null; tension = 0; }
         if (lives <= 0) finish("🛟 漁網破了", "");
         else if (elapsed >= LIMIT) finish("🎣 滿載而歸", "");
       },
       draw: function () {
+        var v = view();
+        g.save(); g.translate(W / 2, H / 2); g.scale(zoom, zoom); g.translate(-v.x, -v.y);
         sky(elapsed / LIMIT, SEA);
         var sea = g.createLinearGradient(0, SEA, 0, H);
         sea.addColorStop(0, "#0ea5e9"); sea.addColorStop(1, "#04203a");
@@ -691,15 +854,25 @@
         }
         // 側視漁船
         var by = SEA - 8 + Math.sin(t * 2) * 3;
-        prism(g, [[boat - 80, by - 14], [boat + 66, by - 14], [boat + 46, by + 14], [boat - 62, by + 14]], 7,
-          grad(g, boat - 80, boat + 66, shade(ship.hull, -0.15), shade(ship.hull, 0.35), shade(ship.hull, -0.3)), ship.hull);
-        block(g, boat - 62, by - 52, 42, 32, 8, "#e2e8f0"); box(g, boat - 54, by - 45, 26, 13, 3, "#0369a1");
+        drawSideBoat(g, boat, by, t);
         drawCaptain(g, cap, boat + 2, by - 40, 1);
         g.strokeStyle = "#78350f"; g.lineWidth = 4; g.beginPath(); g.moveTo(boat + 14, by - 22); g.quadraticCurveTo(boat + 40, by - 70, boat + 62, by - 58); g.stroke();
-        g.strokeStyle = "#f8fafc"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(boat + 62, by - 58); g.lineTo(boat, hook); g.stroke();
+        var tight = catchOf && catchOf.kind === "big" ? tension : 0;
+        g.strokeStyle = tight > 0.7 ? "#f87171" : tight > 0.4 ? "#fde047" : "#f8fafc"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(boat + 62, by - 58); g.lineTo(boat, hook); g.stroke();
         g.strokeStyle = "#e2e8f0"; g.lineWidth = 3; g.beginPath(); g.arc(boat - 5, hook, 6, 0, Math.PI * 1.25); g.stroke();
         if (catchOf) { var sx = catchOf.x, sy = catchOf.y; catchOf.x = boat; catchOf.y = hook + 16; drawFish(catchOf); catchOf.x = sx; catchOf.y = sy; }
+        g.restore();
         drawParts();
+        ZOOM_BUTTONS.forEach(function (b) {
+          disc(g, b.x, b.y, 21, "rgba(6,36,63,.75)");
+          g.fillStyle = "#fef3c7"; g.textAlign = "center"; g.font = "bold 24px sans-serif"; g.fillText(b.t, b.x, b.y + 8);
+        });
+        if (catchOf && catchOf.kind === "big") {
+          box(g, 90, H - 70, W - 180, 18, 9, "rgba(6,36,63,.85)");
+          box(g, 93, H - 67, Math.max(12, (W - 186) * tension), 12, 6, tension > 0.7 ? "#ef4444" : tension > 0.4 ? "#facc15" : "#22c55e");
+          g.fillStyle = "#fff"; g.textAlign = "center"; g.font = "bold 16px 'Microsoft JhengHei', sans-serif";
+          g.fillText(surge > 0 ? "⚠ 大魚用力拉！按住放線" : "釣線張力（放開收線）", W / 2, H - 80);
+        }
         progress(elapsed / LIMIT);
       }
     };
@@ -784,7 +957,7 @@
           critter("jelly", swim(14, 30), H - 150, 0.9, 1, 0); critter("jelly", W - swim(10, 260), H - 55, 1, 1, 2); critter("turtle", swim(20, 400), H - 25, 0.8, 1, 1);
         }
         g.save(); g.translate(0, camera);
-        prism(g, [[40, BASE + BH], [440, BASE + BH], [400, BASE + 84], [80, BASE + 84]], 10, grad(g, 40, 440, shade(ship.hull, -0.2), shade(ship.hull, 0.3), shade(ship.hull, -0.35)), ship.hull);
+        prism(g, [[40, BASE + BH], [440, BASE + BH], [400, BASE + 84], [80, BASE + 84]], 10, grad(g, 40, 440, shade(hullColor(ship), -0.2), shade(hullColor(ship), 0.3), shade(hullColor(ship), -0.35)), hullColor(ship));
         drawCaptain(g, cap, 70, BASE + 4, 1.1);
         // 越接近倒塌晃得越厲害
         var wobble = collapse ? 0 : clamp((28 - margin) / 28, 0, 1);
@@ -1104,7 +1277,8 @@
     disc(pg, 75, 75, 72, "#c9a24b"); disc(pg, 75, 75, 68, "#0e7490");
     pg.strokeStyle = "rgba(255,255,255,.3)"; pg.lineWidth = 2;
     for (var i = 0; i < 4; i++) { pg.beginPath(); pg.arc(75, 75, 30 + (t * 12 + i * 10) % 38, 0, TAU); pg.stroke(); }
-    drawShip(pg, find(SHIPS, save.ship), find(CAPTAINS, save.captain), 75, 68 + Math.sin(t * 2) * 2, 0.7, Math.sin(t) * 0.04, t, activeGear());
+    if (save.tab === "captains") drawCaptain(pg, save.look, 75, 80 + Math.sin(t * 2) * 2, 2.15);
+    else drawShip(pg, find(SHIPS, save.ship), save.look, 75, 72 + Math.sin(t * 2) * 2, 0.66, Math.sin(t) * 0.04, t, activeGear());
   }
 
   function card(title, desc, tag, on, action, paint) {
@@ -1124,10 +1298,32 @@
   }
   function heading(text) { var h = document.createElement("h3"); h.textContent = text; $("list").appendChild(h); }
 
-  function buy(item) {
-    if (save.coins < item.price) return false;
-    save.coins -= item.price; save.owned.push(item.id); coinSound(); return true;
+  var toastTimer = 0;
+  function toast(text) {
+    var el = $("toast"); el.textContent = text; el.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { el.hidden = true; }, 1600);
   }
+  function buy(item, id) {
+    if (save.coins < item.price) { toast("金幣不夠，還差 " + (item.price - save.coins)); return false; }
+    save.coins -= item.price; save.owned.push(id || item.id); coinSound(); return true;
+  }
+  // 免費或已買過直接用，否則先扣金幣解鎖
+  function unlock(item, id) { audioOn(); return !item.price || save.owned.indexOf(id) >= 0 || buy(item, id); }
+  function tiles(title, items, prefix, isOn, use, paint) {
+    heading(title);
+    var wrap = document.createElement("div"); wrap.className = "tiles"; $("list").appendChild(wrap);
+    items.forEach(function (item) {
+      var id = prefix + item.id, have = !item.price || save.owned.indexOf(id) >= 0, on = isOn(item);
+      var b = document.createElement("button"); b.type = "button"; b.className = "tile" + (on ? " on" : "");
+      var c = document.createElement("canvas"); c.width = c.height = 108; var x = c.getContext("2d"); x.scale(2, 2); paint(x, item); b.appendChild(c);
+      var name = document.createElement("b"); name.textContent = item.name; b.appendChild(name);
+      var tag = document.createElement("small"); tag.textContent = on ? "✔ 使用中" : have ? "換上" : "🔒 🪙 " + item.price; b.appendChild(tag);
+      b.onclick = function () { if (!unlock(item, id)) return; use(item, on); persist(); renderHome(); };
+      wrap.appendChild(b);
+    });
+  }
+  function withLook(key, value) { var o = JSON.parse(JSON.stringify(save.look)); if (key === "acc") { o.acc = {}; o.acc[value] = true; } else o[key] = value; return o; }
+  function withBoat(key, value) { var o = JSON.parse(JSON.stringify(save.boat)); if (key === "parts") { o.parts = {}; o.parts[value] = true; } else o[key] = value; return o; }
 
   function renderHome() {
     var scrollTop = $("list").scrollTop;
@@ -1141,21 +1337,35 @@
       });
       heading("五款遊戲賺的金幣，都能到造船廠使用");
     } else if (save.tab === "captains") {
-      CAPTAINS.forEach(function (c) {
-        var on = save.captain === c.id;
-        card(c.name, c.desc, on ? "✔ 掌舵中" : "選擇", on, function () { audioOn(); save.captain = c.id; persist(); renderHome(); },
-          function (x) { drawCaptain(x, c, 23, 22, 0.8); });
+      Object.keys(LOOKS).forEach(function (key) {
+        var group = LOOKS[key];
+        tiles(group.name, group.items, "look." + key + ".",
+          function (item) { return group.multi ? !!save.look.acc[item.id] : save.look[key] === item.id; },
+          function (item, on) {
+            if (!group.multi) { save.look[key] = item.id; return; }
+            if (!on && item.eye) group.items.forEach(function (o) { if (o.eye) delete save.look.acc[o.id]; });
+            if (on) delete save.look.acc[item.id]; else save.look.acc[item.id] = true;
+          },
+          function (x, item) { drawCaptain(x, withLook(key, item.id), 27, 28, 0.95); });
       });
     } else {
       heading("船隻（金幣靠出航賺取）");
       SHIPS.forEach(function (s) {
         var have = save.owned.indexOf(s.id) >= 0, on = save.ship === s.id;
-        card(s.name, s.desc, on ? "✔ 使用中" : have ? "換上" : "🪙 " + s.price, on, function () {
+        card(s.name, s.desc, on ? "✔ 使用中" : have ? "換上" : "🔒 🪙 " + s.price, on, function () {
           audioOn();
           if (!have && !buy(s)) return;
           save.ship = s.id; persist(); renderHome();
-        }, function (x) { drawShip(x, s, find(CAPTAINS, save.captain), 23, 23, 0.29, 0, 0, {}); });
+        }, function (x) { drawShip(x, s, save.look, 23, 23, 0.26, 0, 0, {}); });
       });
+      var mine = find(SHIPS, save.ship);
+      tiles("船身形狀", SHAPES, "shape.", function (i) { return save.boat.shape === i.id; }, function (i) { save.boat.shape = i.id; },
+        function (x, i) { drawShip(x, mine, null, 27, 28, 0.31, 0, 0, {}, withBoat("shape", i.id)); });
+      tiles("船身顏色", PAINTS, "paint.", function (i) { return save.boat.paint === i.id; }, function (i) { save.boat.paint = i.id; },
+        function (x, i) { drawShip(x, mine, null, 27, 28, 0.31, 0, 0, {}, withBoat("paint", i.id)); });
+      tiles("船上配件（可複選，再點一次卸下）", PARTS, "part.", function (i) { return !!save.boat.parts[i.id]; },
+        function (i, on) { if (on) delete save.boat.parts[i.id]; else save.boat.parts[i.id] = true; },
+        function (x, i) { x.textAlign = "center"; x.font = "30px sans-serif"; x.fillText(i.icon, 27, 38); });
       heading("配備（買了可隨時裝上或卸下）");
       GEAR.forEach(function (q) {
         var have = save.owned.indexOf(q.id) >= 0, on = activeGear()[q.id];
@@ -1180,10 +1390,20 @@
     return { x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H };
   }
   function send(name, arg) { if (state === "play" && mode && mode[name]) mode[name](arg); }
-  cv.addEventListener("pointerdown", function (e) { cv.setPointerCapture(e.pointerId); send("down", canvasPoint(e)); });
-  cv.addEventListener("pointermove", function (e) { send("move", canvasPoint(e)); });
-  cv.addEventListener("pointerup", function () { send("up"); });
-  cv.addEventListener("pointercancel", function () { send("up"); });
+  var touches = {}, pinch = 0;
+  function spread() { var k = Object.keys(touches); return k.length < 2 ? 0 : Math.hypot(touches[k[0]].x - touches[k[1]].x, touches[k[0]].y - touches[k[1]].y); }
+  cv.addEventListener("pointerdown", function (e) {
+    cv.setPointerCapture(e.pointerId); var p = canvasPoint(e); touches[e.pointerId] = p;
+    if (mode && mode.zoom && spread()) { pinch = spread(); send("up"); } else send("down", p);
+  });
+  cv.addEventListener("pointermove", function (e) {
+    var p = canvasPoint(e); if (touches[e.pointerId]) touches[e.pointerId] = p;
+    if (pinch) { var d = spread(); if (d) { send("zoom", d / pinch); pinch = d; } } else send("move", p);
+  });
+  function release(e) { delete touches[e.pointerId]; if (!spread()) pinch = 0; send("up"); }
+  cv.addEventListener("pointerup", release);
+  cv.addEventListener("pointercancel", release);
+  cv.addEventListener("wheel", function (e) { if (state === "play" && mode && mode.zoom) { e.preventDefault(); send("zoom", e.deltaY < 0 ? 1.12 : 1 / 1.12); } }, { passive: false });
   addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
       if (state === "play") pause();
