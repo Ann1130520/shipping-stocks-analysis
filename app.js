@@ -3585,6 +3585,7 @@ function init3DDigitalTwinShip() {
   let clock = new THREE.Clock();
   function animate() {
     shipAnimationId = requestAnimationFrame(animate);
+    if (document.getElementById('intro')) return; // 開場動畫播放中先不畫，讓出效能
     const time = clock.getElapsedTime();
 
     // Gentle wave movement on ship
@@ -4500,6 +4501,7 @@ function init3DMaritimeRoutesSandbox() {
   // Animation Loop with Real Heading Rotation & Smooth Camera Gliding
   function animateRoutes() {
     requestAnimationFrame(animateRoutes);
+    if (document.getElementById('intro')) return; // 開場動畫播放中先不畫，讓出效能
 
     // 1. Move Ships along Real Routes and Align Bow with Heading
     routeParticles.forEach(p => {

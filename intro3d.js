@@ -54,6 +54,8 @@
     return { key: k, el: b };
   });
   document.body.appendChild(root);
+  // 播放期間不繪製背後的首頁（版面尺寸保留），把效能留給開場
+  var hide = document.createElement("style"); hide.textContent = "body > *:not(#intro) { visibility: hidden !important; }"; document.head.appendChild(hide);
   var oldOverflow = document.documentElement.style.overflow;
   document.documentElement.style.overflow = "hidden";
 
@@ -105,7 +107,7 @@
   };
 
   function close() {
-    if (done) return; done = true; stopMusic();
+    if (done) return; done = true; stopMusic(); hide.remove();
     document.documentElement.style.overflow = oldOverflow;
     removeEventListener("resize", resize); removeEventListener("keydown", onKey);
     root.style.opacity = "0"; root.style.pointerEvents = "none";
@@ -436,7 +438,7 @@
   }
   function loop(now) {
     if (done) return;
-    var dt = last ? Math.min(0.1, (now - last) / 1000) : 0; last = now; time += dt; st += dt;
+    var dt = last ? Math.min(0.25, (now - last) / 1000) : 0; last = now; time += dt; st += dt;
     // 旁白還沒講完就多停一下（最多 9 秒，避免語音事件沒回報時卡住）
     if (st >= SCENE && (!speaking || st > 9)) {
       if (scene === COUNT - 1) { close(); return; }
