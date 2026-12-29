@@ -1,9 +1,11 @@
-/* 3D 版樣品（intro3d.html 使用；正式網站仍用 intro.js）
-   進站開場動畫：歡迎來到航運王國＋網站功能簡介（約 20 秒，中／英／日，可跳過）
+/* 進站開場動畫（3D 版，首頁使用；裝置不支援 WebGL 時改載入 2D 版 intro.js）
+   ：歡迎來到航運王國＋網站功能簡介（約 20 秒，中／英／日，可跳過）
    旁白是預先用 edge-tts（微軟神經語音）產生的音檔，放在 voice/；瀏覽器不允許自動出聲，要點「開啟旁白」才有聲音 */
 (function () {
   "use strict";
   if (window.top !== window) return;
+  function fallback() { var s = document.createElement("script"); s.src = "intro.js?v=6"; document.body.appendChild(s); }
+  try { var probe = document.createElement("canvas"); if (!window.THREE || !(probe.getContext("webgl2") || probe.getContext("webgl"))) { fallback(); return; } } catch (e) { fallback(); return; }
   var SCENE = 4, COUNT = 5, TAU = Math.PI * 2;
   var TEXT = {
     zh: { label: "中", voice: "zh-TW", on: "🔊 開啟旁白", off: "🔇 關閉聲音", skip: "跳過 ▶▶", note: "僅供研究參考，不構成投資建議",
@@ -107,7 +109,7 @@
     document.documentElement.style.overflow = oldOverflow;
     removeEventListener("resize", resize); removeEventListener("keydown", onKey);
     root.style.opacity = "0"; root.style.pointerEvents = "none";
-    setTimeout(function () { root.remove(); }, 750);
+    setTimeout(function () { root.remove(); if (R) { R.dispose(); R.forceContextLoss(); } }, 750);
   }
   function onKey(e) { if (e.key === "Escape") close(); }
   skip.onclick = close;
