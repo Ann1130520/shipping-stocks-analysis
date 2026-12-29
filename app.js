@@ -580,8 +580,21 @@ function applyMarketDataToUI(data, options = {}) {
     };
     updateBenchmarkTicker('2330');
     updateBenchmarkTicker('0050');
-    updateIndexTicker('elec', 'ticker-idx-elec', 'ticker-idx-elec-change', 'ticker-idx-elec-range', 'ticker-idx-elec-vol');
-    updateIndexTicker('fin', 'ticker-idx-fin', 'ticker-idx-fin-change', 'ticker-idx-fin-range', 'ticker-idx-fin-vol');
+    // 電子、金融類指數只有鉅亨網即時報價；updateIndexTicker 只在上面的區塊有效，這裡另外寫
+    ['elec', 'fin'].forEach(key => {
+      const item = data.global_indices && data.global_indices[key];
+      if (!item || item.status !== 'success') return;
+      const priceElem = document.getElementById(`ticker-idx-${key}-price`);
+      const changeElem = document.getElementById(`ticker-idx-${key}-change`);
+      const amountElem = document.getElementById(`ticker-idx-${key}-vol`);
+      if (priceElem) priceElem.textContent = Math.round(item.price).toLocaleString();
+      if (changeElem) {
+        const isUp = item.change >= 0;
+        changeElem.className = `${isUp ? 'text-rose-400' : 'text-emerald-400'} font-mono text-[10px] font-bold`;
+        changeElem.textContent = `${isUp ? '+' : ''}${item.change_percent}%`;
+      }
+      if (amountElem && item.amount_ntd) amountElem.textContent = `額: ${Math.round(item.amount_ntd / 1e8).toLocaleString()}億`;
+    });
   }
 
   if (redrawNews && data.live_news && Array.isArray(data.live_news) && data.live_news.length > 0) {
