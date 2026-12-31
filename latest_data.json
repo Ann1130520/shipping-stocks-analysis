@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 15:45:41",
+  "last_updated": "2026-12-31 22:13:28",
   "stocks": {
     "2603": {
       "symbol": "2603.TW",
@@ -90,20 +90,20 @@
     "0050": {
       "symbol": "0050.TW",
       "price": 90.9,
-      "prev_close": 90.8,
-      "change": 0.1,
-      "change_percent": 0.11,
+      "prev_close": 91.5,
+      "change": -0.6,
+      "change_percent": -0.66,
       "high": 91.35,
       "low": 89.95,
       "volume": 53563674,
       "status": "success",
       "technicals": {
-        "ma5": 89.37,
-        "ma20": 90.63,
-        "ma60": 98.48,
-        "ma240": 94.32,
-        "bias_20": 0.3,
-        "bias_60": -7.7,
+        "ma5": 90.26,
+        "ma20": 90.34,
+        "ma60": 98.08,
+        "ma240": 94.41,
+        "bias_20": 0.62,
+        "bias_60": -7.32,
         "rsi14": 48.4,
         "trend": "短期轉強 (站上20MA月線)"
       }
@@ -149,8 +149,8 @@
       "prev_close": 6296.88,
       "change": 14.44,
       "change_percent": 0.23,
-      "high": 0.0,
-      "low": 0.0,
+      "high": 6300.87,
+      "low": 6284.59,
       "volume": 0,
       "status": "success"
     }
@@ -158,12 +158,12 @@
   "commodities": {
     "brent": {
       "symbol": "BZ=F",
-      "price": 87.86,
-      "prev_close": 87.18,
-      "change": 0.68,
-      "change_percent": 0.78,
-      "high": 87.86,
-      "low": 87.86,
+      "price": 89.03,
+      "prev_close": 84.32,
+      "change": 4.71,
+      "change_percent": 5.59,
+      "high": 89.03,
+      "low": 89.03,
       "volume": 0,
       "status": "success"
     }
@@ -171,10 +171,10 @@
   "macro_indicators": {
     "usdtwd": {
       "symbol": "USDTWD=X",
-      "price": 33.05,
+      "price": 33.1,
       "prev_close": 33.05,
-      "change": 0.0,
-      "change_percent": 0.0,
+      "change": 0.05,
+      "change_percent": 0.15,
       "high": 33.16,
       "low": 33.02,
       "volume": 0,
@@ -182,12 +182,12 @@
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "price": 107.09,
+      "price": 107.08,
       "prev_close": 107.0,
-      "change": 0.09,
-      "change_percent": 0.08,
-      "high": 107.09,
-      "low": 106.94,
+      "change": 0.08,
+      "change_percent": 0.07,
+      "high": 107.32,
+      "low": 106.71,
       "volume": 0,
       "status": "success"
     }
@@ -229,170 +229,135 @@
   },
   "fundamentals": {
     "2330": {
-      "date": "1151230",
-      "pe": 22.14,
-      "yield": 1.01,
-      "pb": 8.06
+      "date": "1151231",
+      "pe": 21.88,
+      "yield": 1.02,
+      "pb": 7.97
     },
     "2603": {
-      "date": "1151230",
-      "pe": 7.34,
-      "yield": 5.94,
+      "date": "1151231",
+      "pe": 7.38,
+      "yield": 5.9,
       "pb": 0.96
     },
     "2609": {
-      "date": "1151230",
-      "pe": 7.79,
-      "yield": 3.2,
+      "date": "1151231",
+      "pe": 7.82,
+      "yield": 3.19,
       "pb": 0.63
     },
     "2615": {
-      "date": "1151230",
-      "pe": 5.97,
-      "yield": 2.76,
-      "pb": 0.98
+      "date": "1151231",
+      "pe": 5.91,
+      "yield": 2.79,
+      "pb": 0.97
     }
   },
   "institutional": {
     "2609": {
-      "date": "20261230",
-      "foreign_lots": 6995.0,
-      "trust_lots": 1629.0,
-      "dealer_lots": 1186.2,
-      "total_lots": 9810.2
-    },
-    "2603": {
-      "date": "20261230",
-      "foreign_lots": 5547.8,
-      "trust_lots": 1165.1,
-      "dealer_lots": 770.5,
-      "total_lots": 7483.4
-    },
-    "2615": {
-      "date": "20261230",
-      "foreign_lots": 1569.0,
-      "trust_lots": -4.0,
-      "dealer_lots": 513.4,
-      "total_lots": 2078.4
-    },
-    "2330": {
-      "date": "20261230",
-      "foreign_lots": 127.1,
-      "trust_lots": 275.6,
-      "dealer_lots": 1219.5,
-      "total_lots": 1622.2
+      "date": "20261231",
+      "foreign_lots": 1396.9,
+      "trust_lots": 2078.0,
+      "dealer_lots": -33.5,
+      "total_lots": 3441.4
     },
     "0050": {
-      "date": "20261230",
-      "foreign_lots": -21041.0,
-      "trust_lots": 7730.0,
-      "dealer_lots": 12320.6,
-      "total_lots": -990.4
+      "date": "20261231",
+      "foreign_lots": -2061.2,
+      "trust_lots": 3382.0,
+      "dealer_lots": 1022.4,
+      "total_lots": 2343.2
+    },
+    "2603": {
+      "date": "20261231",
+      "foreign_lots": 10901.4,
+      "trust_lots": -10742.6,
+      "dealer_lots": 523.0,
+      "total_lots": 681.8
+    },
+    "2615": {
+      "date": "20261231",
+      "foreign_lots": -401.2,
+      "trust_lots": -41.0,
+      "dealer_lots": 35.9,
+      "total_lots": -406.3
+    },
+    "2330": {
+      "date": "20261231",
+      "foreign_lots": -3617.0,
+      "trust_lots": 570.2,
+      "dealer_lots": 3.8,
+      "total_lots": -3042.9
     }
   },
   "institutional_3d": {
-    "2609": {
-      "foreign_lots_3d": 4023.6,
-      "trust_lots_3d": 13507.8,
-      "dealer_lots_3d": 1248.2,
-      "total_lots_3d": 18779.5,
+    "0050": {
+      "foreign_lots_3d": -24748.8,
+      "trust_lots_3d": 18300.0,
+      "dealer_lots_3d": 53100.8,
+      "total_lots_3d": 46652.0,
       "dates": [
-        "20261223",
         "20261224",
         "20261228",
         "20261229",
-        "20261230"
-      ]
-    },
-    "2615": {
-      "foreign_lots_3d": 4417.1,
-      "trust_lots_3d": 81.4,
-      "dealer_lots_3d": 476.1,
-      "total_lots_3d": 4974.5,
-      "dates": [
-        "20261223",
-        "20261224",
-        "20261228",
-        "20261229",
-        "20261230"
-      ]
-    },
-    "2603": {
-      "foreign_lots_3d": 166.6,
-      "trust_lots_3d": 5931.5,
-      "dealer_lots_3d": 1272.7,
-      "total_lots_3d": 7370.8,
-      "dates": [
-        "20261223",
-        "20261224",
-        "20261228",
-        "20261229",
-        "20261230"
+        "20261230",
+        "20261231"
       ]
     },
     "2330": {
-      "foreign_lots_3d": -1729.2,
-      "trust_lots_3d": 1952.2,
-      "dealer_lots_3d": 3338.4,
-      "total_lots_3d": 3561.3,
+      "foreign_lots_3d": -1935.4,
+      "trust_lots_3d": 2589.1,
+      "dealer_lots_3d": 2904.4,
+      "total_lots_3d": 3558.1,
       "dates": [
-        "20261223",
         "20261224",
         "20261228",
         "20261229",
-        "20261230"
+        "20261230",
+        "20261231"
       ]
     },
-    "0050": {
-      "foreign_lots_3d": -59539.0,
-      "trust_lots_3d": 19218.0,
-      "dealer_lots_3d": -3116.9,
-      "total_lots_3d": -43437.8,
+    "2609": {
+      "foreign_lots_3d": 4691.2,
+      "trust_lots_3d": 13134.0,
+      "dealer_lots_3d": 1329.6,
+      "total_lots_3d": 19154.7,
       "dates": [
-        "20261223",
         "20261224",
         "20261228",
         "20261229",
-        "20261230"
+        "20261230",
+        "20261231"
+      ]
+    },
+    "2615": {
+      "foreign_lots_3d": 3596.8,
+      "trust_lots_3d": -51.2,
+      "dealer_lots_3d": 701.0,
+      "total_lots_3d": 4246.6,
+      "dates": [
+        "20261224",
+        "20261228",
+        "20261229",
+        "20261230",
+        "20261231"
+      ]
+    },
+    "2603": {
+      "foreign_lots_3d": 12605.9,
+      "trust_lots_3d": -6274.2,
+      "dealer_lots_3d": 1669.2,
+      "total_lots_3d": 8000.9,
+      "dates": [
+        "20261224",
+        "20261228",
+        "20261229",
+        "20261230",
+        "20261231"
       ]
     }
   },
   "institutional_daily": [
-    {
-      "date": "20261223",
-      "data": {
-        "2609": {
-          "foreign_lots": 729.3,
-          "trust_lots": 2451.8,
-          "dealer_lots": -114.9,
-          "total_lots": 3066.2
-        },
-        "2615": {
-          "foreign_lots": 419.1,
-          "trust_lots": 91.6,
-          "dealer_lots": -189.0,
-          "total_lots": 321.6
-        },
-        "2603": {
-          "foreign_lots": -1537.9,
-          "trust_lots": 1463.1,
-          "dealer_lots": 126.5,
-          "total_lots": 51.7
-        },
-        "2330": {
-          "foreign_lots": -3410.8,
-          "trust_lots": -66.7,
-          "dealer_lots": 437.8,
-          "total_lots": -3039.7
-        },
-        "0050": {
-          "foreign_lots": -36851.4,
-          "trust_lots": 4300.0,
-          "dealer_lots": -55195.3,
-          "total_lots": -87746.6
-        }
-      }
-    },
     {
       "date": "20261224",
       "data": {
@@ -530,6 +495,41 @@
           "trust_lots": 7730.0,
           "dealer_lots": 12320.6,
           "total_lots": -990.4
+        }
+      }
+    },
+    {
+      "date": "20261231",
+      "data": {
+        "2609": {
+          "foreign_lots": 1396.9,
+          "trust_lots": 2078.0,
+          "dealer_lots": -33.5,
+          "total_lots": 3441.4
+        },
+        "0050": {
+          "foreign_lots": -2061.2,
+          "trust_lots": 3382.0,
+          "dealer_lots": 1022.4,
+          "total_lots": 2343.2
+        },
+        "2603": {
+          "foreign_lots": 10901.4,
+          "trust_lots": -10742.6,
+          "dealer_lots": 523.0,
+          "total_lots": 681.8
+        },
+        "2615": {
+          "foreign_lots": -401.2,
+          "trust_lots": -41.0,
+          "dealer_lots": 35.9,
+          "total_lots": -406.3
+        },
+        "2330": {
+          "foreign_lots": -3617.0,
+          "trust_lots": 570.2,
+          "dealer_lots": 3.8,
+          "total_lots": -3042.9
         }
       }
     }
@@ -6496,19 +6496,55 @@
   },
   "live_news": [
     {
-      "id": "live-45",
-      "title": "陽明海運購置南港新大樓 整合行政部門打造智慧綠色辦公新基地",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQN2liRXNPaHl6WWMzQ05rbmZiMi1XLUcyZG03eTFGUEtsaFFlNTVyTzZ0UjVnRGxsUXhHNlhkVE00anh2RkpRMlVlbFFEaGFfVEp6ZDJlTEM0Z2xzbHV1ZWRoeVV1N0xHNFBYR1FLX3cyOTFqV1BVNWpUalE3MUxETmFXVENIRVQyQ0YxcUFIZVF3bXJPSVRZTE5XX183OGVtcGN3X0NCTUY3TXhJd1p2eXIxS1k4UGlqRS1GeW5OOG1ScmU2SGxmT1NVTjJmeXVVMk1WRm5iZ1NMSzVKd3AwOWlVdDFaNkthcFVXenY2QW8ydUZNM2pxWTlqd0RhOU93Nl9BLV8xSXNmRkVGaVRQdDZGVWRWcVFaRjBUcWxDV3gwcnBuZ1NuY3VfNlNVYnlndFJxUDRXdkY4OE1qNmhDQjhVeGJ1enJXX3hSalVPN2RxdWx0elVuY3VINXlLb1hLNXQ2dS1IbDl2OE1XNzEwU3NoeVFBZUFXM0ZWd3hMTU5NWXFiYVE0Unh6U1dZLVFEMTVjVWtXM3NMY2VJOTdvOWcyVmU?oc=5",
-      "pubDate": "2026-12-31 14:24",
-      "date": "2026-12-31 14:24",
-      "source": "Yahoo新聞",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
+      "id": "live-6",
+      "title": "跨年好薪情！長榮海運前3季賺逾3股本 年終獎金傳逾15個月",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNQXVNWUVQUHR3S3pOR0J3aTBpaURhcjk0OHJ3V2tLWlc1QmRIY1J3YXNiNkpud2hjVzMyeFRmeEU4Wm1NbDl1Y3N1U1A5dEZSOEZYR2NvbFJJS0tBNUxGR3ozazA3ZFM4N1pxVGJFU1VfNlVEbWM0MjNVTHpwTkNvdm9MWmhrRmhnYjA5N3V5czQ5U2xwbk9yZ2g4dVQ3UHZRTXQ2dzFXNFZRR1U1S2FpZVBqbWdneWlNd0lZZDNOa2FlZ0NxVGFYVFpYS2dpc2RmbVczcThvSVpGTUhZeEhELXhLd0hXZXpUMEpDdk5iRUFQVFNqVS0tLTllU3pFVVk3RUVXMklON1VxUzBra09MdU94VzR6SkFEU3RlSmhVYnR1MjJNVnkxQ0NKcVd4R0Z6eTdIcnUzSEoxRnh0RWk4V3ZqZjdxVVYwU0NUMnNaU3FTQm41U21QaFRRSGZPS0VuVGpLVlVuQ0ZDdVhHZmc1TWhhU29pdzdoV0hr?oc=5",
+      "pubDate": "2026-12-31 21:47",
+      "date": "2026-12-31 21:47",
+      "source": "台灣大紀元",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-17",
+      "title": "SCFI收在今年最高點、4年半新高　法人估貨櫃三雄近兩季獲利跳升",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KN0VJaC1TSFpudlAzTG9hai1zY2V6RXdWUzFSQXQ5eFZZNU5hTU10alRFbnBGRTF6Z0Q4UjVJdG5NeHVqd1UwZld3Uk9kMzZzNlHSAVBBVV95cUxOeDlXMXJ3QTJURlNtVWlUYUdENEZFcVM0d1l4TFdFSWtQTEstNnMxdUxnU2kxYUVZbGFjWkpsc2ZUOFdwWkRFZFduajVyWGxvNA?oc=5",
+      "pubDate": "2026-12-31 19:16",
+      "date": "2026-12-31 19:16",
+      "source": "ETtoday財經雲",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
       "category": "corporate",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-33",
+      "id": "live-31",
+      "title": "年終兩樣情! 航運領跑 長榮平均15個月.陽明估11.55個月",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPbm1jbkE5TXdtQXRqLUo4OXN2V3ktVmVkNHJBd2wtcVBJNFV4cGd5WlBUZ1M0djRsMkQ0Q09UVWNtYnRuaUpGT2cwai1HOHNEMjNpeVRNUVZKUUI0ZFpxTnN5aTNZTlZiRGQyRnZreHk4dk43cUxSWkpHYkJEUVdwNjNxc1llZmV5QXpfWEV2NlVKSk5VU2dWZmZnTTBXLWtfZjJNSG1LbDBVeXM4aGg0aHNteXhwdTR2WnNrNjF3UE9wWEZNRGpaRnp5OXdTMExIalphSW95T2JrdWE2dHRxWWI5U0g4eFdCdk5MRkdrZEYwZ3E0NXRfa2Jkc2ZwRWtFUlI3Y0ltR2w3REJyRTdDeXZSU1RXNjREZTNybWxLT2dvNVlLdms0M1hYMEtZTmd0bmdaLS1ZeEk1bF85VTRkSWtfT1h3RFp4RHRCZGs3R1h5QXJoNkRoVQ?oc=5",
+      "pubDate": "2026-12-31 18:21",
+      "date": "2026-12-31 18:21",
+      "source": "Yahoo股市",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-26",
+      "title": "歐美線1/1運價調升、美西與歐洲實漲約5百美元　SCFI漲破4000點",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3SDc0WC1oWEVWTWk1Ujl5RkFWd1VMMzZvSmc4Y2k5a1JaMm9wRVhHcEJjWU82UFdLMlM1bWZhQ1RKUkJUOHJuT3htQlpHdFpiM1HSAVBBVV95cUxQcnlJSlZUWEdzZC1ja2pCdThUcUQyX1JVZURIY2VHWVZOclhEMVFtb2t6Wi1fLWtkS2FWM3VKQjF0dEhYNWV5cnFscWVTZnEwSQ?oc=5",
+      "pubDate": "2026-12-31 15:39",
+      "date": "2026-12-31 15:39",
+      "source": "ETtoday財經雲",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多利多",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-40",
       "title": "陽明海運展望2027年航運市場保守偏樂觀 持續推動船隊汰換與自有貨櫃提升計畫",
       "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZXNJSVdPdGN3QXV4UzdQckM1eHQwWWdBekxSMlhPMHJKR0hKV3Fvc1FjeFBPWTN6WXRHb2g1V2xjTEpzVzhIRERXUmdIWXJFTmxEVk9UYUNXX3JvNVV2WXk5aDJaajBXODRuSFRlTk53TV9MaTN4WmVwemcxWlFwT0cxczVYVmpwU2F6OVg3bEgzbmxoNl84UXdEX21fWVFtZnNfNllWcGVDUk13aC1vMGZrYjdaQkRRTU9jZU54RllXOUx4SFhfOXk5YXBhc2NaQmRwS2F6YzFHWXA2ajhwTFVZN3p4WWVUZTJjOVZ5c3Z6X0VrNjRORURWajRJNktOZlA3aGJNRU5EN25xV3lpckFWNVgtRHVuSUJVU3I4QnJLTVNRWVlpbTNiSlJrOUFBTC12Nm5KZUFTRUdaMmRTQUdoMXVjSG9LM0NYV0g3ZXBJajNMaWMxQ1ZqdUM3X2YyS2pRc0dHb2lXeXlpcmNTcnZ5SUlfVU9aU3JQUElua3laZUVvLVhSazdsa1lxLWFKNkNPdUpXSWVwdmttLWdZWFFvaXhNOW42VDZ0UDFodjlkR1NRbml3Zm1OYzhnTUtOczFaYzlXSzJRc3BhNlNaLWNVTFd2QU1XVXYtOWJ5U0xYaTNkc1E?oc=5",
       "pubDate": "2026-12-31 14:23",
@@ -6520,8 +6556,8 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-3",
-      "title": "長榮海運年終至少15個月！較去年增加5個月 員工有望領百萬",
+      "id": "live-8",
+      "title": "長榮海運年終至少15個月！較去年增加5個月員工有望領百萬- 生活新聞",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHNtbUNtR24zWnBPTEs3LUxjdXBBYnpvNENQVUd2Q2ZCbndOWlpiQkwyU25ScDVLSHRKcXRxZTA0Zk1FUXpYRS1BTU9xeEJ2M1BSVVlyTGQwMmQ1XzQyeDFfRjItQkQ0X0FKU0lwVWlJakFEUzB3b0VWTXlST0VDQkhHVmNTb0pQQmhz?oc=5",
       "pubDate": "2026-12-31 13:48",
       "date": "2026-12-31 13:48",
@@ -6532,12 +6568,12 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-1",
-      "title": "先別急著花！長榮海運豪發「20個月年終」要繳多少稅？估11萬元起跳",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOV3kwMU5BcVQ0cGpiazRaVjkwak1VUG5QbEp3ZzNzZWtsWWZlS1p6WjMtUExCLUoteHpkRjRFbWZoclB5NmdXd01sMjU4ZlJnVy12WUFoRU9NRUktSFNsbllCV3h1WV9LSDlVTHdMT3ozUmxlWVZFQkJleF9oMWF3Yi1adGd0UUJDbnZmOHRUTjl1QXM3X3lSZFRqdmxlM1VjYzVZUWoxTVV2a09EaFg0UUJkWURGR2Z6a2xzMGpvTU5GRC1WTWhMMzM1Y1dIRl8wSEd0ZHRBOHBhUFRQWkJuZG95dGZTNWdJZEtQSkNyQmFCOFBVYzJvajJHZDJGdVBLSG93R19uMEYxYjE5T25ZSzlFbEVTSlk2bEZaVG9ldGJCVWY0SFF4VG5KdmtRSlNwaEwxRW9PclpRdnUybW9Db1VZSm1NQ0dOVWdUV0lrbU02cnNjeHFKaHFzZUhLalV3Ql9HUVhGbFJJQVhrSDJSV3QwWW5fNXQxV2hBVEVudXZVd1RqdkJqZUZNbzJ5dEdJS09iMVZEdy1WalNwNFphS0tQNlBrSjBZN2ZvSDluVTdFWmhIa25NLUxKMm4?oc=5",
-      "pubDate": "2026-12-31 13:13",
-      "date": "2026-12-31 13:13",
-      "source": "Yahoo股市",
+      "id": "live-13",
+      "title": "被錢砸醒！ 長榮海運年終發逾15個月 一包破百萬",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rUW9sdms5b09lbGZCRDdqXy1Yc3V1bHNaTGdldE1DNVBhV2sxeEJCY0ZmT2dHbjVPYkNRSUdmOTkzZUNEaWprVHRWTDZySzZoSXlIeS13?oc=5",
+      "pubDate": "2026-12-31 13:02",
+      "date": "2026-12-31 13:02",
+      "source": "東森新聞",
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "freight",
@@ -6545,18 +6581,6 @@
     },
     {
       "id": "live-10",
-      "title": "被錢砸醒！長榮海運年終開獎「15個月」 領百萬大紅包",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KVXhzUlB5V3V2dDljWjdxdF9uMVFGMm0ydVVFSFdGQjl6LUUyMmhDRzlWVlQ5UlZNXzF4b0RaZlZub3RpU2hRckRYS3R4LUppYmtIWExSYXA?oc=5",
-      "pubDate": "2026-12-31 13:12",
-      "date": "2026-12-31 13:12",
-      "source": "鏡新聞",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-7",
       "title": "長榮海運年終發15個月！比去年多5成、地緣政治搶拉貨，獲利超越去年",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJMnc5NksyNmxicUU2eXlMMWpfSkNfMkt4UjdyLS0tYzZFdS1sUXBLWnZWcXJZaFhkYkxnbFBKelB2d1F5aHVFdWNXclJTQQ?oc=5",
       "pubDate": "2026-12-31 12:15",
@@ -6565,18 +6589,6 @@
       "sentiment": "neutral",
       "sentimentLabel": "即時市場",
       "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-12",
-      "title": "長榮海運年終傳15個月！比去年多5個月 長榮航空約6個月",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMGI2amgtQ0VRMjdrdk9jWmdKNDZnV090YUtnbWFzMzltUnpFN1BrMEY4dDExUWVSaWUzM2VNNHdoTjRqc1cxbmJNRnJ6dw?oc=5",
-      "pubDate": "2026-12-31 12:05",
-      "date": "2026-12-31 12:05",
-      "source": "newsdaily.tw",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
@@ -6592,7 +6604,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-13",
+      "id": "live-4",
       "title": "長榮海運年終「豪發15個月」！ 員工百萬紅包入袋",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTUtJVUc3UE9hVjB6akRUa09WMU41UEpPWm50djVQZW5qLWJnZVI1WjR1SXhjbmFNSzc1SjJGNDFyNHRPZS1qaTRBSDhQRnVva0hpMTNCSS03Z1lKOUhnbkF1UHh5c2VTN0ZhcTBtdGRvR2F6eGxKVEFuM3ptV3Z3S2dkSFV3TkJJSFdndG9aMUpzcmI2MHo1R01CN0lTRTZoVWhIbm1IN0pBRzZ1TGQ3a3gySExDNHRCLUhEYWxUTWIyRnJwbnlXQ3NUbi1vMmF0ODZ6TlRBZFZCUTMyWURuUVFTWS02dVJ3SzRNLVIwMG0yTEM3M0FoWFBRdmpnNU9lMzRaYzA5UDJIZkI4bjF3VWh2enhKSHQwekpJNW1uLVd6c29oWUIxLU9IRGZBU0lNbC1NM0lmYVk?oc=5",
       "pubDate": "2026-12-31 11:33",
@@ -6605,18 +6617,6 @@
     },
     {
       "id": "live-11",
-      "title": "長榮海運年終獎金開獎！傳平均豪發18個月、優於去年， 歷年年終獎金一次看",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWHliTnBTSk5pbXBBeUc1bHpEOGktT3UyMTlGeHpHZllHZHBOMnhQUll1VWdUTzVqeGlWd3N6djBCT01lcDJjTHRydUtndw?oc=5",
-      "pubDate": "2026-12-31 11:18",
-      "date": "2026-12-31 11:18",
-      "source": "風傳媒",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-8",
       "title": "長榮海運前3季大賺逾700億！年終開獎傳領15個月 公司回應 | 產業動態 | 財經",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoNkE2R05QY0t4YW1nUFpxMGVVSC0ta2hKWHJrblU2b1Voc0hVNkRxUjRPLXlxb3lSY3c5eUR0U051andUNF9tVGVMZHY?oc=5",
       "pubDate": "2026-12-31 10:25",
@@ -6628,7 +6628,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-4",
+      "id": "live-1",
+      "title": "一早被錢砸醒！長榮海運今豪發「年終15個月」 員工爽領百萬紅包",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4QVBxNjhHMWM4NTRGSUVMTGxKRGxoQ3dTVUJwSTJvblRwNzVDRU82azdNQ01PTUpVRjY3djFSQ1QzZHlCQjloLTYyYw?oc=5",
+      "pubDate": "2026-12-31 10:25",
+      "date": "2026-12-31 10:25",
+      "source": "三立新聞",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-7",
       "title": "長榮海運前3季賺逾3股本年終獎金傳平均18個月| 產經",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ETF9rVkNLaHhTWGIyQWd5cS1kZVZQQmlnd2NBNlktZnJIRDNpQlVXRnE5c3plcTJEc3U4NGlQMUcyeU83SlFsQ2lIZkJhOXlPeG1jelkwVmJrTGh0TXc?oc=5",
       "pubDate": "2026-12-31 10:20",
@@ -6640,7 +6652,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-34",
+      "id": "live-33",
       "title": "陽明蔡豐明：2027年審慎樂觀 強化船隊、航線、碼頭、貨櫃布局",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lUktQenB5MHVMdzZmWU13V2RKd1RoNDVnVEpTRG5YSEFzRFEwTnF1TzFPcG9DcFNSU2JrVU5LRzZfSjc2dnlvRDFuZGZuQ2xHTDV5X0RlZGxWWEFpLVc40gFkQVVfeXFMTTB5VjY4ZldMbVJUbWltSk00SmpFaEFwY0xhLUNKbEdJSTcwU0tNSGVyMHNwUGpDUnhzMzRkNVlxYXduMnpLaWpKRWpYOS1OTmJNSXZ4QVplSVBOUi15X3pPZ3RXNw?oc=5",
       "pubDate": "2026-12-31 10:15",
@@ -6652,7 +6664,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-14",
+      "id": "live-15",
       "title": "羨煞上班族！長榮海運年終平均17個月員工今百萬元進帳- 產業",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01ZVluem52aE1ucjlkejZQUDJ6c3lDTEhXSEtOeW5XeDZMWEVmT3E2NGxlTVFPLWptUzhYVGp3YjhFNjNweldNZWxOcUJKYUxuWk8wTlhmck1NUzJUTHBz?oc=5",
       "pubDate": "2026-12-31 10:14",
@@ -6676,7 +6688,7 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-15",
+      "id": "live-14",
       "title": "長榮海運年終揭曉！豪發15個月獎金成長幅度達50％ 員工百萬大紅包進袋",
       "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPdjdqLUFDamZ4elNjMU9zQk9lUktUcjU0RzVWUHk5OHl6UnZHSFhDYnBzMElRbl9tb2VOVW1ETEl5ckFGeGhUNFZIR2ttbWROYllpbHVRS3pQYzY0VHhiSjkyZU5rT2JULXZHYkh3dTJhMTQwN3pOR3BtcnNoVnFTT3VNS0hIS0ttMGY5VkZyRTFfZ003cXFfYXB4Qll5bHVYdHlwRGV2SV9FMVF5V09DMHdfdGp2MjJMalE1YVpVb3VOaHpVLVU4NUZQZ1Z0WUxHNWRxM1hCdzgtaEJ1Xy1KcDZPRzQ5THdqQm52dFFQdkgzaHB2Z1ljQy1DSzlSS0cyYW1TQUVsRVZEWk16aGdfMVFZdVVFNmNnYks3c3ZlalVmSjYwVFM5aklYUks3ZXJCYlFXOWFtWUdWLXlxdjVzSUR3TGpSd3RqYWszLVQ0ZW9OelRYQW81aWt1dS1VMEVOaHUxbEpXdTd3dHlRbGoxLW1vX0RRNHZNbko0Y1ZRd2pJcGJiZ01fdjdKa1p2QWl3a3hDdkQtSHFjUjliWHRjcmtmMEo4TlZKS3JSekY0RjJwWjQ?oc=5",
       "pubDate": "2026-12-31 09:48",
@@ -6688,7 +6700,19 @@
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     },
     {
-      "id": "live-9",
+      "id": "live-2",
+      "title": "長榮海運發年終！豪發15個月大增50% 員工爽領百萬大紅包",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SQzNxMmpxTHpaVnFUM1dnNm8xTkRrS3FGR1dDenhaUEkwU1dtRmpPbWN4RFYwTDF5MzloRHdZZmFObGl0anM2Qi1XZmNMVmc?oc=5",
+      "pubDate": "2026-12-31 09:47",
+      "date": "2026-12-31 09:47",
+      "source": "TVBS新聞",
+      "sentiment": "neutral",
+      "sentimentLabel": "即時市場",
+      "category": "freight",
+      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
+    },
+    {
+      "id": "live-12",
       "title": "《航運股》幸福企業！長榮海運年終獎金上看18個月",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3BQU05YbXRNc0RfcDE0bUthbVJTeVdxRzVBQmRzZFdXV18xeXF3SE8xbEpVd0hyclpPeGlZSHpWa3dFR2pHeTgteFRvTHJpSHQwSWFoSi1yN2gwSkplandEbGJyVkV6VHhLLWZMdGRHZElrYkRxakt2aHRaSkIxbnFsNlE4djN2?oc=5",
       "pubDate": "2026-12-31 09:44",
@@ -6709,30 +6733,6 @@
       "sentiment": "bull",
       "sentimentLabel": "偏多利多",
       "category": "geopolitics",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-6",
-      "title": "百萬大紅包落袋！長榮海運豪發15個月年終獎金- 產業",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kZTBjQ3Y3ZU9tZWNoY0tJSzJCMGdFLW90YWxuQnpQaXd2WEdPNDRNNHJtaE1tTGRaZmRXWXJpNk9oX0x2Y19CNGI5amo3VUdtWUpVUTJYZ3VqV1FTMVBz?oc=5",
-      "pubDate": "2026-12-31 09:05",
-      "date": "2026-12-31 09:05",
-      "source": "工商時報",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
-      "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
-    },
-    {
-      "id": "live-31",
-      "title": "陽明董座看明年保守樂觀；中長期市佔拚3% - 頭條新聞 - 新聞",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVhLU2pVazd2U3dZajhjQmw4eF9LTXo3MjN6a0JXVC1ydHZtMFhfRVRlUWh4TnZORjNzZkdKZ2o4OFMzZ1VLTDE0ZEVtRWIzRzNoU3cxSEJwZldIUklfdGY4WElsa0hUTGxEUkhVVldpOC0yT3ZaX2Q2UUF3ZXhyUTQtbzhUck9qSFVzbmxVR0hPZw?oc=5",
-      "pubDate": "2026-12-31 09:03",
-      "date": "2026-12-31 09:03",
-      "source": "MoneyDJ理財網",
-      "sentiment": "neutral",
-      "sentimentLabel": "即時市場",
-      "category": "freight",
       "impact": "即時追蹤貨櫃三雄（長榮、陽明、萬海）營運、運價與法人籌碼影響"
     }
   ]
